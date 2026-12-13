@@ -8,19 +8,19 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796569972565,
+    "updatedAt": 1797195180412,
     "densityGPerCup": null
   },
   {
     "id": "chicken-thigh-us",
     "name": "chicken thigh",
     "category": "meat",
-    "priceUsd": 7.62,
+    "priceUsd": 1.11,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796569973657,
+    "updatedAt": 1797195181605,
     "densityGPerCup": null
   },
   {
@@ -32,19 +32,19 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796569974705,
+    "updatedAt": 1797195182710,
     "densityGPerCup": null
   },
   {
     "id": "chicken-drumstick-us",
     "name": "chicken drumstick",
     "category": "meat",
-    "priceUsd": 5,
+    "priceUsd": 1.11,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796569975635,
+    "updatedAt": 1797195183951,
     "densityGPerCup": null
   },
   {
@@ -56,7 +56,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796569976805,
+    "updatedAt": 1797195185285,
     "densityGPerCup": null
   },
   {
@@ -68,7 +68,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796569977780,
+    "updatedAt": 1797195186503,
     "densityGPerCup": null
   },
   {
@@ -80,7 +80,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796569978714,
+    "updatedAt": 1797195187679,
     "densityGPerCup": null
   },
   {
@@ -92,7 +92,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796569979672,
+    "updatedAt": 1797195188818,
     "densityGPerCup": null
   },
   {
@@ -104,7 +104,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796569980614,
+    "updatedAt": 1797195189821,
     "densityGPerCup": null
   },
   {
@@ -116,7 +116,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796569981574,
+    "updatedAt": 1797195190898,
     "densityGPerCup": null
   },
   {
@@ -128,7 +128,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796569982660,
+    "updatedAt": 1797195191938,
     "densityGPerCup": null
   },
   {
@@ -140,7 +140,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796569983655,
+    "updatedAt": 1797195193121,
     "densityGPerCup": null
   },
   {
@@ -152,7 +152,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796569984620,
+    "updatedAt": 1797195194212,
     "densityGPerCup": null
   },
   {
@@ -164,7 +164,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796569985595,
+    "updatedAt": 1797195195342,
     "densityGPerCup": null
   },
   {
@@ -176,7 +176,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796569986622,
+    "updatedAt": 1797195196556,
     "densityGPerCup": null
   },
   {
@@ -188,7 +188,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796569987714,
+    "updatedAt": 1797195197720,
     "densityGPerCup": null
   },
   {
@@ -200,31 +200,31 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796569988885,
+    "updatedAt": 1797195198771,
     "densityGPerCup": null
   },
   {
     "id": "milk-us",
     "name": "milk",
     "category": "dairy",
-    "priceUsd": 3.19,
+    "priceUsd": 3.29,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796569990142,
+    "updatedAt": 1797195199947,
     "densityGPerCup": 244.0
   },
   {
     "id": "butter-us",
     "name": "butter",
     "category": "dairy",
-    "priceUsd": 3.29,
+    "priceUsd": 5.29,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796569991186,
+    "updatedAt": 1797195201061,
     "densityGPerCup": 227.0
   },
   {
@@ -236,7 +236,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796569992249,
+    "updatedAt": 1797195202120,
     "densityGPerCup": null
   },
   {
@@ -248,19 +248,19 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796569993419,
+    "updatedAt": 1797195203135,
     "densityGPerCup": null
   },
   {
     "id": "parmesan-us",
     "name": "parmesan",
     "category": "dairy",
-    "priceUsd": 11.98,
+    "priceUsd": 5.33,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796569994525,
+    "updatedAt": 1797195204216,
     "densityGPerCup": null
   },
   {
@@ -272,7 +272,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796569995586,
+    "updatedAt": 1797195205199,
     "densityGPerCup": null
   },
   {
@@ -284,31 +284,31 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796569996674,
+    "updatedAt": 1797195206342,
     "densityGPerCup": 238.0
   },
   {
     "id": "sour-cream-us",
     "name": "sour cream",
     "category": "dairy",
-    "priceUsd": 1.99,
+    "priceUsd": 2.19,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796569997721,
+    "updatedAt": 1797195207367,
     "densityGPerCup": 230.0
   },
   {
     "id": "yogurt-us",
     "name": "yogurt",
     "category": "dairy",
-    "priceUsd": 3.19,
+    "priceUsd": 15.44,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796569998770,
+    "updatedAt": 1797195208711,
     "densityGPerCup": 245.0
   },
   {
@@ -320,7 +320,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796569999728,
+    "updatedAt": 1797195209782,
     "densityGPerCup": null
   },
   {
@@ -332,7 +332,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570000641,
+    "updatedAt": 1797195210882,
     "densityGPerCup": null
   },
   {
@@ -344,19 +344,19 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570002013,
+    "updatedAt": 1797195212001,
     "densityGPerCup": null
   },
   {
     "id": "blueberry-us",
     "name": "blueberry",
     "category": "produce",
-    "priceUsd": 11.41,
+    "priceUsd": 5.49,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570002999,
+    "updatedAt": 1797195213202,
     "densityGPerCup": 148
   },
   {
@@ -368,7 +368,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570003924,
+    "updatedAt": 1797195214467,
     "densityGPerCup": null
   },
   {
@@ -380,7 +380,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570004980,
+    "updatedAt": 1797195215501,
     "densityGPerCup": null
   },
   {
@@ -392,7 +392,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570006163,
+    "updatedAt": 1797195216576,
     "densityGPerCup": null
   },
   {
@@ -404,7 +404,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570007248,
+    "updatedAt": 1797195217745,
     "densityGPerCup": null
   },
   {
@@ -416,7 +416,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570008232,
+    "updatedAt": 1797195218823,
     "densityGPerCup": null
   },
   {
@@ -428,7 +428,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570009278,
+    "updatedAt": 1797195219945,
     "densityGPerCup": null
   },
   {
@@ -440,7 +440,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570010323,
+    "updatedAt": 1797195220977,
     "densityGPerCup": null
   },
   {
@@ -452,7 +452,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570011295,
+    "updatedAt": 1797195222116,
     "densityGPerCup": null
   },
   {
@@ -464,7 +464,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570012276,
+    "updatedAt": 1797195223250,
     "densityGPerCup": null
   },
   {
@@ -476,7 +476,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570013462,
+    "updatedAt": 1797195224356,
     "densityGPerCup": null
   },
   {
@@ -488,7 +488,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570014440,
+    "updatedAt": 1797195225358,
     "densityGPerCup": null
   },
   {
@@ -500,7 +500,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570015378,
+    "updatedAt": 1797195226479,
     "densityGPerCup": null
   },
   {
@@ -512,7 +512,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570016300,
+    "updatedAt": 1797195227534,
     "densityGPerCup": null
   },
   {
@@ -524,7 +524,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570017302,
+    "updatedAt": 1797195228578,
     "densityGPerCup": null
   },
   {
@@ -536,7 +536,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570018192,
+    "updatedAt": 1797195229588,
     "densityGPerCup": null
   },
   {
@@ -548,7 +548,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570019151,
+    "updatedAt": 1797195230662,
     "densityGPerCup": null
   },
   {
@@ -560,7 +560,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570020078,
+    "updatedAt": 1797195231862,
     "densityGPerCup": null
   },
   {
@@ -572,7 +572,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570021050,
+    "updatedAt": 1797195232869,
     "densityGPerCup": null
   },
   {
@@ -584,19 +584,19 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570022054,
+    "updatedAt": 1797195234009,
     "densityGPerCup": null
   },
   {
     "id": "bell-pepper-us",
     "name": "bell pepper",
     "category": "produce",
-    "priceUsd": 0.89,
+    "priceUsd": 0.99,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570023054,
+    "updatedAt": 1797195235273,
     "densityGPerCup": null
   },
   {
@@ -608,7 +608,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570023961,
+    "updatedAt": 1797195236340,
     "densityGPerCup": null
   },
   {
@@ -620,7 +620,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570025027,
+    "updatedAt": 1797195237492,
     "densityGPerCup": null
   },
   {
@@ -632,7 +632,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570026109,
+    "updatedAt": 1797195238490,
     "densityGPerCup": null
   },
   {
@@ -644,7 +644,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570027123,
+    "updatedAt": 1797195239707,
     "densityGPerCup": null
   },
   {
@@ -656,7 +656,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570028111,
+    "updatedAt": 1797195240723,
     "densityGPerCup": null
   },
   {
@@ -668,19 +668,19 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570029033,
+    "updatedAt": 1797195241806,
     "densityGPerCup": null
   },
   {
     "id": "asparagus-us",
     "name": "asparagus",
     "category": "produce",
-    "priceUsd": 7.2,
+    "priceUsd": 4.99,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570029972,
+    "updatedAt": 1797195242883,
     "densityGPerCup": null
   },
   {
@@ -692,7 +692,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570030963,
+    "updatedAt": 1797195244193,
     "densityGPerCup": 120.0
   },
   {
@@ -704,7 +704,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570031967,
+    "updatedAt": 1797195245322,
     "densityGPerCup": 200.0
   },
   {
@@ -716,7 +716,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570032975,
+    "updatedAt": 1797195246374,
     "densityGPerCup": 220.0
   },
   {
@@ -728,7 +728,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570033981,
+    "updatedAt": 1797195247390,
     "densityGPerCup": 120.0
   },
   {
@@ -740,7 +740,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570035064,
+    "updatedAt": 1797195248424,
     "densityGPerCup": 192.0
   },
   {
@@ -752,19 +752,19 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570036096,
+    "updatedAt": 1797195249407,
     "densityGPerCup": null
   },
   {
     "id": "salt-us",
     "name": "salt",
     "category": "pantry",
-    "priceUsd": 0.62,
+    "priceUsd": 1.22,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570037244,
+    "updatedAt": 1797195251523,
     "densityGPerCup": 292.0
   },
   {
@@ -776,7 +776,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570038202,
+    "updatedAt": 1797195252557,
     "densityGPerCup": 96.0
   },
   {
@@ -788,7 +788,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570039188,
+    "updatedAt": 1797195253534,
     "densityGPerCup": 216.0
   },
   {
@@ -800,7 +800,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570040093,
+    "updatedAt": 1797195254527,
     "densityGPerCup": 218.0
   },
   {
@@ -812,7 +812,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570041112,
+    "updatedAt": 1797195255497,
     "densityGPerCup": 218.0
   },
   {
@@ -824,7 +824,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570042107,
+    "updatedAt": 1797195256702,
     "densityGPerCup": 255.0
   },
   {
@@ -836,19 +836,19 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570043051,
+    "updatedAt": 1797195257776,
     "densityGPerCup": 185.0
   },
   {
     "id": "rice-brown-us",
     "name": "brown rice",
     "category": "pantry",
-    "priceUsd": 0.94,
+    "priceUsd": 2.99,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570044038,
+    "updatedAt": 1797195258791,
     "densityGPerCup": 185.0
   },
   {
@@ -860,7 +860,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570045059,
+    "updatedAt": 1797195260005,
     "densityGPerCup": null
   },
   {
@@ -872,7 +872,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570046087,
+    "updatedAt": 1797195261055,
     "densityGPerCup": null
   },
   {
@@ -884,7 +884,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570047089,
+    "updatedAt": 1797195262044,
     "densityGPerCup": null
   },
   {
@@ -896,7 +896,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570048093,
+    "updatedAt": 1797195263180,
     "densityGPerCup": null
   },
   {
@@ -908,7 +908,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570049028,
+    "updatedAt": 1797195264261,
     "densityGPerCup": null
   },
   {
@@ -920,7 +920,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570049961,
+    "updatedAt": 1797195265369,
     "densityGPerCup": null
   },
   {
@@ -932,7 +932,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570050940,
+    "updatedAt": 1797195266471,
     "densityGPerCup": null
   },
   {
@@ -944,7 +944,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570051977,
+    "updatedAt": 1797195267554,
     "densityGPerCup": 340.0
   },
   {
@@ -956,7 +956,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570052897,
+    "updatedAt": 1797195268632,
     "densityGPerCup": 240.0
   },
   {
@@ -968,7 +968,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570053890,
+    "updatedAt": 1797195269790,
     "densityGPerCup": null
   },
   {
@@ -980,7 +980,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570054859,
+    "updatedAt": 1797195270762,
     "densityGPerCup": null
   },
   {
@@ -992,7 +992,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570055793,
+    "updatedAt": 1797195271702,
     "densityGPerCup": null
   },
   {
@@ -1004,19 +1004,19 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570056722,
+    "updatedAt": 1797195272761,
     "densityGPerCup": null
   },
   {
     "id": "mayonnaise-us",
     "name": "mayonnaise",
     "category": "pantry",
-    "priceUsd": 5.79,
+    "priceUsd": 3.99,
     "priceUnit": "each",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570057675,
+    "updatedAt": 1797195273892,
     "densityGPerCup": null
   },
   {
@@ -1028,7 +1028,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570058885,
+    "updatedAt": 1797195274919,
     "densityGPerCup": 128.0
   },
   {
@@ -1040,7 +1040,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570059840,
+    "updatedAt": 1797195275982,
     "densityGPerCup": 60.0
   },
   {
@@ -1052,7 +1052,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570060847,
+    "updatedAt": 1797195277100,
     "densityGPerCup": 120.0
   },
   {
@@ -1064,7 +1064,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570061776,
+    "updatedAt": 1797195278225,
     "densityGPerCup": 112.0
   },
   {
@@ -1076,7 +1076,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570062688,
+    "updatedAt": 1797195279172,
     "densityGPerCup": 108.0
   },
   {
@@ -1088,7 +1088,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570063714,
+    "updatedAt": 1797195280226,
     "densityGPerCup": 35.0
   },
   {
@@ -1100,7 +1100,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570064677,
+    "updatedAt": 1797195281226,
     "densityGPerCup": 14.0
   },
   {
@@ -1112,7 +1112,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570065676,
+    "updatedAt": 1797195282238,
     "densityGPerCup": 14.0
   },
   {
@@ -1124,7 +1124,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570066643,
+    "updatedAt": 1797195283415,
     "densityGPerCup": 120.0
   },
   {
@@ -1136,7 +1136,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570067614,
+    "updatedAt": 1797195284442,
     "densityGPerCup": 76.0
   },
   {
@@ -1148,7 +1148,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570068649,
+    "updatedAt": 1797195285597,
     "densityGPerCup": 96.0
   },
   {
@@ -1160,7 +1160,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570069580,
+    "updatedAt": 1797195286626,
     "densityGPerCup": 88.0
   },
   {
@@ -1172,7 +1172,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570070579,
+    "updatedAt": 1797195287655,
     "densityGPerCup": 88.0
   },
   {
@@ -1184,7 +1184,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570071536,
+    "updatedAt": 1797195289714,
     "densityGPerCup": 192.0
   },
   {
@@ -1196,19 +1196,19 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570072677,
+    "updatedAt": 1797195290726,
     "densityGPerCup": 185.0
   },
   {
     "id": "chickpea-us",
     "name": "chickpeas",
     "category": "legume",
-    "priceUsd": 1.03,
+    "priceUsd": 3,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570073732,
+    "updatedAt": 1797195291905,
     "densityGPerCup": 200.0
   },
   {
@@ -1220,19 +1220,19 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570074838,
+    "updatedAt": 1797195292950,
     "densityGPerCup": null
   },
   {
     "id": "ground-turkey-us",
     "name": "ground turkey",
     "category": "meat",
-    "priceUsd": 3.33,
+    "priceUsd": 4.0,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570075858,
+    "updatedAt": 1797195293989,
     "densityGPerCup": null
   },
   {
@@ -1244,7 +1244,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570076986,
+    "updatedAt": 1797195295313,
     "densityGPerCup": null
   },
   {
@@ -1256,7 +1256,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570077957,
+    "updatedAt": 1797195296488,
     "densityGPerCup": null
   },
   {
@@ -1268,7 +1268,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570079003,
+    "updatedAt": 1797195297445,
     "densityGPerCup": null
   },
   {
@@ -1280,7 +1280,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570079927,
+    "updatedAt": 1797195298479,
     "densityGPerCup": null
   },
   {
@@ -1292,7 +1292,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570081105,
+    "updatedAt": 1797195299569,
     "densityGPerCup": null
   },
   {
@@ -1304,7 +1304,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570082048,
+    "updatedAt": 1797195300660,
     "densityGPerCup": null
   },
   {
@@ -1316,19 +1316,19 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570082972,
+    "updatedAt": 1797195301822,
     "densityGPerCup": null
   },
   {
     "id": "sardines-us",
     "name": "sardines",
     "category": "seafood",
-    "priceUsd": 1.69,
+    "priceUsd": 3.79,
     "priceUnit": "each",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570084000,
+    "updatedAt": 1797195302797,
     "densityGPerCup": null
   },
   {
@@ -1340,7 +1340,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570084908,
+    "updatedAt": 1797195303976,
     "densityGPerCup": null
   },
   {
@@ -1352,7 +1352,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570085907,
+    "updatedAt": 1797195305064,
     "densityGPerCup": 246.0
   },
   {
@@ -1364,7 +1364,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570086869,
+    "updatedAt": 1797195306207,
     "densityGPerCup": null
   },
   {
@@ -1376,19 +1376,19 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570087790,
+    "updatedAt": 1797195307282,
     "densityGPerCup": 226.0
   },
   {
     "id": "half-and-half-us",
     "name": "half and half",
     "category": "dairy",
-    "priceUsd": 1.99,
+    "priceUsd": 2.79,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570088751,
+    "updatedAt": 1797195308552,
     "densityGPerCup": 242.0
   },
   {
@@ -1400,7 +1400,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570089712,
+    "updatedAt": 1797195309532,
     "densityGPerCup": null
   },
   {
@@ -1412,7 +1412,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570090705,
+    "updatedAt": 1797195310566,
     "densityGPerCup": null
   },
   {
@@ -1424,7 +1424,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570091866,
+    "updatedAt": 1797195311616,
     "densityGPerCup": null
   },
   {
@@ -1436,7 +1436,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570092742,
+    "updatedAt": 1797195312688,
     "densityGPerCup": 160.0
   },
   {
@@ -1448,7 +1448,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570093636,
+    "updatedAt": 1797195313964,
     "densityGPerCup": null
   },
   {
@@ -1460,7 +1460,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570094594,
+    "updatedAt": 1797195315153,
     "densityGPerCup": null
   },
   {
@@ -1472,7 +1472,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570095657,
+    "updatedAt": 1797195316275,
     "densityGPerCup": null
   },
   {
@@ -1484,7 +1484,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570096611,
+    "updatedAt": 1797195317302,
     "densityGPerCup": null
   },
   {
@@ -1496,7 +1496,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570097656,
+    "updatedAt": 1797195319288,
     "densityGPerCup": null
   },
   {
@@ -1508,7 +1508,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570098587,
+    "updatedAt": 1797195320435,
     "densityGPerCup": null
   },
   {
@@ -1520,7 +1520,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570099488,
+    "updatedAt": 1797195321655,
     "densityGPerCup": null
   },
   {
@@ -1532,7 +1532,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570100428,
+    "updatedAt": 1797195322703,
     "densityGPerCup": null
   },
   {
@@ -1544,7 +1544,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570101384,
+    "updatedAt": 1797195323890,
     "densityGPerCup": null
   },
   {
@@ -1556,7 +1556,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570102327,
+    "updatedAt": 1797195324890,
     "densityGPerCup": null
   },
   {
@@ -1568,7 +1568,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570103281,
+    "updatedAt": 1797195325997,
     "densityGPerCup": 90.0
   },
   {
@@ -1580,7 +1580,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570104642,
+    "updatedAt": 1797195327003,
     "densityGPerCup": 170.0
   },
   {
@@ -1592,7 +1592,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570105652,
+    "updatedAt": 1797195328123,
     "densityGPerCup": null
   },
   {
@@ -1604,7 +1604,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570106720,
+    "updatedAt": 1797195329387,
     "densityGPerCup": 258.0
   },
   {
@@ -1616,19 +1616,19 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570107709,
+    "updatedAt": 1797195330479,
     "densityGPerCup": 322.0
   },
   {
     "id": "vanilla-extract-us",
     "name": "vanilla extract",
     "category": "pantry",
-    "priceUsd": 47.92,
+    "priceUsd": 39.92,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570108696,
+    "updatedAt": 1797195331443,
     "densityGPerCup": 243.0
   },
   {
@@ -1640,7 +1640,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570109760,
+    "updatedAt": 1797195332477,
     "densityGPerCup": 85.0
   },
   {
@@ -1652,7 +1652,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570110875,
+    "updatedAt": 1797195333562,
     "densityGPerCup": 170.0
   },
   {
@@ -1664,7 +1664,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570111927,
+    "updatedAt": 1797195334663,
     "densityGPerCup": 218.0
   },
   {
@@ -1676,7 +1676,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570112863,
+    "updatedAt": 1797195335753,
     "densityGPerCup": null
   },
   {
@@ -1688,7 +1688,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570113827,
+    "updatedAt": 1797195336856,
     "densityGPerCup": null
   },
   {
@@ -1700,7 +1700,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570114801,
+    "updatedAt": 1797195338018,
     "densityGPerCup": null
   },
   {
@@ -1712,7 +1712,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570115884,
+    "updatedAt": 1797195339051,
     "densityGPerCup": null
   },
   {
@@ -1724,31 +1724,31 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570117027,
+    "updatedAt": 1797195340254,
     "densityGPerCup": null
   },
   {
     "id": "active-yeast-us",
     "name": "active dry yeast",
     "category": "pantry",
-    "priceUsd": 23.96,
+    "priceUsd": 146.56,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570117973,
+    "updatedAt": 1797195341247,
     "densityGPerCup": null
   },
   {
     "id": "turmeric-us",
     "name": "turmeric",
     "category": "spice",
-    "priceUsd": 38.23,
+    "priceUsd": 26.56,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570118889,
+    "updatedAt": 1797195342294,
     "densityGPerCup": 96.0
   },
   {
@@ -1760,19 +1760,19 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570120065,
+    "updatedAt": 1797195343327,
     "densityGPerCup": 90.0
   },
   {
     "id": "smoked-paprika-us",
     "name": "smoked paprika",
     "category": "spice",
-    "priceUsd": 78.91,
+    "priceUsd": 50.19,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570121006,
+    "updatedAt": 1797195344458,
     "densityGPerCup": 108.0
   },
   {
@@ -1784,7 +1784,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570121984,
+    "updatedAt": 1797195345489,
     "densityGPerCup": 48.0
   },
   {
@@ -1832,7 +1832,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570125901,
+    "updatedAt": 1797195350584,
     "densityGPerCup": null
   },
   {
@@ -1844,7 +1844,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570126911,
+    "updatedAt": 1797195351552,
     "densityGPerCup": null
   },
   {
@@ -1856,7 +1856,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570127833,
+    "updatedAt": 1797195352511,
     "densityGPerCup": null
   },
   {
@@ -1988,7 +1988,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570138539,
+    "updatedAt": 1797195362463,
     "densityGPerCup": null
   },
   {
@@ -2000,7 +2000,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570139588,
+    "updatedAt": 1797195363524,
     "densityGPerCup": null
   },
   {
@@ -2012,19 +2012,19 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570140559,
+    "updatedAt": 1797195364701,
     "densityGPerCup": null
   },
   {
     "id": "turkey-breast-us",
     "name": "turkey breast",
     "category": "meat",
-    "priceUsd": 5.0,
+    "priceUsd": 12.99,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570141554,
+    "updatedAt": 1797195365840,
     "densityGPerCup": null
   },
   {
@@ -2036,7 +2036,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570142548,
+    "updatedAt": 1797195367104,
     "densityGPerCup": null
   },
   {
@@ -2048,7 +2048,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570143514,
+    "updatedAt": 1797195368233,
     "densityGPerCup": null
   },
   {
@@ -2060,7 +2060,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570144394,
+    "updatedAt": 1797195369210,
     "densityGPerCup": null
   },
   {
@@ -2072,19 +2072,19 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570145247,
+    "updatedAt": 1797195370240,
     "densityGPerCup": null
   },
   {
     "id": "oysters-us",
     "name": "oysters",
     "category": "seafood",
-    "priceUsd": 0.69,
+    "priceUsd": 11.29,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570146293,
+    "updatedAt": 1797195371259,
     "densityGPerCup": null
   },
   {
@@ -2096,7 +2096,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570147231,
+    "updatedAt": 1797195372237,
     "densityGPerCup": null
   },
   {
@@ -2108,7 +2108,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570148188,
+    "updatedAt": 1797195373264,
     "densityGPerCup": null
   },
   {
@@ -2120,7 +2120,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570149106,
+    "updatedAt": 1797195374402,
     "densityGPerCup": null
   },
   {
@@ -2132,7 +2132,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570150022,
+    "updatedAt": 1797195375402,
     "densityGPerCup": null
   },
   {
@@ -2144,7 +2144,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570151108,
+    "updatedAt": 1797195376514,
     "densityGPerCup": null
   },
   {
@@ -2156,31 +2156,31 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570152137,
+    "updatedAt": 1797195377660,
     "densityGPerCup": null
   },
   {
     "id": "blue-cheese-us",
     "name": "blue cheese",
     "category": "dairy",
-    "priceUsd": 14.99,
+    "priceUsd": 23.6,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570153230,
+    "updatedAt": 1797195378872,
     "densityGPerCup": null
   },
   {
     "id": "american-cheese-us",
     "name": "american cheese",
     "category": "dairy",
-    "priceUsd": 11.98,
+    "priceUsd": 9.99,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570154302,
+    "updatedAt": 1797195379994,
     "densityGPerCup": null
   },
   {
@@ -2192,7 +2192,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570155299,
+    "updatedAt": 1797195381076,
     "densityGPerCup": null
   },
   {
@@ -2204,7 +2204,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570156311,
+    "updatedAt": 1797195382144,
     "densityGPerCup": 245.0
   },
   {
@@ -2216,7 +2216,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570157328,
+    "updatedAt": 1797195383373,
     "densityGPerCup": 218.0
   },
   {
@@ -2228,7 +2228,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570158286,
+    "updatedAt": 1797195384386,
     "densityGPerCup": 236.0
   },
   {
@@ -2240,7 +2240,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570159194,
+    "updatedAt": 1797195385491,
     "densityGPerCup": null
   },
   {
@@ -2252,7 +2252,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570160198,
+    "updatedAt": 1797195386609,
     "densityGPerCup": null
   },
   {
@@ -2264,7 +2264,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570161089,
+    "updatedAt": 1797195387690,
     "densityGPerCup": null
   },
   {
@@ -2276,7 +2276,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570162038,
+    "updatedAt": 1797195388761,
     "densityGPerCup": null
   },
   {
@@ -2288,7 +2288,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570163049,
+    "updatedAt": 1797195389871,
     "densityGPerCup": null
   },
   {
@@ -2300,7 +2300,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570164009,
+    "updatedAt": 1797195391031,
     "densityGPerCup": null
   },
   {
@@ -2312,7 +2312,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570164960,
+    "updatedAt": 1797195391997,
     "densityGPerCup": null
   },
   {
@@ -2324,7 +2324,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570165944,
+    "updatedAt": 1797195393092,
     "densityGPerCup": null
   },
   {
@@ -2336,7 +2336,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570166919,
+    "updatedAt": 1797195394195,
     "densityGPerCup": null
   },
   {
@@ -2348,7 +2348,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570168022,
+    "updatedAt": 1797195395463,
     "densityGPerCup": null
   },
   {
@@ -2360,7 +2360,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570169048,
+    "updatedAt": 1797195396772,
     "densityGPerCup": null
   },
   {
@@ -2372,7 +2372,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570170088,
+    "updatedAt": 1797195397833,
     "densityGPerCup": null
   },
   {
@@ -2384,7 +2384,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570171016,
+    "updatedAt": 1797195398863,
     "densityGPerCup": null
   },
   {
@@ -2396,7 +2396,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570171926,
+    "updatedAt": 1797195399897,
     "densityGPerCup": null
   },
   {
@@ -2408,7 +2408,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570172826,
+    "updatedAt": 1797195400953,
     "densityGPerCup": null
   },
   {
@@ -2420,7 +2420,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570173867,
+    "updatedAt": 1797195402145,
     "densityGPerCup": null
   },
   {
@@ -2432,7 +2432,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570174832,
+    "updatedAt": 1797195403366,
     "densityGPerCup": null
   },
   {
@@ -2444,7 +2444,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570175759,
+    "updatedAt": 1797195404460,
     "densityGPerCup": null
   },
   {
@@ -2456,7 +2456,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570176680,
+    "updatedAt": 1797195405516,
     "densityGPerCup": null
   },
   {
@@ -2468,7 +2468,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570177610,
+    "updatedAt": 1797195406619,
     "densityGPerCup": null
   },
   {
@@ -2480,7 +2480,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570178580,
+    "updatedAt": 1797195407633,
     "densityGPerCup": null
   },
   {
@@ -2492,7 +2492,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570179508,
+    "updatedAt": 1797195408600,
     "densityGPerCup": null
   },
   {
@@ -2504,7 +2504,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570180545,
+    "updatedAt": 1797195409576,
     "densityGPerCup": null
   },
   {
@@ -2516,7 +2516,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570181591,
+    "updatedAt": 1797195410665,
     "densityGPerCup": 130.0
   },
   {
@@ -2528,7 +2528,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570182593,
+    "updatedAt": 1797195411759,
     "densityGPerCup": 165.0
   },
   {
@@ -2540,7 +2540,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570183504,
+    "updatedAt": 1797195412747,
     "densityGPerCup": 178.0
   },
   {
@@ -2552,7 +2552,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570184405,
+    "updatedAt": 1797195413840,
     "densityGPerCup": null
   },
   {
@@ -2564,7 +2564,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570185348,
+    "updatedAt": 1797195414927,
     "densityGPerCup": null
   },
   {
@@ -2576,7 +2576,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570186415,
+    "updatedAt": 1797195415907,
     "densityGPerCup": 155.0
   },
   {
@@ -2588,7 +2588,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570187390,
+    "updatedAt": 1797195416914,
     "densityGPerCup": 54.0
   },
   {
@@ -2600,7 +2600,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570188328,
+    "updatedAt": 1797195417946,
     "densityGPerCup": 120.0
   },
   {
@@ -2612,7 +2612,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570189383,
+    "updatedAt": 1797195419083,
     "densityGPerCup": 96.0
   },
   {
@@ -2624,19 +2624,19 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570190590,
+    "updatedAt": 1797195420182,
     "densityGPerCup": 138.0
   },
   {
     "id": "couscous-us",
     "name": "couscous",
     "category": "pantry",
-    "priceUsd": 8.65,
+    "priceUsd": 8.8,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570191475,
+    "updatedAt": 1797195421423,
     "densityGPerCup": 173.0
   },
   {
@@ -2648,7 +2648,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570192459,
+    "updatedAt": 1797195422584,
     "densityGPerCup": 184.0
   },
   {
@@ -2660,7 +2660,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570193411,
+    "updatedAt": 1797195423615,
     "densityGPerCup": 200.0
   },
   {
@@ -2672,7 +2672,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570194379,
+    "updatedAt": 1797195424725,
     "densityGPerCup": null
   },
   {
@@ -2684,7 +2684,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570195438,
+    "updatedAt": 1797195425778,
     "densityGPerCup": null
   },
   {
@@ -2696,7 +2696,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570196351,
+    "updatedAt": 1797195426812,
     "densityGPerCup": null
   },
   {
@@ -2708,19 +2708,19 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570197366,
+    "updatedAt": 1797195427824,
     "densityGPerCup": null
   },
   {
     "id": "corn-tortilla-us",
     "name": "corn tortilla",
     "category": "pantry",
-    "priceUsd": 2.89,
+    "priceUsd": 2.59,
     "priceUnit": "each",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570198280,
+    "updatedAt": 1797195428973,
     "densityGPerCup": null
   },
   {
@@ -2732,7 +2732,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570199184,
+    "updatedAt": 1797195430008,
     "densityGPerCup": 93.0
   },
   {
@@ -2744,7 +2744,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570200125,
+    "updatedAt": 1797195431079,
     "densityGPerCup": null
   },
   {
@@ -2756,7 +2756,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570201123,
+    "updatedAt": 1797195432222,
     "densityGPerCup": null
   },
   {
@@ -2768,7 +2768,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570202006,
+    "updatedAt": 1797195433194,
     "densityGPerCup": null
   },
   {
@@ -2780,31 +2780,31 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570203013,
+    "updatedAt": 1797195434473,
     "densityGPerCup": null
   },
   {
     "id": "instant-coffee-us",
     "name": "instant coffee",
     "category": "pantry",
-    "priceUsd": 1.59,
+    "priceUsd": 11.41,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570204025,
+    "updatedAt": 1797195435479,
     "densityGPerCup": null
   },
   {
     "id": "dark-chocolate-us",
     "name": "dark chocolate",
     "category": "pantry",
-    "priceUsd": 31.18,
+    "priceUsd": 12.59,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570205036,
+    "updatedAt": 1797195436601,
     "densityGPerCup": null
   },
   {
@@ -2816,7 +2816,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570206333,
+    "updatedAt": 1797195437642,
     "densityGPerCup": 328.0
   },
   {
@@ -2828,7 +2828,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570207351,
+    "updatedAt": 1797195438761,
     "densityGPerCup": 328.0
   },
   {
@@ -2840,7 +2840,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570208358,
+    "updatedAt": 1797195439828,
     "densityGPerCup": 218.0
   },
   {
@@ -2852,7 +2852,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570209394,
+    "updatedAt": 1797195441058,
     "densityGPerCup": 218.0
   },
   {
@@ -2864,7 +2864,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570210356,
+    "updatedAt": 1797195442103,
     "densityGPerCup": 218.0
   },
   {
@@ -2876,7 +2876,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570211343,
+    "updatedAt": 1797195443160,
     "densityGPerCup": null
   },
   {
@@ -2888,7 +2888,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570212262,
+    "updatedAt": 1797195444332,
     "densityGPerCup": null
   },
   {
@@ -2900,7 +2900,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570213322,
+    "updatedAt": 1797195445382,
     "densityGPerCup": null
   },
   {
@@ -2912,7 +2912,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570214273,
+    "updatedAt": 1797195446463,
     "densityGPerCup": null
   },
   {
@@ -2924,7 +2924,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570215299,
+    "updatedAt": 1797195447502,
     "densityGPerCup": null
   },
   {
@@ -2936,7 +2936,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570216205,
+    "updatedAt": 1797195448573,
     "densityGPerCup": null
   },
   {
@@ -2948,7 +2948,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570217166,
+    "updatedAt": 1797195449712,
     "densityGPerCup": null
   },
   {
@@ -2960,7 +2960,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570218189,
+    "updatedAt": 1797195450708,
     "densityGPerCup": null
   },
   {
@@ -2972,7 +2972,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570219283,
+    "updatedAt": 1797195451863,
     "densityGPerCup": null
   },
   {
@@ -2984,7 +2984,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570220280,
+    "updatedAt": 1797195452961,
     "densityGPerCup": null
   },
   {
@@ -2996,7 +2996,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570221320,
+    "updatedAt": 1797195454093,
     "densityGPerCup": null
   },
   {
@@ -3008,19 +3008,19 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570222385,
+    "updatedAt": 1797195455194,
     "densityGPerCup": 104.0
   },
   {
     "id": "pasta-sauce-us",
     "name": "pasta sauce",
     "category": "pantry",
-    "priceUsd": 2,
+    "priceUsd": 2.19,
     "priceUnit": "each",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570223404,
+    "updatedAt": 1797195456251,
     "densityGPerCup": null
   },
   {
@@ -3032,7 +3032,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570224424,
+    "updatedAt": 1797195457347,
     "densityGPerCup": null
   },
   {
@@ -3044,7 +3044,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570225483,
+    "updatedAt": 1797195458924,
     "densityGPerCup": null
   },
   {
@@ -3056,7 +3056,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570226451,
+    "updatedAt": 1797195459980,
     "densityGPerCup": 275.0
   },
   {
@@ -3080,7 +3080,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570228326,
+    "updatedAt": 1797195462230,
     "densityGPerCup": null
   },
   {
@@ -3092,7 +3092,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570229287,
+    "updatedAt": 1797195463369,
     "densityGPerCup": null
   },
   {
@@ -3104,7 +3104,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570230239,
+    "updatedAt": 1797195464340,
     "densityGPerCup": null
   },
   {
@@ -3116,7 +3116,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570231176,
+    "updatedAt": 1797195465611,
     "densityGPerCup": 258.0
   },
   {
@@ -3128,19 +3128,19 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570232122,
+    "updatedAt": 1797195466679,
     "densityGPerCup": 332.0
   },
   {
     "id": "wonton-wrappers-us",
     "name": "wonton wrappers",
     "category": "pantry",
-    "priceUsd": 2.99,
+    "priceUsd": 4.39,
     "priceUnit": "each",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570233070,
+    "updatedAt": 1797195467685,
     "densityGPerCup": null
   },
   {
@@ -3152,7 +3152,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570234064,
+    "updatedAt": 1797195468638,
     "densityGPerCup": null
   },
   {
@@ -3164,7 +3164,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570234981,
+    "updatedAt": 1797195469564,
     "densityGPerCup": 96.0
   },
   {
@@ -3176,7 +3176,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570235959,
+    "updatedAt": 1797195470581,
     "densityGPerCup": 88.0
   },
   {
@@ -3188,19 +3188,19 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570236913,
+    "updatedAt": 1797195471607,
     "densityGPerCup": 80.0
   },
   {
     "id": "fennel-seeds-us",
     "name": "fennel seeds",
     "category": "spice",
-    "priceUsd": 43.14,
+    "priceUsd": 49.9,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570237901,
+    "updatedAt": 1797195472656,
     "densityGPerCup": 88.0
   },
   {
@@ -3212,7 +3212,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570238847,
+    "updatedAt": 1797195473662,
     "densityGPerCup": 80.0
   },
   {
@@ -3224,7 +3224,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570239903,
+    "updatedAt": 1797195474699,
     "densityGPerCup": 96.0
   },
   {
@@ -3236,7 +3236,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570241009,
+    "updatedAt": 1797195475695,
     "densityGPerCup": 88.0
   },
   {
@@ -3255,12 +3255,12 @@
     "id": "old-bay-us",
     "name": "old bay seasoning",
     "category": "spice",
-    "priceUsd": 14.64,
+    "priceUsd": 24.37,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570242944,
+    "updatedAt": 1797195478029,
     "densityGPerCup": 76.0
   },
   {
@@ -3284,7 +3284,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570244938,
+    "updatedAt": 1797195480139,
     "densityGPerCup": 128.0
   },
   {
@@ -3296,7 +3296,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570245849,
+    "updatedAt": 1797195481328,
     "densityGPerCup": 120.0
   },
   {
@@ -3308,7 +3308,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570246861,
+    "updatedAt": 1797195482424,
     "densityGPerCup": 40.0
   },
   {
@@ -3320,7 +3320,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570247784,
+    "updatedAt": 1797195483493,
     "densityGPerCup": 32.0
   },
   {
@@ -3332,7 +3332,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570248685,
+    "updatedAt": 1797195484449,
     "densityGPerCup": 40.0
   },
   {
@@ -3344,7 +3344,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570249653,
+    "updatedAt": 1797195485576,
     "densityGPerCup": 130.0
   },
   {
@@ -3356,7 +3356,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570250684,
+    "updatedAt": 1797195486567,
     "densityGPerCup": 109.0
   },
   {
@@ -3368,7 +3368,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570251785,
+    "updatedAt": 1797195487607,
     "densityGPerCup": 136.0
   },
   {
@@ -3380,19 +3380,19 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570252773,
+    "updatedAt": 1797195488673,
     "densityGPerCup": 123.0
   },
   {
     "id": "macadamia-us",
     "name": "macadamia nuts",
     "category": "nut",
-    "priceUsd": 10.65,
+    "priceUsd": 21.96,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570253704,
+    "updatedAt": 1797195489721,
     "densityGPerCup": 134.0
   },
   {
@@ -3404,7 +3404,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570254605,
+    "updatedAt": 1797195490923,
     "densityGPerCup": 160.0
   },
   {
@@ -3416,7 +3416,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570255536,
+    "updatedAt": 1797195491935,
     "densityGPerCup": 149.0
   },
   {
@@ -3428,7 +3428,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570256457,
+    "updatedAt": 1797195493000,
     "densityGPerCup": 128.0
   },
   {
@@ -3440,7 +3440,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570257482,
+    "updatedAt": 1797195494091,
     "densityGPerCup": 129.0
   },
   {
@@ -3452,7 +3452,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570258456,
+    "updatedAt": 1797195495143,
     "densityGPerCup": 160.0
   },
   {
@@ -3464,7 +3464,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570259477,
+    "updatedAt": 1797195496247,
     "densityGPerCup": 193.0
   },
   {
@@ -3476,7 +3476,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570260483,
+    "updatedAt": 1797195497386,
     "densityGPerCup": 185.0
   },
   {
@@ -3488,7 +3488,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570261482,
+    "updatedAt": 1797195498503,
     "densityGPerCup": 182.0
   },
   {
@@ -3500,7 +3500,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570262528,
+    "updatedAt": 1797195499648,
     "densityGPerCup": 196.0
   },
   {
@@ -3512,7 +3512,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570263448,
+    "updatedAt": 1797195500712,
     "densityGPerCup": 192.0
   },
   {
@@ -3524,7 +3524,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570264365,
+    "updatedAt": 1797195501654,
     "densityGPerCup": null
   },
   {
@@ -3536,7 +3536,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570265235,
+    "updatedAt": 1797195502597,
     "densityGPerCup": null
   },
   {
@@ -3548,7 +3548,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570266184,
+    "updatedAt": 1797195503928,
     "densityGPerCup": null
   },
   {
@@ -3560,7 +3560,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570267121,
+    "updatedAt": 1797195504991,
     "densityGPerCup": null
   },
   {
@@ -3572,7 +3572,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570268205,
+    "updatedAt": 1797195506148,
     "densityGPerCup": null
   },
   {
@@ -3584,7 +3584,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570269155,
+    "updatedAt": 1797195507619,
     "densityGPerCup": null
   },
   {
@@ -3608,7 +3608,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570271017,
+    "updatedAt": 1797195509784,
     "densityGPerCup": null
   },
   {
@@ -3620,7 +3620,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570271998,
+    "updatedAt": 1797195510930,
     "densityGPerCup": null
   },
   {
@@ -3653,7 +3653,7 @@
     "priceUsd": 7.49,
     "priceUnit": "each",
     "source": "kroger",
-    "updatedAt": 1796570275416,
+    "updatedAt": 1797195514522,
     "densityGPerCup": null,
     "category": "pantry"
   },
@@ -3664,7 +3664,7 @@
     "priceUsd": 4.29,
     "priceUnit": "each",
     "source": "kroger",
-    "updatedAt": 1796570276501,
+    "updatedAt": 1797195515667,
     "densityGPerCup": null,
     "category": "pantry"
   },
@@ -3675,7 +3675,7 @@
     "priceUsd": 3.59,
     "priceUnit": "each",
     "source": "kroger",
-    "updatedAt": 1796570277534,
+    "updatedAt": 1797195516785,
     "densityGPerCup": null,
     "category": "meat"
   },
@@ -3686,7 +3686,7 @@
     "priceUsd": 1.33,
     "priceUnit": "lb",
     "source": "kroger",
-    "updatedAt": 1796570278577,
+    "updatedAt": 1797195517838,
     "densityGPerCup": null,
     "category": "pantry"
   },
@@ -3697,7 +3697,7 @@
     "priceUsd": 2.49,
     "priceUnit": "each",
     "source": "kroger",
-    "updatedAt": 1796570279428,
+    "updatedAt": 1797195518848,
     "densityGPerCup": null,
     "category": "sauce"
   },
@@ -3708,7 +3708,7 @@
     "priceUsd": 5.49,
     "priceUnit": "each",
     "source": "kroger",
-    "updatedAt": 1796570280388,
+    "updatedAt": 1797195520104,
     "densityGPerCup": null,
     "category": "pantry"
   },
@@ -3730,7 +3730,7 @@
     "priceUsd": 4.8,
     "priceUnit": "lb",
     "source": "kroger",
-    "updatedAt": 1796570282329,
+    "updatedAt": 1797195522362,
     "densityGPerCup": null,
     "category": "produce"
   },
@@ -3741,7 +3741,7 @@
     "priceUsd": 2.29,
     "priceUnit": "each",
     "source": "kroger",
-    "updatedAt": 1796570283273,
+    "updatedAt": 1797195523503,
     "densityGPerCup": null,
     "category": "pantry"
   },
@@ -3752,7 +3752,7 @@
     "priceUsd": 5.99,
     "priceUnit": "each",
     "source": "kroger",
-    "updatedAt": 1796570284236,
+    "updatedAt": 1797195524641,
     "densityGPerCup": null,
     "category": "sauce"
   },
@@ -3763,7 +3763,7 @@
     "priceUsd": 6.79,
     "priceUnit": "each",
     "source": "kroger",
-    "updatedAt": 1796570285183,
+    "updatedAt": 1797195525721,
     "densityGPerCup": 218.0,
     "category": "pantry"
   },
@@ -3774,7 +3774,7 @@
     "priceUsd": 2.99,
     "priceUnit": "each",
     "source": "kroger",
-    "updatedAt": 1796570286205,
+    "updatedAt": 1797195526684,
     "densityGPerCup": 218.0,
     "category": "pantry"
   },
@@ -3796,7 +3796,7 @@
     "priceUsd": 3.99,
     "priceUnit": "each",
     "source": "kroger",
-    "updatedAt": 1796570288317,
+    "updatedAt": 1797195528841,
     "densityGPerCup": 28.0,
     "category": "pantry"
   },
@@ -3807,7 +3807,7 @@
     "priceUsd": 1.99,
     "priceUnit": "lb",
     "source": "kroger",
-    "updatedAt": 1796570289347,
+    "updatedAt": 1797195530161,
     "densityGPerCup": null,
     "category": "produce"
   },
@@ -3818,7 +3818,7 @@
     "priceUsd": 4.69,
     "priceUnit": "lb",
     "source": "kroger",
-    "updatedAt": 1796570290314,
+    "updatedAt": 1797195531218,
     "densityGPerCup": null,
     "category": "produce"
   },
@@ -3829,7 +3829,7 @@
     "priceUsd": 1.89,
     "priceUnit": "each",
     "source": "kroger",
-    "updatedAt": 1796570291302,
+    "updatedAt": 1797195532411,
     "densityGPerCup": null,
     "category": "pantry"
   },
@@ -3840,7 +3840,7 @@
     "priceUsd": 1.89,
     "priceUnit": "each",
     "source": "kroger",
-    "updatedAt": 1796570292335,
+    "updatedAt": 1797195533461,
     "densityGPerCup": null,
     "category": "pantry"
   },
@@ -3862,7 +3862,7 @@
     "priceUsd": 3.99,
     "priceUnit": "lb",
     "source": "kroger",
-    "updatedAt": 1796570294496,
+    "updatedAt": 1797195535752,
     "densityGPerCup": null,
     "category": "produce"
   },
@@ -3875,7 +3875,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570295536,
+    "updatedAt": 1797195536818,
     "densityGPerCup": null
   },
   {
@@ -3899,19 +3899,19 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570297453,
+    "updatedAt": 1797195539231,
     "densityGPerCup": null
   },
   {
     "id": "ssamjang-us",
     "name": "ssamjang",
     "category": "condiment",
-    "priceUsd": 2.39,
+    "priceUsd": 7.99,
     "priceUnit": "each",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570298644,
+    "updatedAt": 1797195540265,
     "densityGPerCup": null
   },
   {
@@ -3923,7 +3923,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570299689,
+    "updatedAt": 1797195542381,
     "densityGPerCup": null
   },
   {
@@ -3983,7 +3983,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570305559,
+    "updatedAt": 1797195548337,
     "densityGPerCup": null
   },
   {
@@ -3995,7 +3995,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570306513,
+    "updatedAt": 1797195549555,
     "densityGPerCup": null
   },
   {
@@ -4007,19 +4007,19 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570307484,
+    "updatedAt": 1797195550600,
     "densityGPerCup": null
   },
   {
     "id": "tteokbokki-sauce-us",
     "name": "tteokbokki sauce",
     "category": "condiment",
-    "priceUsd": 3.99,
+    "priceUsd": 7.99,
     "priceUnit": "each",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570308464,
+    "updatedAt": 1797195551544,
     "densityGPerCup": null
   },
   {
@@ -4031,7 +4031,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570309426,
+    "updatedAt": 1797195552595,
     "densityGPerCup": null
   },
   {
@@ -4091,7 +4091,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570315047,
+    "updatedAt": 1797195558681,
     "densityGPerCup": null
   },
   {
@@ -4103,7 +4103,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570316035,
+    "updatedAt": 1797195559641,
     "densityGPerCup": null
   },
   {
@@ -4139,7 +4139,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570319148,
+    "updatedAt": 1797195562764,
     "densityGPerCup": null
   },
   {
@@ -4151,7 +4151,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570320189,
+    "updatedAt": 1797195563751,
     "densityGPerCup": null
   },
   {
@@ -4199,7 +4199,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570324373,
+    "updatedAt": 1797195568154,
     "densityGPerCup": null
   },
   {
@@ -4223,7 +4223,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570326369,
+    "updatedAt": 1797195570353,
     "densityGPerCup": null
   },
   {
@@ -4235,7 +4235,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570327498,
+    "updatedAt": 1797195572437,
     "densityGPerCup": null
   },
   {
@@ -4259,7 +4259,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570329462,
+    "updatedAt": 1797195574588,
     "densityGPerCup": null
   },
   {
@@ -4434,12 +4434,12 @@
     "id": "chinese-broccoli-us",
     "name": "chinese broccoli",
     "category": "produce",
-    "priceUsd": 3.5,
+    "priceUsd": 3.18,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570345901,
+    "updatedAt": 1797195590188,
     "densityGPerCup": null
   },
   {
@@ -4535,7 +4535,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570353957,
+    "updatedAt": 1797195597762,
     "densityGPerCup": null
   },
   {
@@ -4715,7 +4715,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570369416,
+    "updatedAt": 1797195612887,
     "densityGPerCup": null
   },
   {
@@ -4751,7 +4751,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570372362,
+    "updatedAt": 1797195615707,
     "densityGPerCup": null
   },
   {
@@ -4811,7 +4811,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570377478,
+    "updatedAt": 1797195620296,
     "densityGPerCup": null
   },
   {
@@ -4823,7 +4823,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570378557,
+    "updatedAt": 1797195621600,
     "densityGPerCup": null
   },
   {
@@ -4835,7 +4835,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570379498,
+    "updatedAt": 1797195622669,
     "densityGPerCup": null
   },
   {
@@ -4847,7 +4847,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570380497,
+    "updatedAt": 1797195623768,
     "densityGPerCup": null
   },
   {
@@ -4859,7 +4859,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570381625,
+    "updatedAt": 1797195625127,
     "densityGPerCup": null
   },
   {
@@ -4871,19 +4871,19 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570382536,
+    "updatedAt": 1797195626179,
     "densityGPerCup": null
   },
   {
     "id": "shrimp-paste-us",
     "name": "shrimp paste",
     "category": "condiment",
-    "priceUsd": 8.49,
+    "priceUsd": 2.69,
     "priceUnit": "each",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570383781,
+    "updatedAt": 1797195627444,
     "densityGPerCup": null
   },
   {
@@ -4895,7 +4895,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570384846,
+    "updatedAt": 1797195628495,
     "densityGPerCup": null
   },
   {
@@ -4907,7 +4907,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570385798,
+    "updatedAt": 1797195629682,
     "densityGPerCup": null
   },
   {
@@ -4919,7 +4919,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570386716,
+    "updatedAt": 1797195630729,
     "densityGPerCup": null
   },
   {
@@ -4967,7 +4967,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570390686,
+    "updatedAt": 1797195635343,
     "densityGPerCup": null
   },
   {
@@ -4991,7 +4991,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570392692,
+    "updatedAt": 1797195638223,
     "densityGPerCup": null
   },
   {
@@ -5010,12 +5010,12 @@
     "id": "korean-rice-us",
     "name": "korean rice",
     "category": "pantry",
-    "priceUsd": 7.99,
+    "priceUsd": 6.99,
     "priceUnit": "each",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570394682,
+    "updatedAt": 1797195640951,
     "densityGPerCup": null
   },
   {
@@ -5027,7 +5027,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570395688,
+    "updatedAt": 1797195641991,
     "densityGPerCup": null
   },
   {
@@ -5051,7 +5051,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570397614,
+    "updatedAt": 1797195644135,
     "densityGPerCup": null
   },
   {
@@ -5075,7 +5075,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1796570399490,
+    "updatedAt": 1797195646321,
     "densityGPerCup": null
   },
   {
