@@ -34,6 +34,11 @@ _WEIGHT_G = {
 # are marked approximate.
 _VOLUME_ML = {"ml": 1.0, "l": 1000.0, "fl oz": 29.5735, "pt": 473.176, "qt": 946.353, "gal": 3785.41}
 _STOPWORDS = {"a", "an", "and", "of", "the", "fresh", "raw"}
+# Words that mark a prepared or different product. A product containing one is
+# rejected unless the ingredient name itself contains that word.
+_PREPARED_WORDS = {"lunchmeat", "deli", "salad", "kit", "parmesan", "sandwich", "pizza", "dinner", "entree", "meal"}
+# Extra exclusions for specific ingredients (e.g. beef bacon is not bacon).
+_QUERY_EXCLUDES = {"bacon": {"beef", "turkey"}}
 
 # Rejection reasons that count against the "too many rejected" check.
 GUARDRAIL_REASONS = {"outside_baseline_band", "change_limit", "out_of_absolute_range", "size_unparsed"}
@@ -59,7 +64,14 @@ def relevance_ok(query, description):
     """True if every meaningful word of the query appears in the description."""
     want = [_norm(w) for w in _tokens(query) if w not in _STOPWORDS]
     have = {_norm(w) for w in _tokens(description)}
-    return bool(want) and all(w in have for w in want)
+    if not want or not all(w in have for w in want):
+        return False
+    wanted = set(want)
+    banned = set(_PREPARED_WORDS)
+    for key, extra in _QUERY_EXCLUDES.items():
+        if key in wanted:
+            banned |= extra
+    return not ((have & banned) - wanted)
 
 
 # -- sizes and units ----------------------------------------------------------
@@ -76,6 +88,11 @@ def parse_size(text):
     if m:
         mult = float(m.group(1))
         t = t[m.end():]
+    else:
+        m = re.match(r"(\d+)\s*(?:ct|count|pk|pack)\s*/\s*(?=\d)", t)   # "3 ct / 1 lb"
+        if m:
+            mult = float(m.group(1))
+            t = t[m.end():]
 
     m = re.search(r"(\d+(?:\.\d+)?)\s*(fl\.?\s*oz|ml|l|gal|qt|pt)\b", t)
     if m:

@@ -1,0 +1,1022 @@
+{
+  "_note": "Targets for the monthly Apify scan. replaces=estimate means the entry exists in prices_us.json with a guessed price. Cuisine tags are for review only. Edit freely.",
+  "maxResultsPerTarget": 3,
+  "targets": [
+    {
+      "name": "korean pear",
+      "cuisine": "korean",
+      "category": "produce",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "korean pear"
+    },
+    {
+      "name": "sesame leaves",
+      "cuisine": "korean",
+      "category": "produce",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "sesame leaves"
+    },
+    {
+      "name": "tteokbokki rice cakes",
+      "cuisine": "korean",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "tteokbokki rice cakes"
+    },
+    {
+      "name": "white miso",
+      "cuisine": "japanese",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "white miso"
+    },
+    {
+      "name": "daikon",
+      "cuisine": "japanese",
+      "category": "produce",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "daikon"
+    },
+    {
+      "name": "shiitake mushrooms",
+      "cuisine": "japanese",
+      "category": "produce",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "shiitake mushrooms"
+    },
+    {
+      "name": "konbu",
+      "cuisine": "japanese",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "konbu"
+    },
+    {
+      "name": "japanese mayo",
+      "cuisine": "japanese",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "japanese mayo"
+    },
+    {
+      "name": "pickled ginger",
+      "cuisine": "japanese",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "pickled ginger"
+    },
+    {
+      "name": "thai chile",
+      "cuisine": "thai",
+      "category": "produce",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "thai chile"
+    },
+    {
+      "name": "rice paper",
+      "cuisine": "thai",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "rice paper"
+    },
+    {
+      "name": "curry leaves",
+      "cuisine": "indian",
+      "category": "produce",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "curry leaves"
+    },
+    {
+      "name": "paneer",
+      "cuisine": "indian",
+      "category": "dairy",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "paneer"
+    },
+    {
+      "name": "basmati rice",
+      "cuisine": "indian",
+      "category": "pantry",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "basmati rice"
+    },
+    {
+      "name": "green chilies",
+      "cuisine": "indian",
+      "category": "produce",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "green chilies"
+    },
+    {
+      "name": "jaggery",
+      "cuisine": "indian",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "jaggery"
+    },
+    {
+      "name": "chorizo",
+      "cuisine": "spanish",
+      "category": "meat",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "chorizo"
+    },
+    {
+      "name": "jamon serrano",
+      "cuisine": "spanish",
+      "category": "meat",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "jamon serrano"
+    },
+    {
+      "name": "manchego",
+      "cuisine": "spanish",
+      "category": "dairy",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "manchego"
+    },
+    {
+      "name": "saffron",
+      "cuisine": "spanish",
+      "category": "spice",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "saffron"
+    },
+    {
+      "name": "bomba rice",
+      "cuisine": "spanish",
+      "category": "pantry",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "bomba rice"
+    },
+    {
+      "name": "piquillo peppers",
+      "cuisine": "spanish",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "piquillo peppers"
+    },
+    {
+      "name": "salt cod",
+      "cuisine": "spanish",
+      "category": "seafood",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "salt cod"
+    },
+    {
+      "name": "membrillo",
+      "cuisine": "spanish",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "membrillo"
+    },
+    {
+      "name": "sherry vinegar",
+      "cuisine": "spanish",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "sherry vinegar"
+    },
+    {
+      "name": "gruyere",
+      "cuisine": "french",
+      "category": "dairy",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "gruyere"
+    },
+    {
+      "name": "brie",
+      "cuisine": "french",
+      "category": "dairy",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "brie"
+    },
+    {
+      "name": "camembert",
+      "cuisine": "french",
+      "category": "dairy",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "camembert"
+    },
+    {
+      "name": "dijon mustard",
+      "cuisine": "french",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "dijon mustard"
+    },
+    {
+      "name": "shallots",
+      "cuisine": "french",
+      "category": "produce",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "shallots"
+    },
+    {
+      "name": "duck fat",
+      "cuisine": "french",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "duck fat"
+    },
+    {
+      "name": "tarragon",
+      "cuisine": "french",
+      "category": "produce",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "tarragon"
+    },
+    {
+      "name": "cornichons",
+      "cuisine": "french",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "cornichons"
+    },
+    {
+      "name": "puff pastry",
+      "cuisine": "french",
+      "category": "bakery",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "puff pastry"
+    },
+    {
+      "name": "lardons",
+      "cuisine": "french",
+      "category": "meat",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "lardons"
+    },
+    {
+      "name": "quark",
+      "cuisine": "german",
+      "category": "dairy",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "quark"
+    },
+    {
+      "name": "sauerkraut",
+      "cuisine": "german",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "sauerkraut"
+    },
+    {
+      "name": "bratwurst",
+      "cuisine": "german",
+      "category": "meat",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "bratwurst"
+    },
+    {
+      "name": "spatzle",
+      "cuisine": "german",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "spatzle"
+    },
+    {
+      "name": "rye bread",
+      "cuisine": "german",
+      "category": "bakery",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "rye bread"
+    },
+    {
+      "name": "pumpernickel",
+      "cuisine": "german",
+      "category": "bakery",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "pumpernickel"
+    },
+    {
+      "name": "horseradish",
+      "cuisine": "german",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "horseradish"
+    },
+    {
+      "name": "speck",
+      "cuisine": "german",
+      "category": "meat",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "speck"
+    },
+    {
+      "name": "knackwurst",
+      "cuisine": "german",
+      "category": "meat",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "knackwurst"
+    },
+    {
+      "name": "leberwurst",
+      "cuisine": "german",
+      "category": "meat",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "leberwurst"
+    },
+    {
+      "name": "marzipan",
+      "cuisine": "german",
+      "category": "bakery",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "marzipan"
+    },
+    {
+      "name": "harissa",
+      "cuisine": "middle-eastern",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "harissa"
+    },
+    {
+      "name": "preserved lemon",
+      "cuisine": "middle-eastern",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "preserved lemon"
+    },
+    {
+      "name": "pomegranate molasses",
+      "cuisine": "middle-eastern",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "pomegranate molasses"
+    },
+    {
+      "name": "sumac",
+      "cuisine": "middle-eastern",
+      "category": "spice",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "sumac"
+    },
+    {
+      "name": "labneh",
+      "cuisine": "middle-eastern",
+      "category": "dairy",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "labneh"
+    },
+    {
+      "name": "halloumi",
+      "cuisine": "middle-eastern",
+      "category": "dairy",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "halloumi"
+    },
+    {
+      "name": "phyllo dough",
+      "cuisine": "middle-eastern",
+      "category": "bakery",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "phyllo dough"
+    },
+    {
+      "name": "ras el hanout",
+      "cuisine": "middle-eastern",
+      "category": "spice",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "ras el hanout"
+    },
+    {
+      "name": "plantain",
+      "cuisine": "latin",
+      "category": "produce",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "plantain"
+    },
+    {
+      "name": "yuca",
+      "cuisine": "latin",
+      "category": "produce",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "yuca"
+    },
+    {
+      "name": "masa harina",
+      "cuisine": "latin",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "masa harina"
+    },
+    {
+      "name": "tomatillo",
+      "cuisine": "latin",
+      "category": "produce",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "tomatillo"
+    },
+    {
+      "name": "poblano",
+      "cuisine": "latin",
+      "category": "produce",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "poblano"
+    },
+    {
+      "name": "chipotle in adobo",
+      "cuisine": "latin",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "chipotle in adobo"
+    },
+    {
+      "name": "queso fresco",
+      "cuisine": "latin",
+      "category": "dairy",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "queso fresco"
+    },
+    {
+      "name": "cotija",
+      "cuisine": "latin",
+      "category": "dairy",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "cotija"
+    },
+    {
+      "name": "dried guajillo chiles",
+      "cuisine": "latin",
+      "category": "spice",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "dried guajillo chiles"
+    },
+    {
+      "name": "berbere",
+      "cuisine": "african",
+      "category": "spice",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "berbere"
+    },
+    {
+      "name": "injera",
+      "cuisine": "african",
+      "category": "bakery",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "injera"
+    },
+    {
+      "name": "cassava",
+      "cuisine": "african",
+      "category": "produce",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "cassava"
+    },
+    {
+      "name": "egusi",
+      "cuisine": "african",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "egusi"
+    },
+    {
+      "name": "palm oil",
+      "cuisine": "african",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "palm oil"
+    },
+    {
+      "name": "scotch bonnet",
+      "cuisine": "caribbean",
+      "category": "produce",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "scotch bonnet"
+    },
+    {
+      "name": "jerk seasoning",
+      "cuisine": "caribbean",
+      "category": "spice",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "jerk seasoning"
+    },
+    {
+      "name": "ackee",
+      "cuisine": "caribbean",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "ackee"
+    },
+    {
+      "name": "black garlic",
+      "cuisine": "korean",
+      "category": "produce",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "black garlic"
+    },
+    {
+      "name": "sambal",
+      "cuisine": "indonesian",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "sambal"
+    },
+    {
+      "name": "coconut sugar",
+      "cuisine": "southeast-asian",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "coconut sugar"
+    },
+    {
+      "name": "cheese curds",
+      "cuisine": "american",
+      "category": "dairy",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "cheese curds"
+    },
+    {
+      "name": "mascarpone",
+      "cuisine": "italian",
+      "category": "dairy",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "mascarpone"
+    },
+    {
+      "name": "pancetta",
+      "cuisine": "italian",
+      "category": "meat",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "pancetta"
+    },
+    {
+      "name": "guanciale",
+      "cuisine": "italian",
+      "category": "meat",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "guanciale"
+    },
+    {
+      "name": "pecorino romano",
+      "cuisine": "italian",
+      "category": "dairy",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "pecorino romano"
+    },
+    {
+      "name": "burrata",
+      "cuisine": "italian",
+      "category": "dairy",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "burrata"
+    },
+    {
+      "name": "doenjang",
+      "cuisine": null,
+      "category": "condiment",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "doenjang"
+    },
+    {
+      "name": "korean fish sauce",
+      "cuisine": null,
+      "category": "condiment",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "korean fish sauce"
+    },
+    {
+      "name": "perilla leaves",
+      "cuisine": null,
+      "category": "produce",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "perilla leaves"
+    },
+    {
+      "name": "korean radish",
+      "cuisine": null,
+      "category": "produce",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "korean radish"
+    },
+    {
+      "name": "red miso paste",
+      "cuisine": null,
+      "category": "condiment",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "red miso paste"
+    },
+    {
+      "name": "dashi powder",
+      "cuisine": null,
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "dashi powder"
+    },
+    {
+      "name": "bonito flakes",
+      "cuisine": null,
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "bonito flakes"
+    },
+    {
+      "name": "tonkatsu sauce",
+      "cuisine": null,
+      "category": "condiment",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "tonkatsu sauce"
+    },
+    {
+      "name": "mentsuyu",
+      "cuisine": null,
+      "category": "condiment",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "mentsuyu"
+    },
+    {
+      "name": "wasabi paste",
+      "cuisine": null,
+      "category": "condiment",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "wasabi paste"
+    },
+    {
+      "name": "togarashi",
+      "cuisine": null,
+      "category": "spice",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "togarashi"
+    },
+    {
+      "name": "yuzu juice",
+      "cuisine": null,
+      "category": "condiment",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "yuzu juice"
+    },
+    {
+      "name": "soba noodles",
+      "cuisine": null,
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "soba noodles"
+    },
+    {
+      "name": "japanese curry roux",
+      "cuisine": null,
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "japanese curry roux"
+    },
+    {
+      "name": "aburaage",
+      "cuisine": null,
+      "category": "protein",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "aburaage"
+    },
+    {
+      "name": "wakame seaweed",
+      "cuisine": null,
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "wakame seaweed"
+    },
+    {
+      "name": "doubanjiang",
+      "cuisine": null,
+      "category": "condiment",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "doubanjiang"
+    },
+    {
+      "name": "dark soy sauce",
+      "cuisine": null,
+      "category": "condiment",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "dark soy sauce"
+    },
+    {
+      "name": "sichuan peppercorn",
+      "cuisine": null,
+      "category": "spice",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "sichuan peppercorn"
+    },
+    {
+      "name": "shaoxing wine",
+      "cuisine": null,
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "shaoxing wine"
+    },
+    {
+      "name": "plum sauce",
+      "cuisine": null,
+      "category": "condiment",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "plum sauce"
+    },
+    {
+      "name": "char siu sauce",
+      "cuisine": null,
+      "category": "condiment",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "char siu sauce"
+    },
+    {
+      "name": "wood ear mushroom",
+      "cuisine": null,
+      "category": "produce",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "wood ear mushroom"
+    },
+    {
+      "name": "lotus root",
+      "cuisine": null,
+      "category": "produce",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "lotus root"
+    },
+    {
+      "name": "tofu skin",
+      "cuisine": null,
+      "category": "protein",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "tofu skin"
+    },
+    {
+      "name": "king oyster mushroom",
+      "cuisine": null,
+      "category": "produce",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "king oyster mushroom"
+    },
+    {
+      "name": "banana ketchup",
+      "cuisine": null,
+      "category": "condiment",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "banana ketchup"
+    },
+    {
+      "name": "bagoong",
+      "cuisine": null,
+      "category": "condiment",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "bagoong"
+    },
+    {
+      "name": "filipino soy sauce",
+      "cuisine": null,
+      "category": "condiment",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "filipino soy sauce"
+    },
+    {
+      "name": "longanisa",
+      "cuisine": null,
+      "category": "protein",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "longanisa"
+    },
+    {
+      "name": "bitter melon",
+      "cuisine": null,
+      "category": "produce",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "bitter melon"
+    },
+    {
+      "name": "kangkong",
+      "cuisine": null,
+      "category": "produce",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "kangkong"
+    },
+    {
+      "name": "banana blossom",
+      "cuisine": null,
+      "category": "produce",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "banana blossom"
+    },
+    {
+      "name": "galangal",
+      "cuisine": null,
+      "category": "produce",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "galangal"
+    },
+    {
+      "name": "kaffir lime leaves",
+      "cuisine": null,
+      "category": "produce",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "kaffir lime leaves"
+    },
+    {
+      "name": "massaman curry paste",
+      "cuisine": null,
+      "category": "condiment",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "massaman curry paste"
+    },
+    {
+      "name": "roasted chili paste",
+      "cuisine": null,
+      "category": "condiment",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "roasted chili paste"
+    },
+    {
+      "name": "tamarind paste",
+      "cuisine": null,
+      "category": "condiment",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "tamarind paste"
+    },
+    {
+      "name": "enoki mushrooms",
+      "cuisine": null,
+      "category": "produce",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "enoki mushrooms"
+    },
+    {
+      "name": "dried anchovies",
+      "cuisine": null,
+      "category": "protein",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "dried anchovies"
+    },
+    {
+      "name": "glutinous rice flour",
+      "cuisine": null,
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "glutinous rice flour"
+    },
+    {
+      "name": "potato starch",
+      "cuisine": null,
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "potato starch"
+    },
+    {
+      "name": "mung beans",
+      "cuisine": null,
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "mung beans"
+    },
+    {
+      "name": "perilla oil",
+      "cuisine": null,
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "perilla oil"
+    },
+    {
+      "name": "chrysanthemum greens",
+      "cuisine": null,
+      "category": "produce",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "chrysanthemum greens"
+    },
+    {
+      "name": "garlic chives",
+      "cuisine": null,
+      "category": "produce",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "garlic chives"
+    },
+    {
+      "name": "shishito peppers",
+      "cuisine": null,
+      "category": "produce",
+      "priceUnit": "each",
+      "replaces": "estimate",
+      "searchTerm": "shishito peppers"
+    }
+  ]
+}

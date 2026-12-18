@@ -25,7 +25,26 @@ class RelevanceTests(unittest.TestCase):
         self.assertFalse(g.relevance_ok("", "anything"))
 
 
+class PreparedFoodTests(unittest.TestCase):
+    def test_prepared_products_rejected(self):
+        self.assertFalse(g.relevance_ok("chicken breast", "Oscar Mayer Deli Fresh Rotisserie Seasoned Chicken Breast Lunchmeat"))
+        self.assertFalse(g.relevance_ok("eggplant", "Ready to Cook Eggplant Parmesan"))
+        self.assertFalse(g.relevance_ok("kale", "Chopped Kale Bagged Salad Kit"))
+        self.assertFalse(g.relevance_ok("bacon", "Kroger Hickory Smoked Beef Bacon"))
+
+    def test_word_in_query_is_allowed(self):
+        self.assertTrue(g.relevance_ok("parmesan", "Kroger Grated Parmesan Cheese"))
+        self.assertTrue(g.relevance_ok("bacon", "Kroger Hickory Smoked Bacon"))
+        self.assertTrue(g.relevance_ok("kale", "Organic Kale Bunch"))
+
+
 class SizeTests(unittest.TestCase):
+    def test_count_slash_weight_multipack(self):
+        s = g.parse_size("3 ct / 1 lb")
+        self.assertAlmostEqual(s["grams"], 3 * 453.592, places=0)
+        ok, _ = g.normalize_price(20.0, "3 ct / 1 lb", "lb")
+        self.assertAlmostEqual(ok["price"], 6.67, places=2)
+
     def test_weights(self):
         self.assertAlmostEqual(g.parse_size("16 oz")["grams"], 453.592, places=1)
         self.assertAlmostEqual(g.parse_size("1.5 lb")["grams"], 680.388, places=1)

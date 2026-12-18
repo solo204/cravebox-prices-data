@@ -102,7 +102,31 @@ def load_baseline():
         return {p["name"]: p for p in json.load(f)}
 
 
-def write_report(path, store_name, total, counts, rejected, no_match, restored, unit_mismatch):
+def load_aliases():
+    """Optional search-term overrides (kroger_aliases.json)."""
+    try:
+        with open("kroger_aliases.json") as f:
+            return {k: v for k, v in json.load(f).items() if not k.startswith("_")}
+    except FileNotFoundError:
+        return {}
+
+
+def load_new_targets(existing_names):
+    """Targets from exotic_targets.json that are not in prices_us.json yet. Kroger gets the
+    first try; one that finds nothing is not added (the Apify step handles it later)."""
+    try:
+        with open("exotic_targets.json") as f:
+            targets = json.load(f)["targets"]
+    except FileNotFoundError:
+        return []
+    return [t for t in targets if not t.get("replaces") and t["name"] not in existing_names]
+
+
+def slug(name):
+    return "".join(c if c.isalnum() else "-" for c in name.lower()).strip("-") + "-us"
+
+
+def write_report(path, store_name, total, counts, rejected, no_match, restored, unit_mismatch, new_added=None):
     report = {
         "generatedAt": datetime.now(timezone.utc).isoformat(),
         "store": store_name,
@@ -112,6 +136,7 @@ def write_report(path, store_name, total, counts, rejected, no_match, restored, 
         "noMatch": no_match,
         "restoredFromBaseline": restored,
         "noBaselineUnitMismatch": unit_mismatch,
+        "newTargetsAdded": new_added or [],
     }
     with open(path, "w") as f:
         json.dump(report, f, indent=2)
@@ -121,6 +146,10 @@ def main():
     with open("prices_us.json") as f:
         ingredients = json.load(f)
     baseline = load_baseline()
+    aliases = load_aliases()
+    new_targets = load_new_targets({i["name"] for i in ingredients})
+    existing_count = len(ingredients)
+    new_added = []
 
     print(f"Loaded {len(ingredients)} ingredients")
 
@@ -130,10 +159,16 @@ def main():
     counts = {"accepted": 0, "rejected": 0, "no_match": 0, "error": 0}
     rejected, no_match, restored, unit_mismatch = [], [], [], []
 
-    for i, ingredient in enumerate(ingredients):
+    # New targets are scanned after the existing entries; they join the file only if accepted.
+    queue = [(i, False) for i in ingredients] + [
+        ({"id": slug(t["name"]), "name": t["name"], "category": t["category"], "priceUsd": 0,
+          "priceUnit": t["priceUnit"], "countryCode": "US", "city": None, "source": "kroger",
+          "updatedAt": 0, "densityGPerCup": None}, True) for t in new_targets]
+
+    for i, (ingredient, is_new) in enumerate(queue):
         name = ingredient["name"]
         base = baseline.get(name)
-        print(f"[{i+1}/{len(ingredients)}] {name}...", end=" ")
+        print(f"[{i+1}/{len(queue)}] {name}...", end=" ")
 
         # Keep the entry's current unit (the scan never switches units). The baseline is
         # only usable for the band check when it is priced in the same unit.
@@ -145,7 +180,7 @@ def main():
 
         # Self-heal: a stored price with no accepted history that is far outside the
         # baseline band (for example a bad value from an earlier run) goes back to baseline.
-        if base_price is not None and last_good is None:
+        if base_price is not None and last_good is None and not is_new:
             ok, _, _ = guardrails.evaluate(ingredient["priceUsd"], base_price)
             if not ok:
                 for field in ("priceUsd", "priceUnit", "source", "updatedAt", "densityGPerCup"):
@@ -153,11 +188,14 @@ def main():
                 restored.append({"name": name, "restoredPriceUsd": base["priceUsd"]})
 
         try:
-            products = search_products(token, store_id, name)
-            match, rejections = guardrails.select_candidate(name, products, unit, base_price, last_good)
+            term = aliases.get(name, name)
+            products = search_products(token, store_id, term)
+            match, rejections = guardrails.select_candidate(term, products, unit, base_price, last_good)
             status = guardrails.classify(match, rejections)
 
             if status == "accepted":
+                if is_new and match["confidence"] == "high":
+                    match["confidence"] = "medium"   # no baseline to check a new item against
                 ingredient["priceUsd"] = match["price"]
                 ingredient["priceUnit"] = match["unit"]
                 ingredient["source"] = "kroger"
@@ -169,6 +207,9 @@ def main():
                 ingredient["productName"] = match["description"]
                 ingredient["sizeText"] = match["size"]
                 ingredient["store"] = store_name
+                if is_new:
+                    ingredients.append(ingredient)
+                    new_added.append(name)
                 print(f"${match['price']:.2f}/{match['unit']} [{match['confidence']}] ({match['description'][:40]})")
             elif status == "rejected":
                 print(f"REJECTED ({rejections[-1]['reason']})")
@@ -185,12 +226,12 @@ def main():
         # Polite delay — stay well under 1600/day limit
         time.sleep(0.5)
 
-    write_report("rejected.json", store_name, len(ingredients), counts, rejected, no_match, restored, unit_mismatch)
+    write_report("rejected.json", store_name, len(queue), counts, rejected, no_match, restored, unit_mismatch, new_added)
 
     print(f"\nDone: {counts['accepted']} accepted, {counts['rejected']} rejected, "
           f"{counts['no_match']} no match, {counts['error']} errors, {len(restored)} restored from baseline")
 
-    if guardrails.should_fail(counts["rejected"], len(ingredients), MAX_REJECT_SHARE):
+    if guardrails.should_fail(counts["rejected"], existing_count, MAX_REJECT_SHARE):
         print(f"FAILED: more than {MAX_REJECT_SHARE:.0%} of ingredients were rejected. "
               f"prices_us.json was not written. See rejected.json.")
         sys.exit(1)

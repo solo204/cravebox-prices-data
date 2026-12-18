@@ -1,0 +1,18 @@
+{
+  "_note": "Kroger search term for ingredients whose own name finds nothing (e.g. 'canned tuna' is sold as 'Chunk Light Tuna'). The term is used for the search and the relevance check. Prices are still stored under the ingredient name.",
+  "canned tuna": "tuna",
+  "canned corn": "whole kernel corn",
+  "canned pumpkin": "pumpkin",
+  "canned jackfruit": "jackfruit",
+  "breadcrumbs": "bread crumbs",
+  "panko breadcrumbs": "panko",
+  "swiss chard": "chard",
+  "red pepper flakes": "crushed red pepper",
+  "wonton wrappers": "wonton",
+  "tapioca starch": "tapioca",
+  "miso paste": "miso",
+  "white miso paste": "white miso",
+  "red miso paste": "red miso",
+  "daikon radish": "daikon",
+  "japanese mayonnaise": "kewpie"
+}
