@@ -2,7 +2,7 @@ name: Fetch Kroger Prices
 
 on:
   schedule:
-    - cron: '0 6 * * 0'   # Every Sunday at 6am UTC
+    - cron: '0 6 1,15 * *'   # 1st and 15th of each month, 6am UTC (about every 2 weeks)
   workflow_dispatch:        # Allow manual trigger from GitHub UI
 
 jobs:
