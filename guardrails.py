@@ -1,0 +1,191 @@
+"""
+Guardrails for the weekly Kroger price scan.
+
+Pure functions only: no network access and no environment variables, so they
+can be unit tested offline (see tests/test_guardrails.py).
+
+How a candidate price is judged:
+  1. Relevance  - the product description must contain every meaningful word of
+                  the ingredient name.
+  2. Normalizing - the package price is converted to the entry's unit
+                  (per lb, or per package for "each" / "dozen" items).
+  3. Baseline band - the price must be within BAND_REJECT x of the bundled
+                  BLS/USDA baseline (wide, because California runs above the
+                  national averages). Beyond BAND_FLAG x it is accepted but
+                  marked confidence "low".
+  4. Change limit - the price must be within CHANGE_LIMIT x of the last
+                  accepted price, when there is one.
+"""
+import re
+
+ABS_MIN, ABS_MAX = 0.01, 500.0
+BAND_REJECT = 4.0
+BAND_FLAG = 2.0
+CHANGE_LIMIT = 2.0
+
+G_PER_LB = 453.592
+G_PER_OZ = 28.3495
+_WEIGHT_G = {
+    "lb": G_PER_LB, "lbs": G_PER_LB, "pound": G_PER_LB, "pounds": G_PER_LB,
+    "oz": G_PER_OZ, "ounce": G_PER_OZ, "ounces": G_PER_OZ,
+    "g": 1.0, "gram": 1.0, "grams": 1.0, "kg": 1000.0,
+}
+# Volume to millilitres. Converted to grams assuming water density, so results
+# are marked approximate.
+_VOLUME_ML = {"ml": 1.0, "l": 1000.0, "fl oz": 29.5735, "pt": 473.176, "qt": 946.353, "gal": 3785.41}
+_STOPWORDS = {"a", "an", "and", "of", "the", "fresh", "raw"}
+
+# Rejection reasons that count against the "too many rejected" check.
+GUARDRAIL_REASONS = {"outside_baseline_band", "change_limit", "out_of_absolute_range", "size_unparsed"}
+
+
+# -- relevance ----------------------------------------------------------------
+
+def _norm(word):
+    if len(word) > 4 and word.endswith("ies"):
+        return word[:-3] + "y"
+    if len(word) > 4 and word.endswith(("oes", "ches", "shes", "xes")):
+        return word[:-2]
+    if len(word) > 3 and word.endswith("s") and not word.endswith("ss"):
+        return word[:-1]
+    return word
+
+
+def _tokens(text):
+    return re.findall(r"[a-z]+", (text or "").lower())
+
+
+def relevance_ok(query, description):
+    """True if every meaningful word of the query appears in the description."""
+    want = [_norm(w) for w in _tokens(query) if w not in _STOPWORDS]
+    have = {_norm(w) for w in _tokens(description)}
+    return bool(want) and all(w in have for w in want)
+
+
+# -- sizes and units ----------------------------------------------------------
+
+def parse_size(text):
+    """Parse a Kroger size string. Returns {"grams", "count", "approx"} (None when unknown)."""
+    t = (text or "").lower().replace("\u00d7", "x").strip()
+    out = {"grams": None, "count": None, "approx": False}
+    if not t:
+        return out
+
+    mult = 1.0
+    m = re.search(r"(\d+)\s*x\s*(?=\d)", t)       # "3 x 0.25 oz"
+    if m:
+        mult = float(m.group(1))
+        t = t[m.end():]
+
+    m = re.search(r"(\d+(?:\.\d+)?)\s*(fl\.?\s*oz|ml|l|gal|qt|pt)\b", t)
+    if m:
+        unit = re.sub(r"\.|\s+", " ", m.group(2)).strip()
+        unit = "fl oz" if unit.startswith("fl") else unit
+        out["grams"] = float(m.group(1)) * _VOLUME_ML[unit] * mult
+        out["approx"] = True
+    else:
+        m = re.search(r"(\d+(?:\.\d+)?)\s*(lbs?|pounds?|oz|ounces?|grams?|kg|g)\b", t)
+        if m:
+            out["grams"] = float(m.group(1)) * _WEIGHT_G[m.group(2)] * mult
+
+    m = re.search(r"(\d+)\s*(?:ct|count|pk|pack|pieces?)\b", t)
+    if m:
+        out["count"] = int(m.group(1))
+    elif "dozen" in t:
+        out["count"] = 12
+    elif re.search(r"\b(each|ea)\b", t):
+        out["count"] = 1
+    return out
+
+
+def normalize_price(price, size_text, price_unit):
+    """
+    Convert a package price into the entry's unit.
+    Returns (result, error). result has price, unit, packageGrams, packageCount, approx.
+    """
+    s = parse_size(size_text)
+    unit = (price_unit or "").lower()
+    grams = round(s["grams"]) if s["grams"] else None
+
+    if unit in ("lb", "lbs"):
+        if not s["grams"]:
+            return None, "size_unparsed"
+        per_lb = price / (s["grams"] / G_PER_LB)
+        return {"price": round(per_lb, 2), "unit": "lb", "packageGrams": grams,
+                "packageCount": s["count"], "approx": s["approx"]}, None
+
+    if unit == "dozen" and s["count"] and s["count"] != 12:
+        price = price * 12 / s["count"]
+    return {"price": round(price, 2), "unit": unit, "packageGrams": grams,
+            "packageCount": s["count"], "approx": s["approx"]}, None
+
+
+# -- price checks -------------------------------------------------------------
+
+def evaluate(price, baseline=None, last_good=None, approx=False):
+    """Returns (accepted, confidence, reason)."""
+    if not (ABS_MIN < price < ABS_MAX):
+        return False, None, "out_of_absolute_range"
+    confidence = "high"
+    if baseline and baseline > 0:
+        r = price / baseline
+        if r > BAND_REJECT or r < 1 / BAND_REJECT:
+            return False, None, "outside_baseline_band"
+        if r > BAND_FLAG or r < 1 / BAND_FLAG:
+            confidence = "low"
+    if last_good and last_good > 0:
+        r = price / last_good
+        if r > CHANGE_LIMIT or r < 1 / CHANGE_LIMIT:
+            return False, None, "change_limit"
+    if approx and confidence == "high":
+        confidence = "medium"
+    return True, confidence, None
+
+
+def select_candidate(query, products, price_unit, baseline=None, last_good=None):
+    """
+    Pick the first product that passes every check.
+    `products` uses Kroger's response shape:
+      {"description": str, "items": [{"price": {"regular": float}, "size": str}]}
+    Returns (match or None, list of rejection records).
+    """
+    rejections = []
+    for product in products:
+        desc = product.get("description", "")
+        if not relevance_ok(query, desc):
+            rejections.append({"reason": "not_relevant", "description": desc})
+            continue
+        for item in product.get("items", []):
+            regular = (item.get("price") or {}).get("regular")
+            if not regular or regular <= 0:
+                continue
+            size = item.get("size", "")
+            norm, err = normalize_price(regular, size, price_unit)
+            if err:
+                rejections.append({"reason": err, "description": desc, "size": size})
+                break
+            ok, confidence, reason = evaluate(norm["price"], baseline, last_good, norm["approx"])
+            if ok:
+                return {
+                    "price": norm["price"], "unit": norm["unit"],
+                    "packageGrams": norm["packageGrams"], "packageCount": norm["packageCount"],
+                    "confidence": confidence, "description": desc, "size": size,
+                }, rejections
+            rejections.append({"reason": reason, "description": desc, "size": size,
+                               "candidatePrice": norm["price"], "unit": norm["unit"]})
+            break
+    return None, rejections
+
+
+def classify(match, rejections):
+    """accepted | rejected (a guardrail fired) | no_match (nothing relevant found)."""
+    if match:
+        return "accepted"
+    if any(r["reason"] in GUARDRAIL_REASONS for r in rejections):
+        return "rejected"
+    return "no_match"
+
+
+def should_fail(rejected_count, total, max_share):
+    """True when too many ingredients were rejected for the run to be published."""
+    return total > 0 and (rejected_count / total) > max_share

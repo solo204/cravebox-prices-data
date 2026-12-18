@@ -1,17 +1,35 @@
 """
 Fetch real retail prices from Kroger API for all ingredients in prices_us.json.
 Uses client_credentials OAuth2 flow (no user login required).
+
+Prices come from one California store (a Ralphs by default) so the numbers are
+California prices. Every candidate price goes through guardrails.py before it
+is accepted; anything rejected is written to rejected.json instead.
+
+Environment (all optional except the Kroger credentials):
+  KROGER_ZIP         ZIP code to search near          (default 90012, Los Angeles)
+  KROGER_CHAIN       Kroger banner to search          (default RALPHS)
+  MAX_REJECT_SHARE   fail the run, without writing prices, when more than this
+                     share of ingredients is rejected (default 0.30)
 """
 
 import json
 import os
+import sys
 import time
 import requests
 from base64 import b64encode
+from datetime import datetime, timezone
+
+import guardrails
 
 CLIENT_ID = os.environ["KROGER_CLIENT_ID"]
 CLIENT_SECRET = os.environ["KROGER_CLIENT_SECRET"]
 BASE_URL = "https://api.kroger.com/v1"
+
+STORE_ZIP = os.environ.get("KROGER_ZIP") or "90012"
+STORE_CHAIN = os.environ.get("KROGER_CHAIN") or "RALPHS"
+MAX_REJECT_SHARE = float(os.environ.get("MAX_REJECT_SHARE") or 0.30)
 
 # ── Auth ──────────────────────────────────────────────────────────────────────
 
@@ -31,144 +49,154 @@ def get_token():
 
 # ── Store lookup (required for price data) ────────────────────────────────────
 
-def get_store_id(token):
-    """Pick a large Kroger store in a mid-size US city for representative prices."""
+def get_store(token):
+    """Find a store of the configured banner near the configured ZIP."""
     r = requests.get(
         f"{BASE_URL}/locations",
         headers={"Authorization": f"Bearer {token}"},
         params={
-            "filter.zipCode.near": "43215",   # Columbus, OH — Kroger HQ area
+            "filter.zipCode.near": STORE_ZIP,
             "filter.limit": 1,
-            "filter.chain": "KROGER",
+            "filter.chain": STORE_CHAIN,
         },
     )
     r.raise_for_status()
     locations = r.json().get("data", [])
     if not locations:
-        raise RuntimeError("No Kroger locations found")
+        # Fail loudly: silently falling back to another region would publish the wrong prices.
+        raise RuntimeError(f"No {STORE_CHAIN} stores found near {STORE_ZIP}")
     store_id = locations[0]["locationId"]
-    print(f"Using store: {locations[0].get('name', store_id)} ({store_id})")
-    return store_id
+    store_name = locations[0].get("name", store_id)
+    print(f"Using store: {store_name} ({store_id}) near {STORE_ZIP}")
+    return store_id, store_name
 
 
 # ── Price lookup ──────────────────────────────────────────────────────────────
 
-def search_product(token, store_id, ingredient_name):
-    """Search for a product and return the best price match."""
+def search_products(token, store_id, ingredient_name):
+    """Return up to 10 products for an ingredient (Kroger response shape)."""
     r = requests.get(
         f"{BASE_URL}/products",
         headers={"Authorization": f"Bearer {token}"},
         params={
             "filter.term": ingredient_name,
             "filter.locationId": store_id,
-            "filter.limit": 5,
+            "filter.limit": 10,
             "filter.fulfillment": "ais",   # in-store
         },
     )
     if r.status_code == 429:
         print(f"  Rate limited — sleeping 60s")
         time.sleep(60)
-        return search_product(token, store_id, ingredient_name)
+        return search_products(token, store_id, ingredient_name)
     if r.status_code != 200:
-        return None
-
-    products = r.json().get("data", [])
-    if not products:
-        return None
-
-    # Pick first product that has a price
-    for product in products:
-        items = product.get("items", [])
-        for item in items:
-            price_info = item.get("price", {})
-            regular = price_info.get("regular")
-            size = item.get("size", "")
-            if regular and regular > 0:
-                return {
-                    "price": regular,
-                    "size": size,
-                    "description": product.get("description", ""),
-                }
-    return None
-
-
-def parse_unit_and_price(match, ingredient):
-    """
-    Normalize Kroger price to match our priceUnit schema.
-    Kroger returns price per package; we convert to price per lb/each/dozen.
-    """
-    price = match["price"]
-    size = match["size"].lower().strip()
-    price_unit = ingredient["priceUnit"]
-
-    # For "each" items (canned goods, bottles, loaves) — use package price directly
-    if price_unit in ("each", "dozen"):
-        return price, price_unit
-
-    # For lb-priced items, try to extract weight from size string and normalize
-    import re
-    oz_match = re.search(r"(\d+(?:\.\d+)?)\s*oz", size)
-    lb_match = re.search(r"(\d+(?:\.\d+)?)\s*lb", size)
-
-    if lb_match:
-        pkg_lbs = float(lb_match.group(1))
-        return round(price / pkg_lbs, 2), "lb"
-    elif oz_match:
-        pkg_oz = float(oz_match.group(1))
-        pkg_lbs = pkg_oz / 16.0
-        if pkg_lbs > 0:
-            return round(price / pkg_lbs, 2), "lb"
-
-    # Fallback: return raw price, keep existing unit
-    return price, price_unit
+        return []
+    return r.json().get("data", [])
 
 
 # ── Main ──────────────────────────────────────────────────────────────────────
 
+def load_baseline():
+    """Bundled BLS/USDA reference prices, used for the sanity band."""
+    with open("baseline_prices.json") as f:
+        return {p["name"]: p for p in json.load(f)}
+
+
+def write_report(path, store_name, total, counts, rejected, no_match, restored, unit_mismatch):
+    report = {
+        "generatedAt": datetime.now(timezone.utc).isoformat(),
+        "store": store_name,
+        "zip": STORE_ZIP,
+        "totals": {"ingredients": total, **counts},
+        "rejected": rejected,
+        "noMatch": no_match,
+        "restoredFromBaseline": restored,
+        "noBaselineUnitMismatch": unit_mismatch,
+    }
+    with open(path, "w") as f:
+        json.dump(report, f, indent=2)
+
+
 def main():
     with open("prices_us.json") as f:
         ingredients = json.load(f)
+    baseline = load_baseline()
 
     print(f"Loaded {len(ingredients)} ingredients")
 
     token = get_token()
-    store_id = get_store_id(token)
+    store_id, store_name = get_store(token)
 
-    updated = 0
-    failed = 0
+    counts = {"accepted": 0, "rejected": 0, "no_match": 0, "error": 0}
+    rejected, no_match, restored, unit_mismatch = [], [], [], []
 
     for i, ingredient in enumerate(ingredients):
         name = ingredient["name"]
+        base = baseline.get(name)
         print(f"[{i+1}/{len(ingredients)}] {name}...", end=" ")
 
+        # Keep the entry's current unit (the scan never switches units). The baseline is
+        # only usable for the band check when it is priced in the same unit.
+        unit = ingredient["priceUnit"]
+        base_price = base["priceUsd"] if base and base["priceUnit"] == unit else None
+        if base and base_price is None:
+            unit_mismatch.append({"name": name, "unit": unit, "baselineUnit": base["priceUnit"]})
+        last_good = ingredient.get("lastGoodPriceUsd")
+
+        # Self-heal: a stored price with no accepted history that is far outside the
+        # baseline band (for example a bad value from an earlier run) goes back to baseline.
+        if base_price is not None and last_good is None:
+            ok, _, _ = guardrails.evaluate(ingredient["priceUsd"], base_price)
+            if not ok:
+                for field in ("priceUsd", "priceUnit", "source", "updatedAt", "densityGPerCup"):
+                    ingredient[field] = base.get(field)
+                restored.append({"name": name, "restoredPriceUsd": base["priceUsd"]})
+
         try:
-            match = search_product(token, store_id, name)
-            if match:
-                price, unit = parse_unit_and_price(match, ingredient)
-                if price and 0.01 < price < 500:   # sanity check
-                    ingredient["priceUsd"] = price
-                    ingredient["priceUnit"] = unit
-                    ingredient["source"] = "kroger"
-                    ingredient["updatedAt"] = int(time.time() * 1000)
-                    print(f"${price:.2f}/{unit} ({match['description'][:40]})")
-                    updated += 1
-                else:
-                    print(f"skipped (price out of range: ${price})")
-                    failed += 1
+            products = search_products(token, store_id, name)
+            match, rejections = guardrails.select_candidate(name, products, unit, base_price, last_good)
+            status = guardrails.classify(match, rejections)
+
+            if status == "accepted":
+                ingredient["priceUsd"] = match["price"]
+                ingredient["priceUnit"] = match["unit"]
+                ingredient["source"] = "kroger"
+                ingredient["updatedAt"] = int(time.time() * 1000)
+                ingredient["lastGoodPriceUsd"] = match["price"]
+                ingredient["confidence"] = match["confidence"]
+                ingredient["packageGrams"] = match["packageGrams"]
+                ingredient["packageCount"] = match["packageCount"]
+                ingredient["productName"] = match["description"]
+                ingredient["sizeText"] = match["size"]
+                ingredient["store"] = store_name
+                print(f"${match['price']:.2f}/{match['unit']} [{match['confidence']}] ({match['description'][:40]})")
+            elif status == "rejected":
+                print(f"REJECTED ({rejections[-1]['reason']})")
+                rejected.append({"name": name, "reference": base_price, "lastGood": last_good,
+                                 "unit": unit, "candidates": rejections})
             else:
                 print("no match")
-                failed += 1
+                no_match.append(name)
+            counts[status] += 1
         except Exception as e:
             print(f"error: {e}")
-            failed += 1
+            counts["error"] += 1
 
         # Polite delay — stay well under 1600/day limit
         time.sleep(0.5)
 
+    write_report("rejected.json", store_name, len(ingredients), counts, rejected, no_match, restored, unit_mismatch)
+
+    print(f"\nDone: {counts['accepted']} accepted, {counts['rejected']} rejected, "
+          f"{counts['no_match']} no match, {counts['error']} errors, {len(restored)} restored from baseline")
+
+    if guardrails.should_fail(counts["rejected"], len(ingredients), MAX_REJECT_SHARE):
+        print(f"FAILED: more than {MAX_REJECT_SHARE:.0%} of ingredients were rejected. "
+              f"prices_us.json was not written. See rejected.json.")
+        sys.exit(1)
+
     with open("prices_us.json", "w") as f:
         json.dump(ingredients, f, indent=2)
-
-    print(f"\nDone: {updated} updated, {failed} not matched")
 
 
 if __name__ == "__main__":

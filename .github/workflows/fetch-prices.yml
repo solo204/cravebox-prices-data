@@ -23,11 +23,26 @@ jobs:
       - name: Install dependencies
         run: pip install requests
 
+      - name: Run guardrail tests
+        run: python -m unittest discover -s tests
+
       - name: Fetch prices from Kroger API
         env:
           KROGER_CLIENT_ID: ${{ secrets.KROGER_CLIENT_ID }}
           KROGER_CLIENT_SECRET: ${{ secrets.KROGER_CLIENT_SECRET }}
+          # Optional repository variables. Defaults are in fetch_prices.py (Ralphs near 90012).
+          KROGER_ZIP: ${{ vars.KROGER_ZIP }}
+          KROGER_CHAIN: ${{ vars.KROGER_CHAIN }}
+          MAX_REJECT_SHARE: ${{ vars.MAX_REJECT_SHARE }}
         run: python fetch_prices.py
+
+      - name: Upload rejection report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rejected-prices
+          path: rejected.json
+          if-no-files-found: ignore
 
       - name: Commit updated prices
         run: |
