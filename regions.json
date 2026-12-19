@@ -1,0 +1,212 @@
+{
+ "source": "BEA Regional Price Parities, goods, 2025 (SARPP line 2)",
+ "base": "CA",
+ "baseRpp": 104.619,
+ "released": "2026-12-10",
+ "regions": {
+  "AK": {
+   "name": "Alaska",
+   "factor": 1.069
+  },
+  "AL": {
+   "name": "Alabama",
+   "factor": 0.918
+  },
+  "AR": {
+   "name": "Arkansas",
+   "factor": 0.877
+  },
+  "AZ": {
+   "name": "Arizona",
+   "factor": 0.914
+  },
+  "CA": {
+   "name": "California",
+   "factor": 1.0
+  },
+  "CO": {
+   "name": "Colorado",
+   "factor": 0.963
+  },
+  "CT": {
+   "name": "Connecticut",
+   "factor": 0.96
+  },
+  "DC": {
+   "name": "District of Columbia",
+   "factor": 1.022
+  },
+  "DE": {
+   "name": "Delaware",
+   "factor": 0.924
+  },
+  "FL": {
+   "name": "Florida",
+   "factor": 0.934
+  },
+  "GA": {
+   "name": "Georgia",
+   "factor": 0.922
+  },
+  "HI": {
+   "name": "Hawaii",
+   "factor": 1.087
+  },
+  "IA": {
+   "name": "Iowa",
+   "factor": 0.892
+  },
+  "ID": {
+   "name": "Idaho",
+   "factor": 0.95
+  },
+  "IL": {
+   "name": "Illinois",
+   "factor": 1.001
+  },
+  "IN": {
+   "name": "Indiana",
+   "factor": 0.92
+  },
+  "KS": {
+   "name": "Kansas",
+   "factor": 0.895
+  },
+  "KY": {
+   "name": "Kentucky",
+   "factor": 0.918
+  },
+  "LA": {
+   "name": "Louisiana",
+   "factor": 0.882
+  },
+  "MA": {
+   "name": "Massachusetts",
+   "factor": 0.972
+  },
+  "MD": {
+   "name": "Maryland",
+   "factor": 0.981
+  },
+  "ME": {
+   "name": "Maine",
+   "factor": 0.945
+  },
+  "MI": {
+   "name": "Michigan",
+   "factor": 0.921
+  },
+  "MN": {
+   "name": "Minnesota",
+   "factor": 0.99
+  },
+  "MO": {
+   "name": "Missouri",
+   "factor": 0.925
+  },
+  "MS": {
+   "name": "Mississippi",
+   "factor": 0.917
+  },
+  "MT": {
+   "name": "Montana",
+   "factor": 0.942
+  },
+  "NC": {
+   "name": "North Carolina",
+   "factor": 0.907
+  },
+  "ND": {
+   "name": "North Dakota",
+   "factor": 0.909
+  },
+  "NE": {
+   "name": "Nebraska",
+   "factor": 0.899
+  },
+  "NH": {
+   "name": "New Hampshire",
+   "factor": 0.962
+  },
+  "NJ": {
+   "name": "New Jersey",
+   "factor": 1.037
+  },
+  "NM": {
+   "name": "New Mexico",
+   "factor": 0.932
+  },
+  "NV": {
+   "name": "Nevada",
+   "factor": 0.939
+  },
+  "NY": {
+   "name": "New York",
+   "factor": 1.034
+  },
+  "OH": {
+   "name": "Ohio",
+   "factor": 0.909
+  },
+  "OK": {
+   "name": "Oklahoma",
+   "factor": 0.878
+  },
+  "OR": {
+   "name": "Oregon",
+   "factor": 1.013
+  },
+  "PA": {
+   "name": "Pennsylvania",
+   "factor": 0.962
+  },
+  "RI": {
+   "name": "Rhode Island",
+   "factor": 0.957
+  },
+  "SC": {
+   "name": "South Carolina",
+   "factor": 0.902
+  },
+  "SD": {
+   "name": "South Dakota",
+   "factor": 0.899
+  },
+  "TN": {
+   "name": "Tennessee",
+   "factor": 0.915
+  },
+  "TX": {
+   "name": "Texas",
+   "factor": 0.919
+  },
+  "UT": {
+   "name": "Utah",
+   "factor": 0.969
+  },
+  "VA": {
+   "name": "Virginia",
+   "factor": 0.949
+  },
+  "VT": {
+   "name": "Vermont",
+   "factor": 0.943
+  },
+  "WA": {
+   "name": "Washington",
+   "factor": 1.016
+  },
+  "WI": {
+   "name": "Wisconsin",
+   "factor": 0.918
+  },
+  "WV": {
+   "name": "West Virginia",
+   "factor": 0.906
+  },
+  "WY": {
+   "name": "Wyoming",
+   "factor": 0.928
+  }
+ }
+}
