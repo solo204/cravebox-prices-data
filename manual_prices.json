@@ -762,6 +762,54 @@
       "store": "Kroger/Walmart/Target listings (range 3.97-4.69)",
       "date": "2026-12-19",
       "note": "Mezzetta sliced golden greek jar"
+    },
+    {
+      "name": "ground beef",
+      "category": "meat",
+      "priceUnit": "lb",
+      "recipeCount": null,
+      "currentInFile": "kroger",
+      "priceUsd": 8.99,
+      "sizeText": "1 lb",
+      "store": "Ralphs CA (Kroger 80/20 tray)",
+      "date": "2026-12-19",
+      "note": "list price; $6.79 on sale. Replaces Simple Truth grass-fed 93/7 at $10.49"
+    },
+    {
+      "name": "chicken breast",
+      "category": "meat",
+      "priceUnit": "lb",
+      "recipeCount": null,
+      "currentInFile": "kroger",
+      "priceUsd": 3.99,
+      "sizeText": "1 lb",
+      "store": "Ralphs/Food 4 Less CA (value pack)",
+      "date": "2026-12-19",
+      "note": "Heritage Farm $3.29, Kroger thin-sliced $4.00. Replaces Foster Farms free range $9.99"
+    },
+    {
+      "name": "salmon",
+      "category": "seafood",
+      "priceUnit": "lb",
+      "recipeCount": null,
+      "currentInFile": "kroger",
+      "priceUsd": 11.99,
+      "sizeText": "1 lb",
+      "store": "Ralphs CA (farm-raised Atlantic fillet)",
+      "date": "2026-12-19",
+      "note": "range $10.09-16.79 by ZIP. Replaces wild sockeye $20.00"
+    },
+    {
+      "name": "frozen cranberries",
+      "category": "produce",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "kroger",
+      "priceUsd": 2.58,
+      "sizeText": "12 oz",
+      "store": "H-E-B listing (no CA price found)",
+      "date": "2026-12-19",
+      "note": "Flav R Pac frozen whole cranberries; prevents match to dried cranberries"
     }
   ]
 }
