@@ -31,8 +31,10 @@ class PreparedFoodTests(unittest.TestCase):
         self.assertFalse(g.relevance_ok("eggplant", "Ready to Cook Eggplant Parmesan"))
         self.assertFalse(g.relevance_ok("kale", "Chopped Kale Bagged Salad Kit"))
         self.assertFalse(g.relevance_ok("bacon", "Kroger Hickory Smoked Beef Bacon"))
+        self.assertFalse(g.relevance_ok("sesame seeds", "St Pierre Sesame Seed Brioche Burger Buns"))
 
     def test_word_in_query_is_allowed(self):
+        self.assertTrue(g.relevance_ok("hamburger buns", "Kroger Hamburger Buns 8 ct"))
         self.assertTrue(g.relevance_ok("parmesan", "Kroger Grated Parmesan Cheese"))
         self.assertTrue(g.relevance_ok("bacon", "Kroger Hickory Smoked Bacon"))
         self.assertTrue(g.relevance_ok("kale", "Organic Kale Bunch"))

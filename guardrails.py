@@ -36,7 +36,8 @@ _VOLUME_ML = {"ml": 1.0, "l": 1000.0, "fl oz": 29.5735, "pt": 473.176, "qt": 946
 _STOPWORDS = {"a", "an", "and", "of", "the", "fresh", "raw"}
 # Words that mark a prepared or different product. A product containing one is
 # rejected unless the ingredient name itself contains that word.
-_PREPARED_WORDS = {"lunchmeat", "deli", "salad", "kit", "parmesan", "sandwich", "pizza", "dinner", "entree", "meal"}
+_PREPARED_WORDS = {"lunchmeat", "deli", "salad", "kit", "parmesan", "sandwich", "pizza", "dinner", "entree", "meal",
+                   "bun", "buns", "brioche", "burger"}
 # Extra exclusions for specific ingredients (e.g. beef bacon is not bacon).
 _QUERY_EXCLUDES = {"bacon": {"beef", "turkey"}}
 
