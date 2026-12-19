@@ -207,3 +207,14 @@ def classify(match, rejections):
 def should_fail(rejected_count, total, max_share):
     """True when too many ingredients were rejected for the run to be published."""
     return total > 0 and (rejected_count / total) > max_share
+
+
+MANUAL_FRESH_DAYS = 60
+
+
+def manual_is_fresh(entry, now_ms):
+    """A hand-entered price younger than MANUAL_FRESH_DAYS is never overwritten by a scan."""
+    if not entry or entry.get("source") != "manual":
+        return False
+    age_days = (now_ms - (entry.get("updatedAt") or 0)) / 86400000
+    return age_days <= MANUAL_FRESH_DAYS

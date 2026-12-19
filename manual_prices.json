@@ -1,0 +1,263 @@
+{
+  "_howto": [
+    "Fill priceUsd, sizeText, store and date for each item you can find. Leave an item blank to skip it.",
+    "priceUsd = the shelf price of ONE package, in dollars (not per pound).",
+    "sizeText = the package size as printed, e.g. '8 oz', '1 lb', '3.5 oz (100g)', '12 fl oz'. For lb items (green chilies, thai chile, beef shank, guanciale) the script turns package price and size into a price per lb.",
+    "store = where you saw the price (e.g. 'Ralphs LA', 'Vons', 'Instacart', 'Amazon'). date = YYYY-MM-DD.",
+    "Use regular shelf prices, not sale prices. Never guess: blank is better than a made-up number.",
+    "Run:  python apply_manual.py            (preview)   |   python apply_manual.py --write"
+  ],
+  "items": [
+    {
+      "name": "green chilies",
+      "priceUnit": "lb",
+      "recipeCount": 950,
+      "currentInFile": "none",
+      "priceUsd": 4.99,
+      "sizeText": "1 lb",
+      "store": "QFC (WA)",
+      "date": "2026-12-19",
+      "note": "serrano, qfc.com; not CA; web search, not a CA shelf check unless marked CA"
+    },
+    {
+      "name": "curry leaves",
+      "priceUnit": "each",
+      "recipeCount": 288,
+      "currentInFile": "none",
+      "priceUsd": 1.98,
+      "sizeText": "1.5 oz",
+      "store": "H-E-B (TX)",
+      "date": "2026-12-19",
+      "note": "heb.com; not CA; web search, not a CA shelf check unless marked CA"
+    },
+    {
+      "name": "thai chile",
+      "priceUnit": "lb",
+      "recipeCount": 223,
+      "currentInFile": "none",
+      "priceUsd": 7.99,
+      "sizeText": "1 lb",
+      "store": "Lunds & Byerlys (MN)",
+      "date": "2026-12-19",
+      "note": "lundsandbyerlys.com; not CA; web search, not a CA shelf check unless marked CA"
+    },
+    {
+      "name": "sherry vinegar",
+      "priceUnit": "each",
+      "recipeCount": 201,
+      "currentInFile": "none",
+      "priceUsd": 18.95,
+      "sizeText": "375 ml",
+      "store": "Chef Shop (online)",
+      "date": "2026-12-19",
+      "note": "Sanchez Romate Reserva; premium, excl. shipping; web search, not a CA shelf check unless marked CA"
+    },
+    {
+      "name": "kaffir lime leaves",
+      "priceUnit": "each",
+      "recipeCount": 133,
+      "currentInFile": "3.99 each (estimate)",
+      "priceUsd": null,
+      "sizeText": "",
+      "store": "",
+      "date": ""
+    },
+    {
+      "name": "palm sugar",
+      "priceUnit": "each",
+      "recipeCount": 122,
+      "currentInFile": "3.99 each (kroger)",
+      "priceUsd": 5.49,
+      "sizeText": "1 lb",
+      "store": "Weee!",
+      "date": "2026-12-19",
+      "note": "Duong Thot Not 1 lb; delivery; web search, not a CA shelf check unless marked CA"
+    },
+    {
+      "name": "masa harina",
+      "priceUnit": "each",
+      "recipeCount": 100,
+      "currentInFile": "none",
+      "priceUsd": 4.79,
+      "sizeText": "4 lb",
+      "store": "Ralphs (CA)",
+      "date": "2026-12-19",
+      "note": "MASECA Nixtamasa Instant Corn Masa Flour 4 lb, ralphs.com search 2026-12-19"
+    },
+    {
+      "name": "galangal",
+      "priceUnit": "each",
+      "recipeCount": 88,
+      "currentInFile": "3.99 each (estimate)",
+      "priceUsd": null,
+      "sizeText": "",
+      "store": "",
+      "date": ""
+    },
+    {
+      "name": "tamarind paste",
+      "priceUnit": "each",
+      "recipeCount": 84,
+      "currentInFile": "4.99 each (estimate)",
+      "priceUsd": 3.59,
+      "sizeText": "7 oz",
+      "store": "Weee!",
+      "date": "2026-12-19",
+      "note": "Tamicon concentrate; web search, not a CA shelf check unless marked CA"
+    },
+    {
+      "name": "preserved lemon",
+      "priceUnit": "each",
+      "recipeCount": 63,
+      "currentInFile": "none",
+      "priceUsd": 8.61,
+      "sizeText": "12.5 oz",
+      "store": "Walmart (online)",
+      "date": "2026-12-19",
+      "note": "Mina Moroccan; web search, not a CA shelf check unless marked CA"
+    },
+    {
+      "name": "shrimp paste",
+      "priceUnit": "each",
+      "recipeCount": 56,
+      "currentInFile": "2.69 each (kroger)",
+      "priceUsd": 3.59,
+      "sizeText": "8.82 oz",
+      "store": "Instacart",
+      "date": "2026-12-19",
+      "note": "6A Brand belacan; web search, not a CA shelf check unless marked CA"
+    },
+    {
+      "name": "ras el hanout",
+      "priceUnit": "each",
+      "recipeCount": 44,
+      "currentInFile": "none",
+      "priceUsd": 6.99,
+      "sizeText": "2 oz",
+      "store": "The Spice Way (online)",
+      "date": "2026-12-19",
+      "note": "Moroccan blend; web search, not a CA shelf check unless marked CA"
+    },
+    {
+      "name": "jaggery",
+      "priceUnit": "each",
+      "recipeCount": 40,
+      "currentInFile": "none",
+      "priceUsd": 3.29,
+      "sizeText": "1 lb",
+      "store": "Instacart",
+      "date": "2026-12-19",
+      "note": "Deep Jaggery Powder; web search, not a CA shelf check unless marked CA"
+    },
+    {
+      "name": "beef shank",
+      "priceUnit": "lb",
+      "recipeCount": 34,
+      "currentInFile": "4.99 lb (kroger)",
+      "priceUsd": 4.79,
+      "sizeText": "1 lb",
+      "store": "Ralphs (CA)",
+      "date": "2026-12-19",
+      "note": "Choice center cut shank, ralphs.com search; web search, not a CA shelf check unless marked CA"
+    },
+    {
+      "name": "chinese sausage",
+      "priceUnit": "each",
+      "recipeCount": 27,
+      "currentInFile": "5.99 each (kroger)",
+      "priceUsd": 6.29,
+      "sizeText": "12 oz",
+      "store": "Instacart",
+      "date": "2026-12-19",
+      "note": "Kam Yen Jan lap xuong; web search, not a CA shelf check unless marked CA"
+    },
+    {
+      "name": "guanciale",
+      "priceUnit": "lb",
+      "recipeCount": 21,
+      "currentInFile": "none",
+      "priceUsd": 18.99,
+      "sizeText": "1 lb",
+      "store": "Marina Meats SF (CA)",
+      "date": "2026-12-19",
+      "note": "marinameats.org; web search, not a CA shelf check unless marked CA"
+    },
+    {
+      "name": "dried guajillo chiles",
+      "priceUnit": "each",
+      "recipeCount": 21,
+      "currentInFile": "none",
+      "priceUsd": 4.97,
+      "sizeText": "8 oz",
+      "store": "Walmart (online)",
+      "date": "2026-12-19",
+      "note": "Great Value; web search, not a CA shelf check unless marked CA"
+    },
+    {
+      "name": "wide rice noodles",
+      "priceUnit": "each",
+      "recipeCount": 20,
+      "currentInFile": "7.49 each (kroger)",
+      "priceUsd": 3.99,
+      "sizeText": "14 oz",
+      "store": "Weee!",
+      "date": "2026-12-19",
+      "note": "Three Ladies banh pho; web search, not a CA shelf check unless marked CA"
+    },
+    {
+      "name": "duck fat",
+      "priceUnit": "each",
+      "recipeCount": 19,
+      "currentInFile": "none",
+      "priceUsd": 16.0,
+      "sizeText": "7.5 oz",
+      "store": "Fatworks (online)",
+      "date": "2026-12-19",
+      "note": "regular price, not sale; web search, not a CA shelf check unless marked CA"
+    },
+    {
+      "name": "plum sauce",
+      "priceUnit": "each",
+      "recipeCount": 18,
+      "currentInFile": "3.99 each (estimate)",
+      "priceUsd": 4.79,
+      "sizeText": "9.2 oz",
+      "store": "Instacart (168 Market)",
+      "date": "2026-12-19",
+      "note": "Lee Kum Kee; web search, not a CA shelf check unless marked CA"
+    },
+    {
+      "name": "kecap manis",
+      "priceUnit": "each",
+      "recipeCount": 17,
+      "currentInFile": "89.99 each (kroger)",
+      "priceUsd": 3.49,
+      "sizeText": "9.2 oz",
+      "store": "Ralphs (CA)",
+      "date": "2026-12-19",
+      "note": "ABC Sweet Soy Sauce 9.2 oz, ralphs.com product page; page showed pickup and delivery as unavailable at the selected store"
+    },
+    {
+      "name": "dashi powder",
+      "priceUnit": "each",
+      "recipeCount": 16,
+      "currentInFile": "5.99 each (estimate)",
+      "priceUsd": 6.11,
+      "sizeText": "4.23 oz",
+      "store": "Amazon",
+      "date": "2026-12-19",
+      "note": "Ajinomoto Hon Dashi; web search, not a CA shelf check unless marked CA"
+    },
+    {
+      "name": "palm oil",
+      "priceUnit": "each",
+      "recipeCount": 12,
+      "currentInFile": "none",
+      "priceUsd": 11.95,
+      "sizeText": "16 oz",
+      "store": "Walmart (online)",
+      "date": "2026-12-19",
+      "note": "red palm oil; web search, not a CA shelf check unless marked CA"
+    }
+  ]
+}

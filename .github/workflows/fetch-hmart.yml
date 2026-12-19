@@ -1,0 +1,51 @@
+name: Fetch H Mart Prices
+
+on:
+  schedule:
+    - cron: '0 10 8,22 * *'   # 8th and 22nd of each month, offset from the Kroger run (about every 2 weeks)
+  workflow_dispatch:
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - run: pip install requests
+
+      - name: Run tests
+        run: python -m unittest discover -s tests
+
+      - name: Run H Mart actor on Apify
+        env:
+          APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+          APIFY_ACTOR_ID: ${{ vars.APIFY_ACTOR_ID }}
+        run: python run_apify.py
+
+      - name: Merge into prices_us.json
+        run: python hmart_merge.py hmart_dataset.json --write | tee hmart_report.json
+
+      - name: Upload merge report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: hmart-report
+          path: hmart_report.json
+          if-no-files-found: ignore
+
+      - name: Commit updated prices
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add prices_us.json
+          git diff --staged --quiet || git commit -m "chore: update prices from H Mart [$(date -u +%Y-%m-%d)]"
+          git pull --rebase origin main
+          git push

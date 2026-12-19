@@ -80,7 +80,7 @@ def merge(items, prices, now_ms=None, terms=None, skip=(), include_review=False)
     include_review: also write single-match results (after a human has looked at them)."""
     now_ms = now_ms or int(time.time() * 1000)
     by_name = {e["name"]: e for e in prices}
-    report = {"updated": [], "added": [], "review": [], "noMatch": [], "scrapeErrors": []}
+    report = {"updated": [], "added": [], "review": [], "noMatch": [], "scrapeErrors": [], "keptManual": []}
     for item in items:
         name = item["name"]
         term = (terms or {}).get(name) or item.get("searchTerm") or name
@@ -88,6 +88,9 @@ def merge(items, prices, now_ms=None, terms=None, skip=(), include_review=False)
             report["scrapeErrors"].append({"name": name, "status": item.get("status"), "error": item.get("error")})
             continue
         entry = by_name.get(name)
+        if guardrails.manual_is_fresh(entry, now_ms):
+            report["keptManual"].append(name)
+            continue
         unit = (entry or {}).get("priceUnit") or item.get("priceUnit") or "each"
         last_good = (entry or {}).get("lastGoodPriceUsd")
         match, reason = pick(term, unit, item.get("candidates", []), last_good)

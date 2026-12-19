@@ -156,7 +156,7 @@ def main():
     token = get_token()
     store_id, store_name = get_store(token)
 
-    counts = {"accepted": 0, "rejected": 0, "no_match": 0, "error": 0}
+    counts = {"accepted": 0, "rejected": 0, "no_match": 0, "error": 0, "kept_manual": 0}
     rejected, no_match, restored, unit_mismatch = [], [], [], []
 
     # New targets are scanned after the existing entries; they join the file only if accepted.
@@ -172,6 +172,11 @@ def main():
 
         # Keep the entry's current unit (the scan never switches units). The baseline is
         # only usable for the band check when it is priced in the same unit.
+        if not is_new and guardrails.manual_is_fresh(ingredient, int(time.time() * 1000)):
+            print("kept (fresh manual price)")
+            counts["kept_manual"] += 1
+            continue
+
         unit = ingredient["priceUnit"]
         base_price = base["priceUsd"] if base and base["priceUnit"] == unit else None
         if base and base_price is None:
