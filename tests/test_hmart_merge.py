@@ -143,3 +143,12 @@ class SkipAndReviewFlagTests(unittest.TestCase):
                   "candidates": [c("Fresh Wasabi Paste 4.23oz(120g)", 8.99)]}]
         r = m.merge(items, [], now_ms=1, include_review=True)
         self.assertEqual(len(r["added"]), 1)
+
+
+class UniqueIdTests(unittest.TestCase):
+    def test_new_entry_id_does_not_collide(self):
+        prices = [{"id": "rice-paper-us", "name": "rice paper wrappers", "priceUsd": 1, "priceUnit": "each", "source": "kroger"}]
+        items = [{"name": "rice paper", "searchTerm": "rice paper", "category": "pantry", "status": "ok",
+                  "candidates": [c("Rice Paper (22cm) 12 OZ (340 G)", 2.99), c("Rice Paper Round 8 Oz (227g)", 3.49)]}]
+        m.merge(items, prices, now_ms=1)
+        self.assertEqual(len({e["id"] for e in prices}), 2)

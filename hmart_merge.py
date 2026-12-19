@@ -114,7 +114,10 @@ def merge(items, prices, now_ms=None, terms=None, skip=(), include_review=False)
             entry.update(fields)
             report["updated"].append({"name": name, **{k: fields[k] for k in ("priceUsd", "priceUnit", "productName")}})
         else:
-            entry = {"id": name.lower().replace(" ", "-") + "-us", "name": name,
+            new_id = name.lower().replace(" ", "-") + "-us"
+            if any(e["id"] == new_id for e in prices):   # ids must stay unique (the app upserts by id)
+                new_id = new_id.replace("-us", "-hmart-us")
+            entry = {"id": new_id, "name": name,
                      "category": item.get("category") or "pantry", "countryCode": "US",
                      "city": None, "densityGPerCup": None, **fields}
             prices.append(entry)
