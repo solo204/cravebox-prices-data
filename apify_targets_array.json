@@ -1,0 +1,656 @@
+[
+  {
+    "name": "pork belly",
+    "searchTerm": "pork belly",
+    "priceUnit": "lb",
+    "category": "meat"
+  },
+  {
+    "name": "sea bass",
+    "searchTerm": "sea bass",
+    "priceUnit": "lb",
+    "category": "seafood"
+  },
+  {
+    "name": "dashi stock",
+    "searchTerm": "dashi stock",
+    "priceUnit": "each",
+    "category": "pantry"
+  },
+  {
+    "name": "rice paper wrappers",
+    "searchTerm": "rice paper",
+    "priceUnit": "each",
+    "category": "pantry"
+  },
+  {
+    "name": "star anise",
+    "searchTerm": "star anise",
+    "priceUnit": "lb",
+    "category": "spice"
+  },
+  {
+    "name": "five spice powder",
+    "searchTerm": "five spice powder",
+    "priceUnit": "lb",
+    "category": "spice"
+  },
+  {
+    "name": "caraway seeds",
+    "searchTerm": "caraway seeds",
+    "priceUnit": "lb",
+    "category": "spice"
+  },
+  {
+    "name": "beef shank",
+    "searchTerm": "beef shank",
+    "priceUnit": "lb",
+    "category": "meat"
+  },
+  {
+    "name": "lumpia wrapper",
+    "searchTerm": "spring roll wrapper",
+    "priceUnit": "each",
+    "category": "pantry"
+  },
+  {
+    "name": "lumpia wrappers",
+    "searchTerm": "spring roll wrapper",
+    "priceUnit": "each",
+    "category": "pantry"
+  },
+  {
+    "name": "canned jackfruit",
+    "searchTerm": "jackfruit",
+    "priceUnit": "each",
+    "category": "produce"
+  },
+  {
+    "name": "tapioca pearls",
+    "searchTerm": "tapioca pearls",
+    "priceUnit": "lb",
+    "category": "pantry"
+  },
+  {
+    "name": "doenjang",
+    "searchTerm": "soybean paste",
+    "priceUnit": "each",
+    "category": "condiment"
+  },
+  {
+    "name": "gochugaru",
+    "searchTerm": "red pepper powder",
+    "priceUnit": "each",
+    "category": "spice"
+  },
+  {
+    "name": "korean fish sauce",
+    "searchTerm": "korean fish sauce",
+    "priceUnit": "each",
+    "category": "condiment"
+  },
+  {
+    "name": "perilla leaves",
+    "searchTerm": "perilla leaves",
+    "priceUnit": "each",
+    "category": "produce"
+  },
+  {
+    "name": "korean radish",
+    "searchTerm": "korean radish",
+    "priceUnit": "each",
+    "category": "produce"
+  },
+  {
+    "name": "glass noodles",
+    "searchTerm": "glass noodles",
+    "priceUnit": "each",
+    "category": "pantry"
+  },
+  {
+    "name": "dashi powder",
+    "searchTerm": "dashi powder",
+    "priceUnit": "each",
+    "category": "pantry"
+  },
+  {
+    "name": "bonito flakes",
+    "searchTerm": "bonito flakes",
+    "priceUnit": "each",
+    "category": "pantry"
+  },
+  {
+    "name": "kombu",
+    "searchTerm": "dried kelp",
+    "priceUnit": "each",
+    "category": "pantry"
+  },
+  {
+    "name": "tonkatsu sauce",
+    "searchTerm": "tonkatsu sauce",
+    "priceUnit": "each",
+    "category": "condiment"
+  },
+  {
+    "name": "mentsuyu",
+    "searchTerm": "mentsuyu",
+    "priceUnit": "each",
+    "category": "condiment"
+  },
+  {
+    "name": "wasabi paste",
+    "searchTerm": "wasabi paste",
+    "priceUnit": "each",
+    "category": "condiment"
+  },
+  {
+    "name": "togarashi",
+    "searchTerm": "togarashi",
+    "priceUnit": "each",
+    "category": "spice"
+  },
+  {
+    "name": "yuzu juice",
+    "searchTerm": "yuzu juice",
+    "priceUnit": "each",
+    "category": "condiment"
+  },
+  {
+    "name": "soba noodles",
+    "searchTerm": "soba noodles",
+    "priceUnit": "each",
+    "category": "pantry"
+  },
+  {
+    "name": "japanese curry roux",
+    "searchTerm": "golden curry sauce",
+    "priceUnit": "each",
+    "category": "pantry"
+  },
+  {
+    "name": "aburaage",
+    "searchTerm": "aburaage",
+    "priceUnit": "each",
+    "category": "protein"
+  },
+  {
+    "name": "wakame seaweed",
+    "searchTerm": "wakame",
+    "priceUnit": "each",
+    "category": "pantry"
+  },
+  {
+    "name": "doubanjiang",
+    "searchTerm": "doubanjiang",
+    "priceUnit": "each",
+    "category": "condiment"
+  },
+  {
+    "name": "dark soy sauce",
+    "searchTerm": "dark soy sauce",
+    "priceUnit": "each",
+    "category": "condiment"
+  },
+  {
+    "name": "sichuan peppercorn",
+    "searchTerm": "sichuan peppercorn",
+    "priceUnit": "each",
+    "category": "spice"
+  },
+  {
+    "name": "shaoxing wine",
+    "searchTerm": "shaoxing wine",
+    "priceUnit": "each",
+    "category": "pantry"
+  },
+  {
+    "name": "plum sauce",
+    "searchTerm": "plum sauce",
+    "priceUnit": "each",
+    "category": "condiment"
+  },
+  {
+    "name": "xo sauce",
+    "searchTerm": "xo sauce",
+    "priceUnit": "each",
+    "category": "condiment"
+  },
+  {
+    "name": "chinese sausage",
+    "searchTerm": "lap cheong",
+    "priceUnit": "each",
+    "category": "protein"
+  },
+  {
+    "name": "char siu sauce",
+    "searchTerm": "char siu sauce",
+    "priceUnit": "each",
+    "category": "condiment"
+  },
+  {
+    "name": "wood ear mushroom",
+    "searchTerm": "wood ear mushroom",
+    "priceUnit": "each",
+    "category": "produce"
+  },
+  {
+    "name": "lotus root",
+    "searchTerm": "lotus root",
+    "priceUnit": "each",
+    "category": "produce"
+  },
+  {
+    "name": "tofu skin",
+    "searchTerm": "tofu skin",
+    "priceUnit": "each",
+    "category": "protein"
+  },
+  {
+    "name": "chinese broccoli",
+    "searchTerm": "gai lan",
+    "priceUnit": "lb",
+    "category": "produce"
+  },
+  {
+    "name": "taro root",
+    "searchTerm": "taro root",
+    "priceUnit": "lb",
+    "category": "produce"
+  },
+  {
+    "name": "cane vinegar",
+    "searchTerm": "cane vinegar",
+    "priceUnit": "each",
+    "category": "condiment"
+  },
+  {
+    "name": "banana ketchup",
+    "searchTerm": "banana ketchup",
+    "priceUnit": "each",
+    "category": "condiment"
+  },
+  {
+    "name": "bagoong",
+    "searchTerm": "bagoong",
+    "priceUnit": "each",
+    "category": "condiment"
+  },
+  {
+    "name": "filipino soy sauce",
+    "searchTerm": "silver swan",
+    "priceUnit": "each",
+    "category": "condiment"
+  },
+  {
+    "name": "longanisa",
+    "searchTerm": "longanisa",
+    "priceUnit": "each",
+    "category": "protein"
+  },
+  {
+    "name": "bitter melon",
+    "searchTerm": "bitter melon",
+    "priceUnit": "each",
+    "category": "produce"
+  },
+  {
+    "name": "kangkong",
+    "searchTerm": "kangkong",
+    "priceUnit": "each",
+    "category": "produce"
+  },
+  {
+    "name": "pork blood",
+    "searchTerm": "pork blood",
+    "priceUnit": "each",
+    "category": "protein"
+  },
+  {
+    "name": "banana blossom",
+    "searchTerm": "banana blossom",
+    "priceUnit": "each",
+    "category": "produce"
+  },
+  {
+    "name": "coconut vinegar",
+    "searchTerm": "coconut vinegar",
+    "priceUnit": "each",
+    "category": "condiment"
+  },
+  {
+    "name": "galangal",
+    "searchTerm": "galangal",
+    "priceUnit": "each",
+    "category": "produce"
+  },
+  {
+    "name": "kaffir lime leaves",
+    "searchTerm": "kaffir lime leaves",
+    "priceUnit": "each",
+    "category": "produce"
+  },
+  {
+    "name": "massaman curry paste",
+    "searchTerm": "masaman",
+    "priceUnit": "each",
+    "category": "condiment"
+  },
+  {
+    "name": "roasted chili paste",
+    "searchTerm": "roasted chili paste",
+    "priceUnit": "each",
+    "category": "condiment"
+  },
+  {
+    "name": "palm sugar",
+    "searchTerm": "palm sugar",
+    "priceUnit": "each",
+    "category": "pantry"
+  },
+  {
+    "name": "tamarind paste",
+    "searchTerm": "tamarind paste",
+    "priceUnit": "each",
+    "category": "condiment"
+  },
+  {
+    "name": "wide rice noodles",
+    "searchTerm": "wide rice noodles",
+    "priceUnit": "each",
+    "category": "pantry"
+  },
+  {
+    "name": "pandan extract",
+    "searchTerm": "pandan extract",
+    "priceUnit": "each",
+    "category": "pantry"
+  },
+  {
+    "name": "sate sauce",
+    "searchTerm": "sate sauce",
+    "priceUnit": "each",
+    "category": "condiment"
+  },
+  {
+    "name": "pho broth",
+    "searchTerm": "pho broth",
+    "priceUnit": "each",
+    "category": "pantry"
+  },
+  {
+    "name": "kecap manis",
+    "searchTerm": "kecap manis",
+    "priceUnit": "each",
+    "category": "condiment"
+  },
+  {
+    "name": "shrimp paste",
+    "searchTerm": "shrimp paste",
+    "priceUnit": "each",
+    "category": "condiment"
+  },
+  {
+    "name": "fried tofu",
+    "searchTerm": "fried tofu",
+    "priceUnit": "each",
+    "category": "protein"
+  },
+  {
+    "name": "enoki mushrooms",
+    "searchTerm": "enoki mushroom",
+    "priceUnit": "each",
+    "category": "produce"
+  },
+  {
+    "name": "dried shiitake",
+    "searchTerm": "dried shiitake",
+    "priceUnit": "each",
+    "category": "produce"
+  },
+  {
+    "name": "dried anchovies",
+    "searchTerm": "dried anchovies",
+    "priceUnit": "each",
+    "category": "protein"
+  },
+  {
+    "name": "dried shrimp",
+    "searchTerm": "dried shrimp",
+    "priceUnit": "each",
+    "category": "protein"
+  },
+  {
+    "name": "glutinous rice flour",
+    "searchTerm": "glutinous rice flour",
+    "priceUnit": "each",
+    "category": "pantry"
+  },
+  {
+    "name": "potato starch",
+    "searchTerm": "potato starch",
+    "priceUnit": "each",
+    "category": "pantry"
+  },
+  {
+    "name": "mung beans",
+    "searchTerm": "mung beans",
+    "priceUnit": "each",
+    "category": "pantry"
+  },
+  {
+    "name": "perilla oil",
+    "searchTerm": "perilla oil",
+    "priceUnit": "each",
+    "category": "pantry"
+  },
+  {
+    "name": "chrysanthemum greens",
+    "searchTerm": "chrysanthemum greens",
+    "priceUnit": "each",
+    "category": "produce"
+  },
+  {
+    "name": "korean pear",
+    "searchTerm": "korean pear",
+    "priceUnit": "lb",
+    "category": "produce"
+  },
+  {
+    "name": "sesame leaves",
+    "searchTerm": "sesame leaves",
+    "priceUnit": "each",
+    "category": "produce"
+  },
+  {
+    "name": "konbu",
+    "searchTerm": "dried kelp",
+    "priceUnit": "each",
+    "category": "pantry"
+  },
+  {
+    "name": "pickled ginger",
+    "searchTerm": "pickled ginger",
+    "priceUnit": "each",
+    "category": "pantry"
+  },
+  {
+    "name": "thai chile",
+    "searchTerm": "thai chile",
+    "priceUnit": "lb",
+    "category": "produce"
+  },
+  {
+    "name": "rice paper",
+    "searchTerm": "rice paper",
+    "priceUnit": "each",
+    "category": "pantry"
+  },
+  {
+    "name": "curry leaves",
+    "searchTerm": "curry leaves",
+    "priceUnit": "each",
+    "category": "produce"
+  },
+  {
+    "name": "green chilies",
+    "searchTerm": "green chilies",
+    "priceUnit": "lb",
+    "category": "produce"
+  },
+  {
+    "name": "jaggery",
+    "searchTerm": "jaggery",
+    "priceUnit": "each",
+    "category": "pantry"
+  },
+  {
+    "name": "bomba rice",
+    "searchTerm": "bomba rice",
+    "priceUnit": "lb",
+    "category": "pantry"
+  },
+  {
+    "name": "piquillo peppers",
+    "searchTerm": "piquillo peppers",
+    "priceUnit": "each",
+    "category": "pantry"
+  },
+  {
+    "name": "salt cod",
+    "searchTerm": "salt cod",
+    "priceUnit": "lb",
+    "category": "seafood"
+  },
+  {
+    "name": "membrillo",
+    "searchTerm": "membrillo",
+    "priceUnit": "each",
+    "category": "pantry"
+  },
+  {
+    "name": "sherry vinegar",
+    "searchTerm": "sherry vinegar",
+    "priceUnit": "each",
+    "category": "pantry"
+  },
+  {
+    "name": "camembert",
+    "searchTerm": "camembert",
+    "priceUnit": "lb",
+    "category": "dairy"
+  },
+  {
+    "name": "duck fat",
+    "searchTerm": "duck fat",
+    "priceUnit": "each",
+    "category": "pantry"
+  },
+  {
+    "name": "lardons",
+    "searchTerm": "lardons",
+    "priceUnit": "lb",
+    "category": "meat"
+  },
+  {
+    "name": "quark",
+    "searchTerm": "quark",
+    "priceUnit": "each",
+    "category": "dairy"
+  },
+  {
+    "name": "spatzle",
+    "searchTerm": "spatzle",
+    "priceUnit": "each",
+    "category": "pantry"
+  },
+  {
+    "name": "pumpernickel",
+    "searchTerm": "pumpernickel",
+    "priceUnit": "each",
+    "category": "bakery"
+  },
+  {
+    "name": "knackwurst",
+    "searchTerm": "knackwurst",
+    "priceUnit": "lb",
+    "category": "meat"
+  },
+  {
+    "name": "leberwurst",
+    "searchTerm": "leberwurst",
+    "priceUnit": "lb",
+    "category": "meat"
+  },
+  {
+    "name": "marzipan",
+    "searchTerm": "marzipan",
+    "priceUnit": "each",
+    "category": "bakery"
+  },
+  {
+    "name": "preserved lemon",
+    "searchTerm": "preserved lemon",
+    "priceUnit": "each",
+    "category": "pantry"
+  },
+  {
+    "name": "pomegranate molasses",
+    "searchTerm": "pomegranate molasses",
+    "priceUnit": "each",
+    "category": "pantry"
+  },
+  {
+    "name": "ras el hanout",
+    "searchTerm": "ras el hanout",
+    "priceUnit": "each",
+    "category": "spice"
+  },
+  {
+    "name": "masa harina",
+    "searchTerm": "masa harina",
+    "priceUnit": "each",
+    "category": "pantry"
+  },
+  {
+    "name": "dried guajillo chiles",
+    "searchTerm": "dried guajillo chiles",
+    "priceUnit": "each",
+    "category": "spice"
+  },
+  {
+    "name": "berbere",
+    "searchTerm": "berbere",
+    "priceUnit": "each",
+    "category": "spice"
+  },
+  {
+    "name": "injera",
+    "searchTerm": "injera",
+    "priceUnit": "each",
+    "category": "bakery"
+  },
+  {
+    "name": "egusi",
+    "searchTerm": "egusi",
+    "priceUnit": "each",
+    "category": "pantry"
+  },
+  {
+    "name": "palm oil",
+    "searchTerm": "palm oil",
+    "priceUnit": "each",
+    "category": "pantry"
+  },
+  {
+    "name": "ackee",
+    "searchTerm": "ackee",
+    "priceUnit": "each",
+    "category": "pantry"
+  },
+  {
+    "name": "guanciale",
+    "searchTerm": "guanciale",
+    "priceUnit": "lb",
+    "category": "meat"
+  }
+]

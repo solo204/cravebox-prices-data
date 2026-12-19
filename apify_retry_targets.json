@@ -1,0 +1,74 @@
+[
+  {
+    "name": "lumpia wrapper",
+    "searchTerm": "spring roll wrapper",
+    "priceUnit": "each",
+    "category": "pantry"
+  },
+  {
+    "name": "doenjang",
+    "searchTerm": "soybean paste",
+    "priceUnit": "each",
+    "category": "condiment"
+  },
+  {
+    "name": "perilla leaves",
+    "searchTerm": "perilla leaves",
+    "priceUnit": "each",
+    "category": "produce"
+  },
+  {
+    "name": "sichuan peppercorn",
+    "searchTerm": "sichuan peppercorn",
+    "priceUnit": "each",
+    "category": "spice"
+  },
+  {
+    "name": "tofu skin",
+    "searchTerm": "tofu skin",
+    "priceUnit": "each",
+    "category": "protein"
+  },
+  {
+    "name": "kaffir lime leaves",
+    "searchTerm": "kaffir lime leaves",
+    "priceUnit": "each",
+    "category": "produce"
+  },
+  {
+    "name": "roasted chili paste",
+    "searchTerm": "roasted chili paste",
+    "priceUnit": "each",
+    "category": "condiment"
+  },
+  {
+    "name": "camembert",
+    "searchTerm": "camembert",
+    "priceUnit": "lb",
+    "category": "dairy"
+  },
+  {
+    "name": "quark",
+    "searchTerm": "quark",
+    "priceUnit": "each",
+    "category": "dairy"
+  },
+  {
+    "name": "preserved lemon",
+    "searchTerm": "preserved lemon",
+    "priceUnit": "each",
+    "category": "pantry"
+  },
+  {
+    "name": "pomegranate molasses",
+    "searchTerm": "pomegranate molasses",
+    "priceUnit": "each",
+    "category": "pantry"
+  },
+  {
+    "name": "berbere",
+    "searchTerm": "berbere",
+    "priceUnit": "each",
+    "category": "spice"
+  }
+]

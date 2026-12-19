@@ -60,14 +60,15 @@ def _tokens(text):
     return re.findall(r"[a-z]+", (text or "").lower())
 
 
-def relevance_ok(query, description):
-    """True if every meaningful word of the query appears in the description."""
+def relevance_ok(query, description, extra_banned=()):
+    """True if every meaningful word of the query appears in the description.
+    extra_banned: more words that mark a different product (unless the query has them)."""
     want = [_norm(w) for w in _tokens(query) if w not in _STOPWORDS]
     have = {_norm(w) for w in _tokens(description)}
     if not want or not all(w in have for w in want):
         return False
     wanted = set(want)
-    banned = set(_PREPARED_WORDS)
+    banned = set(_PREPARED_WORDS) | {_norm(w) for w in extra_banned}
     for key, extra in _QUERY_EXCLUDES.items():
         if key in wanted:
             banned |= extra

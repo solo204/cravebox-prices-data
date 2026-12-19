@@ -85,3 +85,61 @@ class MergeTests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class FalsePositiveTests(unittest.TestCase):
+    """Wrong products seen in the Dec 18 full run."""
+    def test_rice_paper_is_not_rice_paper_sauce(self):
+        m1, _ = m.pick("rice paper", "each", [c("Vietnam Rice Paper Sauce 8.47oz(240g)", 5.99)])
+        self.assertIsNone(m1)
+        m2, _ = m.pick("rice paper", "each", [c("Rice Paper (22cm) 12 OZ (340 G)", 3.99)])
+        self.assertIsNotNone(m2)
+
+    def test_mung_beans_are_not_vermicelli(self):
+        r, _ = m.pick("mung beans", "each", [c("Mung Bean Vermicelli 17.6oz(500g)", 5.49)])
+        self.assertIsNone(r)
+
+    def test_kombu_is_not_soup(self):
+        r, _ = m.pick("kombu", "each", [c("Kombu Dashi Udon Soup 6.08 fl.oz(180ml)", 4.49)])
+        self.assertIsNone(r)
+
+    def test_word_in_term_is_allowed(self):
+        r, _ = m.pick("soy sauce", "each", [c("Premium Dark Soy Sauce 16.9 fl.oz(500ml)", 3.99)])
+        self.assertIsNotNone(r)
+        r, _ = m.pick("glass noodles", "each", [c("Glass Noodles 15.87oz(450g)", 3.49)])
+        self.assertIsNotNone(r)
+
+
+class TermOverrideTests(unittest.TestCase):
+    def test_better_term_rejudges_stored_candidates(self):
+        cands = [c("Red Pepper Powder 7.05oz(200g)", 6.99), c("Dpn Red Pepper Powder 2.2 Lb (1kg)", 34.99)]
+        items = [{"name": "gochugaru", "searchTerm": "gochugaru", "status": "ok", "candidates": cands}]
+        r = m.merge(items, [], now_ms=1)
+        self.assertEqual(len(r["added"]), 0)
+        r = m.merge(items, [], now_ms=1, terms={"gochugaru": "red pepper powder"})
+        self.assertEqual(len(r["added"]), 1)
+
+
+class SingleMatchTests(unittest.TestCase):
+    def test_single_relevant_product_goes_to_review_not_prices(self):
+        prices = [{"name": "bitter melon", "priceUsd": 2.99, "priceUnit": "each", "source": "estimate", "category": "produce"}]
+        items = [{"name": "bitter melon", "searchTerm": "bitter melon", "status": "ok",
+                  "candidates": [c("Roasted Bitter Melon 2.11 Oz (60g)", 7.99)]}]
+        r = m.merge(items, prices, now_ms=1)
+        self.assertEqual(r["review"][0]["name"], "bitter melon")
+        self.assertEqual(r["updated"], [])
+        self.assertEqual(prices[0]["priceUsd"], 2.99)   # unchanged
+
+
+class SkipAndReviewFlagTests(unittest.TestCase):
+    def test_skip_list_blocks_even_with_include_review(self):
+        items = [{"name": "bitter melon", "searchTerm": "bitter melon", "status": "ok",
+                  "candidates": [c("Roasted Bitter Melon 2.11 Oz (60g)", 7.99)]}]
+        r = m.merge(items, [], now_ms=1, skip={"bitter melon"}, include_review=True)
+        self.assertEqual(r["added"], [])
+
+    def test_include_review_writes_single_match(self):
+        items = [{"name": "wasabi paste", "searchTerm": "wasabi paste", "priceUnit": "each", "status": "ok",
+                  "candidates": [c("Fresh Wasabi Paste 4.23oz(120g)", 8.99)]}]
+        r = m.merge(items, [], now_ms=1, include_review=True)
+        self.assertEqual(len(r["added"]), 1)

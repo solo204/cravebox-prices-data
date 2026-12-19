@@ -28,7 +28,7 @@
       "category": "pantry",
       "priceUnit": "each",
       "existing": true,
-      "searchTerm": "rice paper wrappers"
+      "searchTerm": "rice paper"
     },
     {
       "name": "star anise",
@@ -63,14 +63,14 @@
       "category": "pantry",
       "priceUnit": "each",
       "existing": true,
-      "searchTerm": "lumpia wrapper"
+      "searchTerm": "spring roll wrapper"
     },
     {
       "name": "lumpia wrappers",
       "category": "pantry",
       "priceUnit": "each",
       "existing": true,
-      "searchTerm": "lumpia wrappers"
+      "searchTerm": "spring roll wrapper"
     },
     {
       "name": "canned jackfruit",
@@ -98,7 +98,7 @@
       "category": "spice",
       "priceUnit": "each",
       "existing": true,
-      "searchTerm": "gochugaru"
+      "searchTerm": "red pepper powder"
     },
     {
       "name": "korean fish sauce",
@@ -126,7 +126,7 @@
       "category": "pantry",
       "priceUnit": "each",
       "existing": true,
-      "searchTerm": "dangmyeon"
+      "searchTerm": "glass noodles"
     },
     {
       "name": "dashi powder",
@@ -147,7 +147,7 @@
       "category": "pantry",
       "priceUnit": "each",
       "existing": true,
-      "searchTerm": "kombu"
+      "searchTerm": "dried kelp"
     },
     {
       "name": "tonkatsu sauce",
@@ -196,7 +196,7 @@
       "category": "pantry",
       "priceUnit": "each",
       "existing": true,
-      "searchTerm": "japanese curry roux"
+      "searchTerm": "golden curry sauce"
     },
     {
       "name": "aburaage",
@@ -392,7 +392,7 @@
       "category": "condiment",
       "priceUnit": "each",
       "existing": true,
-      "searchTerm": "massaman curry paste"
+      "searchTerm": "masaman"
     },
     {
       "name": "roasted chili paste",
@@ -546,7 +546,7 @@
       "category": "pantry",
       "priceUnit": "each",
       "existing": false,
-      "searchTerm": "konbu"
+      "searchTerm": "dried kelp"
     },
     {
       "name": "pickled ginger",

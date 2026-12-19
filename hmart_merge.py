@@ -4,15 +4,17 @@ Merge an H Mart actor dataset into prices_us.json, using the same checks as the 
 The Apify actor only collects the top search results per target. This script decides
 which product (if any) is a real match and writes it in the same entry format as Kroger.
 
-Usage:  python hmart_merge.py dataset.json [--write]
+Usage:  python hmart_merge.py dataset.json [more.json ...] [--include-review] [--write]
   Without --write it only prints what it would change.
+  --include-review also writes single-match results (after you have looked at them).
 
 Rules:
   - Relevance: every word of the search term must appear in the product name
     (guardrails.relevance_ok, including the prepared-food exclusions).
   - Price used is H Mart's regular price (listPrice) when present, not the sale price.
   - Sold-out products are skipped.
-  - Among matches the median price per gram wins, preferring packages up to 1 kg.
+  - Among matches the (lower) median price per gram wins, preferring packages up to 1 kg.
+  - A single relevant product is never written automatically; it goes to "review".
   - The price must pass guardrails.evaluate against the previous accepted price.
   - New values are never written without a match: failures keep the old price.
 """
@@ -23,6 +25,10 @@ import time
 import guardrails
 
 TYPICAL_MAX_GRAMS = 1000
+# H Mart sells many ready-made variants. A product with one of these words is a different
+# item unless the ingredient name has the word itself (e.g. "rice paper" must not match "rice paper sauce").
+HMART_BANNED = ("sauce", "soup", "noodle", "vermicelli", "udon", "ramen", "tea", "snack", "chip",
+                "candy", "cookie", "drink", "pickle", "kimchi", "dumpling", "oil")
 
 
 def regular_price(c):
@@ -36,7 +42,7 @@ def pick(term, unit, candidates, last_good=None):
     seen_relevant = False
     for c in candidates:
         name = c.get("productName", "")
-        if c.get("available") is False or not guardrails.relevance_ok(term, name):
+        if c.get("available") is False or not guardrails.relevance_ok(term, name, HMART_BANNED):
             continue
         seen_relevant = True
         price = regular_price(c)
@@ -57,22 +63,27 @@ def pick(term, unit, candidates, last_good=None):
     sized = [p for p in pool if p["perGram"]]
     typical = [p for p in sized if p["packageGrams"] <= TYPICAL_MAX_GRAMS] or sized
     if typical:
-        typical.sort(key=lambda p: p["perGram"])
-        chosen = typical[len(typical) // 2]
+        typical.sort(key=lambda p: (p["perGram"], p["packageGrams"]))
+        chosen = typical[(len(typical) - 1) // 2]
     else:
         pool.sort(key=lambda p: p["price"])
-        chosen = pool[len(pool) // 2]
+        chosen = pool[(len(pool) - 1) // 2]
     chosen["confidence"] = "medium" if len(pool) >= 2 else "low"
     return chosen, None
 
 
-def merge(items, prices, now_ms=None):
-    """Update `prices` (list of entries) in place. Returns a report dict."""
+def merge(items, prices, now_ms=None, terms=None, skip=(), include_review=False):
+    """Update `prices` (list of entries) in place. Returns a report dict.
+    terms: optional {name: searchTerm} that overrides the term stored with each scraped item, so
+    stored candidates can be re-judged with a better term without scraping again.
+    skip: names never written (hand-checked wrong matches).
+    include_review: also write single-match results (after a human has looked at them)."""
     now_ms = now_ms or int(time.time() * 1000)
     by_name = {e["name"]: e for e in prices}
-    report = {"updated": [], "added": [], "noMatch": [], "scrapeErrors": []}
+    report = {"updated": [], "added": [], "review": [], "noMatch": [], "scrapeErrors": []}
     for item in items:
-        name, term = item["name"], item.get("searchTerm") or item["name"]
+        name = item["name"]
+        term = (terms or {}).get(name) or item.get("searchTerm") or name
         if item.get("status") != "ok":
             report["scrapeErrors"].append({"name": name, "status": item.get("status"), "error": item.get("error")})
             continue
@@ -82,6 +93,15 @@ def merge(items, prices, now_ms=None):
         match, reason = pick(term, unit, item.get("candidates", []), last_good)
         if not match:
             report["noMatch"].append({"name": name, "reason": reason})
+            continue
+        if name in skip:
+            report["noMatch"].append({"name": name, "reason": "skipped_by_hand"})
+            continue
+        if match["confidence"] == "low" and not include_review:
+            # Only one relevant product: too easy to be the wrong item (a tea instead of a vegetable).
+            # Listed for a human to check or enter by hand; never written automatically.
+            report["review"].append({"name": name, "priceUsd": match["price"], "priceUnit": match["unit"],
+                                     "productName": match["productName"]})
             continue
         fields = {
             "priceUsd": match["price"], "priceUnit": match["unit"], "source": "hmart",
@@ -113,7 +133,18 @@ def main(argv):
             items.extend(json.load(f))
     with open("prices_us.json") as f:
         prices = json.load(f)
-    report = merge(items, prices)
+    terms = {}
+    try:
+        with open("apify_targets.json") as f:
+            terms = {t["name"]: t["searchTerm"] for t in json.load(f)["targets"]}
+    except FileNotFoundError:
+        pass
+    try:
+        with open("hmart_skip.json") as f:
+            skip = set(json.load(f)["skip"])
+    except FileNotFoundError:
+        skip = set()
+    report = merge(items, prices, terms=terms, skip=skip, include_review="--include-review" in argv)
     print(json.dumps(report, indent=2))
     if "--write" in argv:
         with open("prices_us.json", "w") as f:

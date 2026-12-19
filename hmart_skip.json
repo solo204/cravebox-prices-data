@@ -1,0 +1,11 @@
+{
+  "_note": "Ingredients whose H Mart match was checked by hand and is the wrong product. Never written by hmart_merge.py. Reviewed 2026-12-18.",
+  "skip": {
+    "fried tofu": "matched frozen fish tofu",
+    "perilla leaves": "matched a pickled radish wrap",
+    "bitter melon": "matched roasted bitter melon tea",
+    "camembert": "matched a dessert (camembert florentine)",
+    "korean radish": "matched dried daikon, not fresh radish",
+    "plum sauce": "matched a ginger-plum cooking sauce"
+  }
+}
