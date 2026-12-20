@@ -9,7 +9,7 @@
       "scanUnit": "each",
       "scanSize": "2.6 oz",
       "scanProduct": "Degree Advanced Protection Antiperspirant Deodorant White Flowers & Lychee",
-      "status": "pending - removed from live file until a real price is found",
+      "status": "done - 2.77 / 20 oz canned",
       "research": "Target 12 oz fresh 4.99 (snippet only)"
     },
     {
@@ -83,7 +83,7 @@
       "scanUnit": "each",
       "scanSize": "14 oz",
       "scanProduct": "Goya® Fruta Passion Fruit Pulp",
-      "status": "pending - removed from live file until a real price is found",
+      "status": "done - 2.00 each fresh",
       "research": "frozen pieces 4.29 per 12 oz Target snippet"
     },
     {
@@ -114,7 +114,7 @@
       "scanUnit": "each",
       "scanSize": "0.5 oz",
       "scanProduct": "Spicely Organics Whole Marjoram",
-      "status": "pending - removed from live file until a real price is found",
+      "status": "done - 5.99 / 0.2 oz McCormick regular (non-organic)",
       "research": "McCormick 0.2 oz 5.99 non-CA snippet; Ralphs organic only"
     },
     {
@@ -125,7 +125,7 @@
       "scanUnit": "lb",
       "scanSize": "14 oz",
       "scanProduct": "Maple Leaf Farms® All Natural Boneless Duck Breast",
-      "status": "pending",
+      "status": "done - 4.73/lb whole frozen duck (replaces 18.27 breast price); breast lines will be underestimated",
       "research": "whole duck 5.33/lb Weee snippet; breast 13.99/14 oz Ralphs sale"
     },
     {
@@ -352,13 +352,13 @@
       "name": "urad dal",
       "kind": "wave 5 research",
       "reason": "Laxmi 2 lb 7.99 (reach.dog) to 14.99 (Walmart marketplace)",
-      "status": "pending"
+      "status": "wontfix - only marketplace-inflated 2 lb prices"
     },
     {
       "name": "chana dal",
       "kind": "wave 5 research",
       "reason": "Swad 2 lb 12.96 Walmart, likely markup",
-      "status": "pending"
+      "status": "wontfix - only marketplace-inflated 2 lb prices"
     },
     {
       "name": "raki / ouzo",
@@ -382,7 +382,7 @@
       "name": "ube flavoring",
       "kind": "wave 5 research",
       "reason": "25-30 ml bottles 7.48-8.25, sizes differ",
-      "status": "pending"
+      "status": "done - 8.25 / 25 ml Butterfly"
     },
     {
       "name": "milo",
@@ -406,13 +406,13 @@
       "name": "marjoram",
       "kind": "wave 5 research",
       "reason": "no standard jar price confirmed (organic only)",
-      "status": "pending"
+      "status": "done - 5.99 / 0.2 oz McCormick regular (non-organic)"
     },
     {
       "name": "anise seed",
       "kind": "wave 5 research",
       "reason": "organic only",
-      "status": "pending"
+      "status": "wontfix - organic only at Ralphs; falls to estimator fallback"
     },
     {
       "name": "asafoetida",
@@ -496,7 +496,7 @@
       "name": "psyllium husk",
       "kind": "wave 7 research",
       "reason": "only Metamucil powder, 26.99 vs 40.50 conflict; no store brand",
-      "status": "pending"
+      "status": "wontfix - no culinary price, supplements only"
     },
     {
       "name": "bisquick",
@@ -508,7 +508,7 @@
       "name": "spaetzle",
       "kind": "wave 7 research",
       "reason": "weak: 7.99-12.55 Bechtle snippets",
-      "status": "pending"
+      "status": "done - synonym to egg noodles"
     },
     {
       "name": "sotanghon",
@@ -526,7 +526,7 @@
       "name": "veal",
       "kind": "wave 7 research",
       "reason": "no standard price found; Walmart 40-52/lb breaded or bulk",
-      "status": "pending"
+      "status": "done - 9.24/lb ground veal midpoint, low confidence"
     },
     {
       "name": "kit kat minis",

@@ -3847,6 +3847,78 @@
       "store": "Walmart",
       "date": "2026-12-20",
       "note": "single US retail listing, imported; low confidence"
+    },
+    {
+      "name": "marjoram",
+      "category": "spices",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 5.99,
+      "sizeText": "0.2 oz",
+      "store": "McCormick.com",
+      "date": "2026-12-20",
+      "note": "McCormick regular (non-organic); Kroger-family listings organic only; no Ralphs page"
+    },
+    {
+      "name": "duck",
+      "category": "meat",
+      "priceUnit": "lb",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 4.73,
+      "sizeText": "1 lb",
+      "store": "Walmart/Lunds midpoint",
+      "date": "2026-12-20",
+      "note": "whole frozen Maple Leaf Farms 3.47-5.99/lb; boneless breast ~18/lb not used; no Ralphs page"
+    },
+    {
+      "name": "lychee",
+      "category": "produce",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 2.77,
+      "sizeText": "20 oz",
+      "store": "Walmart/H-E-B midpoint",
+      "date": "2026-12-20",
+      "note": "canned in syrup 2.67-2.86; no Ralphs/Kroger page"
+    },
+    {
+      "name": "passion fruit",
+      "category": "produce",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 2.0,
+      "sizeText": "1 ct",
+      "store": "Kroger/Harris Teeter midpoint",
+      "date": "2026-12-20",
+      "note": "fresh 1.50 Kroger, 2.50 Harris Teeter; no Ralphs page"
+    },
+    {
+      "name": "ube flavoring",
+      "category": "pantry",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 8.25,
+      "sizeText": "25 ml",
+      "store": "Walmart",
+      "date": "2026-12-20",
+      "note": "Butterfly ube extract; McCormick 20 ml 8.95, Inday 30 ml 7.48; no Ralphs page"
+    },
+    {
+      "name": "veal",
+      "category": "meat",
+      "priceUnit": "lb",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 9.24,
+      "sizeText": "1 lb",
+      "store": "ShopRite/H-E-B midpoint",
+      "date": "2026-12-20",
+      "note": "ground veal 7.49-10.99/lb; cutlets 15-18/lb not used; low confidence; no Ralphs price"
     }
   ]
 }
