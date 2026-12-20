@@ -455,6 +455,84 @@
       "kind": "wave 6 research",
       "reason": "no SoCal price found",
       "status": "pending"
+    },
+    {
+      "name": "katsuobushi",
+      "kind": "wave 7 research",
+      "reason": "single Walmart snippet 3.52 oz 10.00; Weee premium packs 15-16",
+      "status": "pending"
+    },
+    {
+      "name": "chimichurri",
+      "kind": "wave 7 research",
+      "reason": "Badia 8 oz two conflicting listings 8.52 vs 12.49",
+      "status": "pending"
+    },
+    {
+      "name": "coffee creamer",
+      "kind": "wave 7 research",
+      "reason": "Walmart 7.38 vs H-E-B 4.28; Target 14.95 outlier",
+      "status": "pending"
+    },
+    {
+      "name": "king crab legs",
+      "kind": "wave 7 research",
+      "reason": "34.99 Food 4 Less undated vs 24.99/lb Sam's",
+      "status": "pending"
+    },
+    {
+      "name": "mango puree",
+      "kind": "wave 7 research",
+      "reason": "single Target snippet",
+      "status": "pending"
+    },
+    {
+      "name": "paratha",
+      "kind": "wave 7 research",
+      "reason": "Weee range 2.69-4.29",
+      "status": "pending"
+    },
+    {
+      "name": "psyllium husk",
+      "kind": "wave 7 research",
+      "reason": "only Metamucil powder, 26.99 vs 40.50 conflict; no store brand",
+      "status": "pending"
+    },
+    {
+      "name": "bisquick",
+      "kind": "wave 7 research",
+      "reason": "Walmart 20 oz 2.92 looks too low; Ralphs 40 oz 7.99",
+      "status": "pending"
+    },
+    {
+      "name": "spaetzle",
+      "kind": "wave 7 research",
+      "reason": "weak: 7.99-12.55 Bechtle snippets",
+      "status": "pending"
+    },
+    {
+      "name": "sotanghon",
+      "kind": "wave 7 research",
+      "reason": "only 2 oz 0.96 Walmart snippet; Twin Lions 10 oz 6.80 uncertain",
+      "status": "pending"
+    },
+    {
+      "name": "nectarine",
+      "kind": "wave 7 research",
+      "reason": "Ralphs 3.99/lb not tied to a product",
+      "status": "pending"
+    },
+    {
+      "name": "veal",
+      "kind": "wave 7 research",
+      "reason": "no standard price found; Walmart 40-52/lb breaded or bulk",
+      "status": "pending"
+    },
+    {
+      "name": "kit kat minis",
+      "kind": "wave 7 research",
+      "reason": "only seasonal bags seen",
+      "status": "pending"
     }
   ]
 }
