@@ -322,13 +322,13 @@
       "name": "ground pork",
       "kind": "conflict",
       "reason": "Ralphs only shows a 3 lb pack at 3.33/lb vs current 6.00/lb; need a 1 lb price",
-      "status": "pending"
+      "status": "done - Ralphs Smithfield 85/15 1 lb 5.99, kept 5.99/lb"
     },
     {
       "name": "short ribs",
       "kind": "grade",
       "reason": "only Choice bone-in at 9.99/lb found at Ralphs",
-      "status": "pending"
+      "status": "done - accepted 9.99/lb Choice bone-in (only grade seen at Ralphs)"
     },
     {
       "name": "aji amarillo paste",
@@ -370,7 +370,7 @@
       "name": "beef top round",
       "kind": "wave 5 research",
       "reason": "3.68/lb (Food 4 Less, stale?) to 11.19; London broil 9.99/lb Ralphs",
-      "status": "pending"
+      "status": "done - 8.99/lb midpoint of Ralphs 7.99 and 9.99"
     },
     {
       "name": "bijol",
@@ -388,7 +388,7 @@
       "name": "milo",
       "kind": "wave 5 research",
       "reason": "400 g 8.99-14.99 imported or marketplace",
-      "status": "pending"
+      "status": "done - 13.19 / 400 g Walmart, low confidence"
     },
     {
       "name": "cacao nibs",
@@ -442,7 +442,7 @@
       "name": "zante currants",
       "kind": "wave 6 research",
       "reason": "Sun-Maid 8 oz 9.52 snippet (was 11.24), looks high",
-      "status": "pending"
+      "status": "done - mapped to raisins via synonym (currants, zante currants, dried currants)"
     },
     {
       "name": "liver spread",
@@ -460,37 +460,37 @@
       "name": "katsuobushi",
       "kind": "wave 7 research",
       "reason": "single Walmart snippet 3.52 oz 10.00; Weee premium packs 15-16",
-      "status": "pending"
+      "status": "done - 10.00 / 3.52 oz in file"
     },
     {
       "name": "chimichurri",
       "kind": "wave 7 research",
       "reason": "Badia 8 oz two conflicting listings 8.52 vs 12.49",
-      "status": "pending"
+      "status": "done - midpoint 10.51 of 8.52/12.49 already in file (10.50 stored)"
     },
     {
       "name": "coffee creamer",
       "kind": "wave 7 research",
       "reason": "Walmart 7.38 vs H-E-B 4.28; Target 14.95 outlier",
-      "status": "pending"
+      "status": "done - 3.79 / 32 fl oz Kroger store brand (Ralphs)"
     },
     {
       "name": "king crab legs",
       "kind": "wave 7 research",
       "reason": "34.99 Food 4 Less undated vs 24.99/lb Sam's",
-      "status": "pending"
+      "status": "done - midpoint 29.99 of 34.99/24.99 in file"
     },
     {
       "name": "mango puree",
       "kind": "wave 7 research",
       "reason": "single Target snippet",
-      "status": "pending"
+      "status": "done - single-source 2.69 kept, in file"
     },
     {
       "name": "paratha",
       "kind": "wave 7 research",
       "reason": "Weee range 2.69-4.29",
-      "status": "pending"
+      "status": "done - 3.49 within Weee 2.69-4.29 range, in file"
     },
     {
       "name": "psyllium husk",
@@ -502,7 +502,7 @@
       "name": "bisquick",
       "kind": "wave 7 research",
       "reason": "Walmart 20 oz 2.92 looks too low; Ralphs 40 oz 7.99",
-      "status": "pending"
+      "status": "done - 7.99 / 40 oz Ralphs"
     },
     {
       "name": "spaetzle",
@@ -514,13 +514,13 @@
       "name": "sotanghon",
       "kind": "wave 7 research",
       "reason": "only 2 oz 0.96 Walmart snippet; Twin Lions 10 oz 6.80 uncertain",
-      "status": "pending"
+      "status": "done - 3.99 / 8.8 oz ShopRite (not at Ralphs)"
     },
     {
       "name": "nectarine",
       "kind": "wave 7 research",
       "reason": "Ralphs 3.99/lb not tied to a product",
-      "status": "pending"
+      "status": "done - 3.84/lb midpoint of Ralphs 2.69-4.99"
     },
     {
       "name": "veal",
@@ -532,7 +532,7 @@
       "name": "kit kat minis",
       "kind": "wave 7 research",
       "reason": "only seasonal bags seen",
-      "status": "pending"
+      "status": "done - 5.99 / 7.6 oz Ralphs unwrapped minis"
     }
   ]
 }

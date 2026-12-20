@@ -1761,6 +1761,86 @@
       "priceUnit": "each",
       "replaces": null,
       "searchTerm": "rice wine vinegar"
+    },
+    {
+      "name": "calamansi",
+      "cuisine": "filipino",
+      "category": "produce",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "calamansi"
+    },
+    {
+      "name": "spaetzle",
+      "cuisine": "german",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "spaetzle"
+    },
+    {
+      "name": "psyllium husk",
+      "cuisine": "general",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "psyllium husk"
+    },
+    {
+      "name": "kinder bueno",
+      "cuisine": "general",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "kinder bueno"
+    },
+    {
+      "name": "pierogies",
+      "cuisine": "polish",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "frozen pierogies"
+    },
+    {
+      "name": "dinner rolls",
+      "cuisine": "general",
+      "category": "bakery",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "dinner rolls"
+    },
+    {
+      "name": "sourdough bread",
+      "cuisine": "general",
+      "category": "bakery",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "sourdough bread loaf"
+    },
+    {
+      "name": "frosting",
+      "cuisine": "general",
+      "category": "baking",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "vanilla frosting"
+    },
+    {
+      "name": "chocolate shavings",
+      "cuisine": "general",
+      "category": "baking",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "chocolate shavings"
+    },
+    {
+      "name": "onion granules",
+      "cuisine": "general",
+      "category": "spices",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "granulated onion"
     }
   ]
 }

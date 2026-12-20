@@ -3710,11 +3710,11 @@
       "priceUnit": "each",
       "recipeCount": null,
       "currentInFile": "none",
-      "priceUsd": 7.38,
-      "sizeText": "11 oz",
-      "store": "Walmart",
+      "priceUsd": 3.79,
+      "sizeText": "32 fl oz",
+      "store": "Ralphs",
       "date": "2026-12-20",
-      "note": "Coffee mate powder; H-E-B 4.28 not SoCal; see check list"
+      "note": "Kroger French Vanilla store brand; Coffee mate 4.49-4.79"
     },
     {
       "name": "king crab legs",
@@ -3775,6 +3775,78 @@
       "store": "Ralphs",
       "date": "2026-12-20",
       "note": "Krusteaz complete mix; garbled page; approximate"
+    },
+    {
+      "name": "beef top round",
+      "category": "meat",
+      "priceUnit": "lb",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 8.99,
+      "sizeText": "1 lb",
+      "store": "Ralphs",
+      "date": "2026-12-20",
+      "note": "midpoint of Ralphs London broil 7.99 and 9.99; Shipt 11.19 excluded as markup"
+    },
+    {
+      "name": "bisquick",
+      "category": "baking",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 7.99,
+      "sizeText": "40 oz",
+      "store": "Ralphs",
+      "date": "2026-12-20",
+      "note": "Ralphs sells 40 oz (7.99); 20 oz not seen at Ralphs"
+    },
+    {
+      "name": "nectarine",
+      "category": "produce",
+      "priceUnit": "lb",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 3.84,
+      "sizeText": "1 lb",
+      "store": "Ralphs",
+      "date": "2026-12-20",
+      "note": "midpoint of Ralphs listings 2.69-4.99/lb; seasonal, pages undated"
+    },
+    {
+      "name": "kit kat minis",
+      "category": "pantry",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 5.99,
+      "sizeText": "7.6 oz",
+      "store": "Ralphs",
+      "date": "2026-12-20",
+      "note": "Unwrapped Minis pouch; seasonal bags 5.49-6.49 not used"
+    },
+    {
+      "name": "sotanghon",
+      "category": "pantry",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 3.99,
+      "sizeText": "8.8 oz",
+      "store": "ShopRite",
+      "date": "2026-12-20",
+      "note": "Roland bean thread; not listed at Ralphs; Walmart 11.66 looks like marketplace"
+    },
+    {
+      "name": "milo",
+      "category": "pantry",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 13.19,
+      "sizeText": "400 g",
+      "store": "Walmart",
+      "date": "2026-12-20",
+      "note": "single US retail listing, imported; low confidence"
     }
   ]
 }
