@@ -164,20 +164,24 @@ def evaluate(price, baseline=None, last_good=None, approx=False):
 
 def select_candidate(query, products, price_unit, baseline=None, last_good=None):
     """
-    Pick the smallest regular package that passes every check (the "standard size":
-    a budget shopper buys the small container). Packages under MIN_PACKAGE_G are
+    Pick the first relevant product (search order) that passes every check. When that
+    product comes in several sizes, take the smallest regular package (the standard
+    size: a budget shopper buys the small container). Packages under MIN_PACKAGE_G are
     skipped as trial/travel sizes unless nothing bigger passes.
+
+    Do NOT pick the smallest package across different products: that selects odd small
+    items (a steak for "bison", pickled slices for "jalapeno").
     `products` uses Kroger's response shape:
       {"description": str, "items": [{"price": {"regular": float}, "size": str}]}
     Returns (match or None, list of rejection records).
     """
     rejections = []
-    passing = []
     for product in products:
         desc = product.get("description", "")
         if not relevance_ok(query, desc):
             rejections.append({"reason": "not_relevant", "description": desc})
             continue
+        passing = []
         for item in product.get("items", []):
             regular = (item.get("price") or {}).get("regular")
             if not regular or regular <= 0:
@@ -197,15 +201,13 @@ def select_candidate(query, products, price_unit, baseline=None, last_good=None)
             else:
                 rejections.append({"reason": reason, "description": desc, "size": size,
                                    "candidatePrice": norm["price"], "unit": norm["unit"]})
-    if not passing:
-        return None, rejections
-
-    def size_key(m):
-        g, c = m["packageGrams"], m["packageCount"]
-        return (g if g else float("inf"), c if c else float("inf"), m["price"])
-
-    full = [m for m in passing if not (m["packageGrams"] and m["packageGrams"] < MIN_PACKAGE_G)]
-    return min(full or passing, key=size_key), rejections
+        if passing:
+            def size_key(m):
+                g, c = m["packageGrams"], m["packageCount"]
+                return (g if g else float("inf"), c if c else float("inf"), m["price"])
+            full = [m for m in passing if not (m["packageGrams"] and m["packageGrams"] < MIN_PACKAGE_G)]
+            return min(full or passing, key=size_key), rejections
+    return None, rejections
 
 
 def classify(match, rejections):

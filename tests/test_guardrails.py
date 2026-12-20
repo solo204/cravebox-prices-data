@@ -182,11 +182,11 @@ class StandardSizeTests(unittest.TestCase):
         match, _ = g.select_candidate("oats", [self.multi((0.10, "0.5 oz"))], "lb", baseline=2.00)
         self.assertEqual(match["size"], "0.5 oz")
 
-    def test_smallest_across_products(self):
+    def test_first_relevant_product_wins_not_smallest_across_products(self):
         a = {"description": "Plain Oats", "items": [{"price": {"regular": 4.99}, "size": "42 oz"}]}
         b = {"description": "Plain Oats Canister", "items": [{"price": {"regular": 2.49}, "size": "18 oz"}]}
         match, _ = g.select_candidate("oats", [a, b], "lb", baseline=2.00)
-        self.assertEqual(match["size"], "18 oz")
+        self.assertEqual(match["size"], "42 oz")
 
 
 if __name__ == "__main__":
