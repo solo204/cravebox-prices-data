@@ -1017,6 +1017,798 @@
       "priceUnit": "each",
       "replaces": "estimate",
       "searchTerm": "shishito peppers"
+    },
+    {
+      "name": "marjoram",
+      "cuisine": "general",
+      "category": "spices",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "dried marjoram"
+    },
+    {
+      "name": "whole cardamom pods",
+      "cuisine": "general",
+      "category": "spices",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "green cardamom pods"
+    },
+    {
+      "name": "asafoetida",
+      "cuisine": "general",
+      "category": "spices",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "asafoetida hing"
+    },
+    {
+      "name": "cacao nibs",
+      "cuisine": "general",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "cacao nibs"
+    },
+    {
+      "name": "octopus",
+      "cuisine": "general",
+      "category": "seafood",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "octopus"
+    },
+    {
+      "name": "chana dal",
+      "cuisine": "general",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "chana dal split chickpeas"
+    },
+    {
+      "name": "urad dal",
+      "cuisine": "general",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "urad dal"
+    },
+    {
+      "name": "port wine",
+      "cuisine": "general",
+      "category": "alcohol",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "port wine"
+    },
+    {
+      "name": "stevia",
+      "cuisine": "general",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "stevia sweetener"
+    },
+    {
+      "name": "cheez whiz",
+      "cuisine": "general",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "cheez whiz"
+    },
+    {
+      "name": "candy melts",
+      "cuisine": "general",
+      "category": "baking",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "candy melts"
+    },
+    {
+      "name": "aquafaba",
+      "cuisine": "general",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "chickpeas canned"
+    },
+    {
+      "name": "saltfish",
+      "cuisine": "general",
+      "category": "seafood",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "salt cod"
+    },
+    {
+      "name": "lovage",
+      "cuisine": "general",
+      "category": "produce",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "lovage"
+    },
+    {
+      "name": "mirepoix",
+      "cuisine": "general",
+      "category": "produce",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "mirepoix mix"
+    },
+    {
+      "name": "chicken breast tenderloins",
+      "cuisine": "general",
+      "category": "meat",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "chicken breast tenderloins"
+    },
+    {
+      "name": "lye",
+      "cuisine": "general",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "food grade lye"
+    },
+    {
+      "name": "sourdough starter",
+      "cuisine": "general",
+      "category": "baking",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "sourdough starter"
+    },
+    {
+      "name": "crayfish",
+      "cuisine": "general",
+      "category": "seafood",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "crawfish"
+    },
+    {
+      "name": "edible rose petals",
+      "cuisine": "general",
+      "category": "baking",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "dried edible rose petals"
+    },
+    {
+      "name": "doritos",
+      "cuisine": "general",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "doritos nacho cheese"
+    },
+    {
+      "name": "malanga",
+      "cuisine": "general",
+      "category": "produce",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "malanga"
+    },
+    {
+      "name": "aji amarillo",
+      "cuisine": "general",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "aji amarillo paste"
+    },
+    {
+      "name": "renkon",
+      "cuisine": "general",
+      "category": "produce",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "lotus root"
+    },
+    {
+      "name": "mastic",
+      "cuisine": "general",
+      "category": "spices",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "mastic gum"
+    },
+    {
+      "name": "glucose syrup",
+      "cuisine": "general",
+      "category": "baking",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "light corn syrup"
+    },
+    {
+      "name": "konnyaku",
+      "cuisine": "general",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "konjac"
+    },
+    {
+      "name": "instant espresso",
+      "cuisine": "general",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "instant espresso powder"
+    },
+    {
+      "name": "herring",
+      "cuisine": "general",
+      "category": "seafood",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "herring fillets"
+    },
+    {
+      "name": "nettle",
+      "cuisine": "general",
+      "category": "produce",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "nettle"
+    },
+    {
+      "name": "cubanelle pepper",
+      "cuisine": "general",
+      "category": "produce",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "cubanelle pepper"
+    },
+    {
+      "name": "chili crisp",
+      "cuisine": "general",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "chili crisp"
+    },
+    {
+      "name": "kelp",
+      "cuisine": "general",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "dried kelp"
+    },
+    {
+      "name": "reshteh",
+      "cuisine": "general",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "reshteh noodles"
+    },
+    {
+      "name": "raki",
+      "cuisine": "general",
+      "category": "alcohol",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "raki"
+    },
+    {
+      "name": "beef topside",
+      "cuisine": "general",
+      "category": "meat",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "beef top round"
+    },
+    {
+      "name": "pancake batter",
+      "cuisine": "general",
+      "category": "refrigerated",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "pancake batter"
+    },
+    {
+      "name": "feldsalat",
+      "cuisine": "general",
+      "category": "produce",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "mache lamb's lettuce"
+    },
+    {
+      "name": "rice krispies cereal",
+      "cuisine": "general",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "rice krispies cereal"
+    },
+    {
+      "name": "reese's pieces",
+      "cuisine": "general",
+      "category": "baking",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "reese's pieces"
+    },
+    {
+      "name": "yema",
+      "cuisine": "general",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "yema"
+    },
+    {
+      "name": "edible silver leaf",
+      "cuisine": "general",
+      "category": "baking",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "edible silver leaf"
+    },
+    {
+      "name": "pul biber",
+      "cuisine": "general",
+      "category": "spices",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "aleppo pepper flakes"
+    },
+    {
+      "name": "biscoff spread",
+      "cuisine": "general",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "biscoff cookie butter spread"
+    },
+    {
+      "name": "cacao powder",
+      "cuisine": "general",
+      "category": "baking",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "cacao powder"
+    },
+    {
+      "name": "candied orange peel",
+      "cuisine": "general",
+      "category": "baking",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "candied orange peel"
+    },
+    {
+      "name": "tocineta",
+      "cuisine": "general",
+      "category": "meat",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "bacon"
+    },
+    {
+      "name": "yuzu kosho",
+      "cuisine": "general",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "yuzu kosho"
+    },
+    {
+      "name": "ginseng",
+      "cuisine": "general",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "ginseng"
+    },
+    {
+      "name": "broccoli crowns",
+      "cuisine": "general",
+      "category": "produce",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "broccoli crowns"
+    },
+    {
+      "name": "powdered erythritol",
+      "cuisine": "general",
+      "category": "baking",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "erythritol"
+    },
+    {
+      "name": "lamb leg",
+      "cuisine": "general",
+      "category": "meat",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "leg of lamb"
+    },
+    {
+      "name": "lamb shank",
+      "cuisine": "general",
+      "category": "meat",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "lamb shank"
+    },
+    {
+      "name": "pork spare ribs",
+      "cuisine": "general",
+      "category": "meat",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "pork spare ribs"
+    },
+    {
+      "name": "brisket",
+      "cuisine": "general",
+      "category": "meat",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "beef brisket"
+    },
+    {
+      "name": "duck",
+      "cuisine": "general",
+      "category": "meat",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "whole duck"
+    },
+    {
+      "name": "quail eggs",
+      "cuisine": "general",
+      "category": "dairy",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "quail eggs"
+    },
+    {
+      "name": "rabbit",
+      "cuisine": "general",
+      "category": "meat",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "rabbit"
+    },
+    {
+      "name": "bison",
+      "cuisine": "general",
+      "category": "meat",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "ground bison"
+    },
+    {
+      "name": "venison",
+      "cuisine": "general",
+      "category": "meat",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "venison"
+    },
+    {
+      "name": "anchovy fillets",
+      "cuisine": "general",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "anchovies"
+    },
+    {
+      "name": "scallion greens",
+      "cuisine": "general",
+      "category": "produce",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "scallion greens"
+    },
+    {
+      "name": "napa cabbage",
+      "cuisine": "general",
+      "category": "produce",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "napa cabbage"
+    },
+    {
+      "name": "kohlrabi",
+      "cuisine": "general",
+      "category": "produce",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "kohlrabi"
+    },
+    {
+      "name": "tomatillos",
+      "cuisine": "general",
+      "category": "produce",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "tomatillos"
+    },
+    {
+      "name": "plantains",
+      "cuisine": "general",
+      "category": "produce",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "plantains"
+    },
+    {
+      "name": "taro",
+      "cuisine": "general",
+      "category": "produce",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "taro root"
+    },
+    {
+      "name": "persimmon",
+      "cuisine": "general",
+      "category": "produce",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "persimmon"
+    },
+    {
+      "name": "dragon fruit",
+      "cuisine": "general",
+      "category": "produce",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "dragon fruit"
+    },
+    {
+      "name": "lychee",
+      "cuisine": "general",
+      "category": "produce",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "lychee"
+    },
+    {
+      "name": "guava",
+      "cuisine": "general",
+      "category": "produce",
+      "priceUnit": "lb",
+      "replaces": null,
+      "searchTerm": "guava"
+    },
+    {
+      "name": "passion fruit",
+      "cuisine": "general",
+      "category": "produce",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "passion fruit"
+    },
+    {
+      "name": "coconut water",
+      "cuisine": "general",
+      "category": "beverages",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "coconut water"
+    },
+    {
+      "name": "sparkling water",
+      "cuisine": "general",
+      "category": "beverages",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "sparkling water"
+    },
+    {
+      "name": "ginger ale",
+      "cuisine": "general",
+      "category": "beverages",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "ginger ale"
+    },
+    {
+      "name": "tonic water",
+      "cuisine": "general",
+      "category": "beverages",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "tonic water"
+    },
+    {
+      "name": "frozen peas",
+      "cuisine": "general",
+      "category": "frozen",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "frozen peas"
+    },
+    {
+      "name": "frozen spinach",
+      "cuisine": "general",
+      "category": "frozen",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "frozen chopped spinach"
+    },
+    {
+      "name": "frozen corn",
+      "cuisine": "general",
+      "category": "frozen",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "frozen corn"
+    },
+    {
+      "name": "frozen berries",
+      "cuisine": "general",
+      "category": "frozen",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "frozen mixed berries"
+    },
+    {
+      "name": "pie dough",
+      "cuisine": "general",
+      "category": "refrigerated",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "pie dough"
+    },
+    {
+      "name": "cookie dough",
+      "cuisine": "general",
+      "category": "refrigerated",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "cookie dough"
+    },
+    {
+      "name": "corn muffin mix",
+      "cuisine": "general",
+      "category": "baking",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "corn muffin mix"
+    },
+    {
+      "name": "yellow cake mix",
+      "cuisine": "general",
+      "category": "baking",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "yellow cake mix"
+    },
+    {
+      "name": "marshmallow fluff",
+      "cuisine": "general",
+      "category": "baking",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "marshmallow creme"
+    },
+    {
+      "name": "condensed cream of chicken soup",
+      "cuisine": "general",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "cream of chicken soup"
+    },
+    {
+      "name": "onion soup mix",
+      "cuisine": "general",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "dry onion soup mix"
+    },
+    {
+      "name": "au jus mix",
+      "cuisine": "general",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "au jus gravy mix"
+    },
+    {
+      "name": "gravy",
+      "cuisine": "general",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "brown gravy jar"
+    },
+    {
+      "name": "stuffing mix",
+      "cuisine": "general",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "stuffing mix"
+    },
+    {
+      "name": "bagels",
+      "cuisine": "general",
+      "category": "bakery",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "bagels"
+    },
+    {
+      "name": "english muffins",
+      "cuisine": "general",
+      "category": "bakery",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "english muffins"
+    },
+    {
+      "name": "flour tortillas",
+      "cuisine": "general",
+      "category": "bakery",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "flour tortillas"
+    },
+    {
+      "name": "tostadas",
+      "cuisine": "general",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "tostada shells"
+    },
+    {
+      "name": "taco shells",
+      "cuisine": "general",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "taco shells"
+    },
+    {
+      "name": "salsa verde",
+      "cuisine": "general",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "green salsa"
+    },
+    {
+      "name": "adobo seasoning",
+      "cuisine": "general",
+      "category": "spices",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "goya adobo"
+    },
+    {
+      "name": "liquid smoke",
+      "cuisine": "general",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "liquid smoke"
+    },
+    {
+      "name": "rice wine vinegar",
+      "cuisine": "general",
+      "category": "pantry",
+      "priceUnit": "each",
+      "replaces": null,
+      "searchTerm": "rice wine vinegar"
     }
   ]
 }
