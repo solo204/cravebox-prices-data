@@ -437,6 +437,24 @@
       "kind": "wave 5 research",
       "reason": "dried 5-10 g 9.99-14.99 marketplace",
       "status": "pending"
+    },
+    {
+      "name": "zante currants",
+      "kind": "wave 6 research",
+      "reason": "Sun-Maid 8 oz 9.52 snippet (was 11.24), looks high",
+      "status": "pending"
+    },
+    {
+      "name": "liver spread",
+      "kind": "wave 6 research",
+      "reason": "only 6-packs of Reno 85 g cans ~35.95; no single-can price",
+      "status": "pending"
+    },
+    {
+      "name": "chicken carcass",
+      "kind": "wave 6 research",
+      "reason": "no SoCal price found",
+      "status": "pending"
     }
   ]
 }
