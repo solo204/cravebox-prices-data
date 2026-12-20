@@ -71,7 +71,7 @@
     "confidence": "high",
     "packageGrams": 2041,
     "packageCount": null,
-    "productName": "Smart Way™ Fresh Uncooked Chicken Drumsticks",
+    "productName": "Smart Way\u2122 Fresh Uncooked Chicken Drumsticks",
     "sizeText": "4.5 lb",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -79,20 +79,20 @@
     "id": "ground-beef-us",
     "name": "ground beef",
     "category": "meat",
-    "priceUsd": 8.99,
+    "priceUsd": 6.64,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "manual",
     "updatedAt": 1797638400000,
     "densityGPerCup": null,
-    "lastGoodPriceUsd": 8.99,
+    "lastGoodPriceUsd": 6.64,
     "confidence": "medium",
     "packageGrams": 454,
     "packageCount": null,
     "productName": "ground beef",
     "sizeText": "1 lb",
-    "store": "Ralphs CA (Kroger 80/20 tray)"
+    "store": "Ralphs"
   },
   {
     "id": "beef-sirloin-us",
@@ -128,7 +128,7 @@
     "confidence": "low",
     "packageGrams": 283,
     "packageCount": null,
-    "productName": "Simple Truth Organic® Grass Fed Beef Ribeye Steak",
+    "productName": "Simple Truth Organic\u00ae Grass Fed Beef Ribeye Steak",
     "sizeText": "10 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -136,20 +136,20 @@
     "id": "beef-chuck-us",
     "name": "chuck roast",
     "category": "meat",
-    "priceUsd": 11.99,
+    "priceUsd": 9.99,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
-    "source": "kroger",
-    "updatedAt": 1797764136490,
+    "source": "manual",
+    "updatedAt": 1797638400000,
     "densityGPerCup": null,
-    "lastGoodPriceUsd": 11.99,
-    "confidence": "low",
+    "lastGoodPriceUsd": 9.99,
+    "confidence": "medium",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Choice Beef Chuck Roast",
+    "productName": "chuck roast",
     "sizeText": "1 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs"
   },
   {
     "id": "pork-chop-us",
@@ -193,20 +193,20 @@
     "id": "bacon-us",
     "name": "bacon",
     "category": "meat",
-    "priceUsd": 10.65,
+    "priceUsd": 8.99,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
-    "source": "kroger",
-    "updatedAt": 1797764138402,
+    "source": "manual",
+    "updatedAt": 1797638400000,
     "densityGPerCup": null,
-    "lastGoodPriceUsd": 10.65,
-    "confidence": "high",
+    "lastGoodPriceUsd": 8.99,
+    "confidence": "medium",
     "packageGrams": 340,
     "packageCount": null,
-    "productName": "Jimmy Dean Applewood Smoked Premium Bacon",
+    "productName": "bacon",
     "sizeText": "12 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs"
   },
   {
     "id": "sausage-us",
@@ -280,7 +280,7 @@
     "confidence": "high",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Kroger® Fresh Farm Raised Tilapia Fillets",
+    "productName": "Kroger\u00ae Fresh Farm Raised Tilapia Fillets",
     "sizeText": "16 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -318,7 +318,7 @@
     "confidence": "high",
     "packageGrams": null,
     "packageCount": 12,
-    "productName": "Kroger® Cage Free Grade AA Large White Eggs",
+    "productName": "Kroger\u00ae Cage Free Grade AA Large White Eggs",
     "sizeText": "12 ct",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -375,7 +375,7 @@
     "confidence": "high",
     "packageGrams": 227,
     "packageCount": null,
-    "productName": "Kroger® Sharp Cheddar Block Cheese",
+    "productName": "Kroger\u00ae Sharp Cheddar Block Cheese",
     "sizeText": "8 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -394,7 +394,7 @@
     "confidence": "high",
     "packageGrams": 227,
     "packageCount": null,
-    "productName": "Kroger® Mozzarella Shredded Cheese",
+    "productName": "Kroger\u00ae Mozzarella Shredded Cheese",
     "sizeText": "8 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -413,7 +413,7 @@
     "confidence": "high",
     "packageGrams": 227,
     "packageCount": null,
-    "productName": "Private Selection® Parmesan Wedge Cheese",
+    "productName": "Private Selection\u00ae Parmesan Wedge Cheese",
     "sizeText": "8 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -451,7 +451,7 @@
     "confidence": "medium",
     "packageGrams": 473,
     "packageCount": null,
-    "productName": "Kroger® Heavy Whipping Cream Pint",
+    "productName": "Kroger\u00ae Heavy Whipping Cream Pint",
     "sizeText": "1 pt",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -489,7 +489,7 @@
     "confidence": "high",
     "packageGrams": 907,
     "packageCount": null,
-    "productName": "Yoplait® Original Smooth Style Strawberry Low Fat Yogurt Tub",
+    "productName": "Yoplait\u00ae Original Smooth Style Strawberry Low Fat Yogurt Tub",
     "sizeText": "32 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -527,7 +527,7 @@
     "confidence": "high",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Fresh Bunch of Bananas – 5-7 Bananas",
+    "productName": "Fresh Bunch of Bananas \u2013 5-7 Bananas",
     "sizeText": "1 lb",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -546,7 +546,7 @@
     "confidence": "low",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Fresh Strawberries – 1 LB Clamshell",
+    "productName": "Fresh Strawberries \u2013 1 LB Clamshell",
     "sizeText": "1 lb",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -565,7 +565,7 @@
     "confidence": "low",
     "packageGrams": 170,
     "packageCount": null,
-    "productName": "Simple Truth Organic® Blueberries",
+    "productName": "Simple Truth Organic\u00ae Blueberries",
     "sizeText": "6 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -603,7 +603,7 @@
     "confidence": "high",
     "packageGrams": 1814,
     "packageCount": null,
-    "productName": "Kroger® Fresh Navel Oranges Bag",
+    "productName": "Kroger\u00ae Fresh Navel Oranges Bag",
     "sizeText": "4 lb",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -698,7 +698,7 @@
     "confidence": "high",
     "packageGrams": 2268,
     "packageCount": null,
-    "productName": "Kroger® Russet Potatoes Bag",
+    "productName": "Kroger\u00ae Russet Potatoes Bag",
     "sizeText": "5 lb",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -869,7 +869,7 @@
     "confidence": "low",
     "packageGrams": 510,
     "packageCount": null,
-    "productName": "Kroger® Romaine Lettuce Hearts",
+    "productName": "Kroger\u00ae Romaine Lettuce Hearts",
     "sizeText": "18 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -907,7 +907,7 @@
     "confidence": "low",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Private Selection® Long Celery Sticks",
+    "productName": "Private Selection\u00ae Long Celery Sticks",
     "sizeText": "16 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -945,7 +945,7 @@
     "confidence": "low",
     "packageGrams": 567,
     "packageCount": null,
-    "productName": "Kroger® Tri-Color Bell Peppers",
+    "productName": "Kroger\u00ae Tri-Color Bell Peppers",
     "sizeText": "20 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -983,7 +983,7 @@
     "confidence": "high",
     "packageGrams": 227,
     "packageCount": null,
-    "productName": "Kroger® Sliced Baby Bella Mushrooms",
+    "productName": "Kroger\u00ae Sliced Baby Bella Mushrooms",
     "sizeText": "8 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -1086,20 +1086,20 @@
     "id": "flour-us",
     "name": "all-purpose flour",
     "category": "pantry",
-    "priceUsd": 0.9,
+    "priceUsd": 0.7,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
-    "source": "kroger",
-    "updatedAt": 1797764175618,
+    "source": "manual",
+    "updatedAt": 1797638400000,
     "densityGPerCup": 120.0,
-    "lastGoodPriceUsd": 0.9,
-    "confidence": "high",
-    "packageGrams": 2268,
+    "lastGoodPriceUsd": 0.7,
+    "confidence": "medium",
+    "packageGrams": 907,
     "packageCount": null,
-    "productName": "Gold Medal™ Bleached Enriched Pre-Sifted All Purpose Flour",
-    "sizeText": "5 lbs",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "productName": "all-purpose flour",
+    "sizeText": "2 lb",
+    "store": "Walmart"
   },
   {
     "id": "sugar-us",
@@ -1135,7 +1135,7 @@
     "confidence": "low",
     "packageGrams": 907,
     "packageCount": null,
-    "productName": "Kroger® Light Brown Sugar",
+    "productName": "Kroger\u00ae Light Brown Sugar",
     "sizeText": "32 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -1154,7 +1154,7 @@
     "confidence": "low",
     "packageGrams": 907,
     "packageCount": null,
-    "productName": "Kroger® Powdered Sugar",
+    "productName": "Kroger\u00ae Powdered Sugar",
     "sizeText": "32 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -1173,7 +1173,7 @@
     "confidence": "low",
     "packageGrams": 230,
     "packageCount": null,
-    "productName": "Clabber Girl® Double Acting Baking Powder",
+    "productName": "Clabber Girl\u00ae Double Acting Baking Powder",
     "sizeText": "8.1 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -1223,7 +1223,7 @@
     "confidence": "high",
     "packageGrams": 52,
     "packageCount": null,
-    "productName": "Kroger® Pure Ground Black Pepper Shaker",
+    "productName": "Kroger\u00ae Pure Ground Black Pepper Shaker",
     "sizeText": "1.85 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -1242,7 +1242,7 @@
     "confidence": "medium",
     "packageGrams": 500,
     "packageCount": null,
-    "productName": "Kroger® Extra Virgin Olive Oil",
+    "productName": "Kroger\u00ae Extra Virgin Olive Oil",
     "sizeText": "16.9 fl oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -1261,7 +1261,7 @@
     "confidence": "medium",
     "packageGrams": 1420,
     "packageCount": null,
-    "productName": "Kroger® 100% Pure Vegetable Oil",
+    "productName": "Kroger\u00ae 100% Pure Vegetable Oil",
     "sizeText": "48 fl oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -1318,7 +1318,7 @@
     "confidence": "high",
     "packageGrams": 907,
     "packageCount": null,
-    "productName": "Kroger® Enriched Long Grain White Rice",
+    "productName": "Kroger\u00ae Enriched Long Grain White Rice",
     "sizeText": "32 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -1337,7 +1337,7 @@
     "confidence": "high",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Kroger® Long Grain Brown Rice",
+    "productName": "Kroger\u00ae Long Grain Brown Rice",
     "sizeText": "16 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -1356,7 +1356,7 @@
     "confidence": "high",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Kroger® Penne Rigate Pasta",
+    "productName": "Kroger\u00ae Penne Rigate Pasta",
     "sizeText": "16 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -1394,7 +1394,7 @@
     "confidence": "high",
     "packageGrams": 411,
     "packageCount": null,
-    "productName": "Hunt’s Petite Diced Tomatoes, Canned Tomatoes Perfect for Chili & Soups",
+    "productName": "Hunt\u2019s Petite Diced Tomatoes, Canned Tomatoes Perfect for Chili & Soups",
     "sizeText": "14.5 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -1413,7 +1413,7 @@
     "confidence": "high",
     "packageGrams": 170,
     "packageCount": null,
-    "productName": "Kroger® Tomato Paste",
+    "productName": "Kroger\u00ae Tomato Paste",
     "sizeText": "6 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -1432,7 +1432,7 @@
     "confidence": "high",
     "packageGrams": 907,
     "packageCount": null,
-    "productName": "Swanson® Chicken Broth",
+    "productName": "Swanson\u00ae Chicken Broth",
     "sizeText": "32 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -1451,7 +1451,7 @@
     "confidence": "high",
     "packageGrams": 907,
     "packageCount": null,
-    "productName": "Swanson® Beef Broth, 32 oz Carton",
+    "productName": "Swanson\u00ae Beef Broth, 32 oz Carton",
     "sizeText": "32 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -1470,7 +1470,7 @@
     "confidence": "medium",
     "packageGrams": 399,
     "packageCount": null,
-    "productName": "Kroger® Premium Coconut Milk",
+    "productName": "Kroger\u00ae Premium Coconut Milk",
     "sizeText": "13.5 fl oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -1489,7 +1489,7 @@
     "confidence": "high",
     "packageGrams": 340,
     "packageCount": null,
-    "productName": "Kroger® Clover Honey Bear",
+    "productName": "Kroger\u00ae Clover Honey Bear",
     "sizeText": "12 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -1508,7 +1508,7 @@
     "confidence": "low",
     "packageGrams": 3785,
     "packageCount": null,
-    "productName": "Kroger® Distilled White Vinegar",
+    "productName": "Kroger\u00ae Distilled White Vinegar",
     "sizeText": "1 gal",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -1546,7 +1546,7 @@
     "confidence": "high",
     "packageGrams": 283,
     "packageCount": null,
-    "productName": "Kroger® Worcestershire Sauce",
+    "productName": "Kroger\u00ae Worcestershire Sauce",
     "sizeText": "10 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -1622,7 +1622,7 @@
     "confidence": "high",
     "packageGrams": 624,
     "packageCount": null,
-    "productName": "Comforts™ Fresh Scent Pure Cornstarch Baby Powder",
+    "productName": "Comforts\u2122 Fresh Scent Pure Cornstarch Baby Powder",
     "sizeText": "22 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -1641,7 +1641,7 @@
     "confidence": "low",
     "packageGrams": 227,
     "packageCount": null,
-    "productName": "Kikkoman® Panko Japanese Style Bread Crumbs",
+    "productName": "Kikkoman\u00ae Panko Japanese Style Bread Crumbs",
     "sizeText": "8 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -1660,7 +1660,7 @@
     "confidence": "high",
     "packageGrams": 425,
     "packageCount": null,
-    "productName": "Kroger® Italian Bread Crumbs",
+    "productName": "Kroger\u00ae Italian Bread Crumbs",
     "sizeText": "15 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -1679,7 +1679,7 @@
     "confidence": "high",
     "packageGrams": 46,
     "packageCount": null,
-    "productName": "Kroger® Ground Cumin Shaker",
+    "productName": "Kroger\u00ae Ground Cumin Shaker",
     "sizeText": "1.62 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -1698,7 +1698,7 @@
     "confidence": "high",
     "packageGrams": 106,
     "packageCount": null,
-    "productName": "Kroger® Ground Paprika Shaker",
+    "productName": "Kroger\u00ae Ground Paprika Shaker",
     "sizeText": "3.75 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -1717,7 +1717,7 @@
     "confidence": "high",
     "packageGrams": 18,
     "packageCount": null,
-    "productName": "Smart Way™ Oregano Leaves",
+    "productName": "Smart Way\u2122 Oregano Leaves",
     "sizeText": "0.63 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -1736,7 +1736,7 @@
     "confidence": "high",
     "packageGrams": 14,
     "packageCount": null,
-    "productName": "Simple Truth Organic® Thyme",
+    "productName": "Simple Truth Organic\u00ae Thyme",
     "sizeText": "0.5 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -1755,7 +1755,7 @@
     "confidence": "high",
     "packageGrams": 14,
     "packageCount": null,
-    "productName": "Simple Truth Organic® Rosemary",
+    "productName": "Simple Truth Organic\u00ae Rosemary",
     "sizeText": "0.5 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -1793,7 +1793,7 @@
     "confidence": "high",
     "packageGrams": 113,
     "packageCount": null,
-    "productName": "Kroger® Chili Powder Shaker",
+    "productName": "Kroger\u00ae Chili Powder Shaker",
     "sizeText": "4 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -1812,7 +1812,7 @@
     "confidence": "high",
     "packageGrams": 156,
     "packageCount": null,
-    "productName": "Kroger® Garlic Powder Shaker",
+    "productName": "Kroger\u00ae Garlic Powder Shaker",
     "sizeText": "5.5 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -1831,7 +1831,7 @@
     "confidence": "high",
     "packageGrams": 213,
     "packageCount": null,
-    "productName": "Kroger® Onion Powder Shaker",
+    "productName": "Kroger\u00ae Onion Powder Shaker",
     "sizeText": "7.5 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -1850,7 +1850,7 @@
     "confidence": "high",
     "packageGrams": 43,
     "packageCount": null,
-    "productName": "Kroger® Ground Red Cayenne Pepper Shaker",
+    "productName": "Kroger\u00ae Ground Red Cayenne Pepper Shaker",
     "sizeText": "1.5 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -1869,7 +1869,7 @@
     "confidence": "high",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Goya® Lentils",
+    "productName": "Goya\u00ae Lentils",
     "sizeText": "16 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -1926,7 +1926,7 @@
     "confidence": "high",
     "packageGrams": 397,
     "packageCount": null,
-    "productName": "Simple Truth Organic® Extra Firm Tofu",
+    "productName": "Simple Truth Organic\u00ae Extra Firm Tofu",
     "sizeText": "14 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -1945,7 +1945,7 @@
     "confidence": "high",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Simple Truth® Natural 93/7 Ground Turkey Tray",
+    "productName": "Simple Truth\u00ae Natural 93/7 Ground Turkey Tray",
     "sizeText": "16 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -2002,7 +2002,7 @@
     "confidence": "high",
     "packageGrams": 170,
     "packageCount": null,
-    "productName": "Kroger® Sliced Pepperoni",
+    "productName": "Kroger\u00ae Sliced Pepperoni",
     "sizeText": "6 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -2021,7 +2021,7 @@
     "confidence": "high",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Simple Truth® Natural Ground Lamb",
+    "productName": "Simple Truth\u00ae Natural Ground Lamb",
     "sizeText": "1 lb",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -2040,7 +2040,7 @@
     "confidence": "high",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Kroger® Wild Caught Alaskan Cod Fillets",
+    "productName": "Kroger\u00ae Wild Caught Alaskan Cod Fillets",
     "sizeText": "16 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -2059,7 +2059,7 @@
     "confidence": "high",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Kroger® Wild Caught Sea Scallops Frozen",
+    "productName": "Kroger\u00ae Wild Caught Sea Scallops Frozen",
     "sizeText": "16 ounces",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -2116,7 +2116,7 @@
     "confidence": "high",
     "packageGrams": 57,
     "packageCount": null,
-    "productName": "Kroger® Wild Caught Flat Anchovies in Olive Oil and Salt",
+    "productName": "Kroger\u00ae Wild Caught Flat Anchovies in Olive Oil and Salt",
     "sizeText": "2 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -2135,7 +2135,7 @@
     "confidence": "high",
     "packageGrams": 425,
     "packageCount": null,
-    "productName": "Kroger® Whole Milk Ricotta Cheese",
+    "productName": "Kroger\u00ae Whole Milk Ricotta Cheese",
     "sizeText": "15 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -2173,7 +2173,7 @@
     "confidence": "high",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Kroger® 2% Low Fat Small Curd Cottage Cheese",
+    "productName": "Kroger\u00ae 2% Low Fat Small Curd Cottage Cheese",
     "sizeText": "16 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -2192,7 +2192,7 @@
     "confidence": "medium",
     "packageGrams": 473,
     "packageCount": null,
-    "productName": "Kroger® Half and Half Pint",
+    "productName": "Kroger\u00ae Half and Half Pint",
     "sizeText": "1 pt",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -2268,7 +2268,7 @@
     "confidence": "high",
     "packageGrams": 340,
     "packageCount": null,
-    "productName": "Kroger® Frozen Sweet Green Peas",
+    "productName": "Kroger\u00ae Frozen Sweet Green Peas",
     "sizeText": "12 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -2287,7 +2287,7 @@
     "confidence": "high",
     "packageGrams": 340,
     "packageCount": null,
-    "productName": "Kroger® Green Beans",
+    "productName": "Kroger\u00ae Green Beans",
     "sizeText": "12 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -2344,7 +2344,7 @@
     "confidence": "high",
     "packageGrams": 14,
     "packageCount": null,
-    "productName": "Simple Truth Organic® Basil",
+    "productName": "Simple Truth Organic\u00ae Basil",
     "sizeText": "0.5 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -2489,7 +2489,7 @@
     "confidence": "high",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Simple Truth Organic® Quinoa",
+    "productName": "Simple Truth Organic\u00ae Quinoa",
     "sizeText": "16 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -2527,7 +2527,7 @@
     "confidence": "high",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Kroger® Creamy Peanut Butter",
+    "productName": "Kroger\u00ae Creamy Peanut Butter",
     "sizeText": "16 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -2546,7 +2546,7 @@
     "confidence": "medium",
     "packageGrams": 237,
     "packageCount": null,
-    "productName": "Simple Truth Organic® Amber Color Maple Syrup",
+    "productName": "Simple Truth Organic\u00ae Amber Color Maple Syrup",
     "sizeText": "8 fl oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -2622,7 +2622,7 @@
     "confidence": "medium",
     "packageGrams": 414,
     "packageCount": null,
-    "productName": "Simple Truth Organic® Refined Coconut Oil",
+    "productName": "Simple Truth Organic\u00ae Refined Coconut Oil",
     "sizeText": "14 fl oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -2641,7 +2641,7 @@
     "confidence": "high",
     "packageGrams": 907,
     "packageCount": null,
-    "productName": "Simple Truth Organic® Low Sodium Vegetable Broth",
+    "productName": "Simple Truth Organic\u00ae Low Sodium Vegetable Broth",
     "sizeText": "32 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -2660,7 +2660,7 @@
     "confidence": "low",
     "packageGrams": 227,
     "packageCount": null,
-    "productName": "Kroger® Tomato Sauce",
+    "productName": "Kroger\u00ae Tomato Sauce",
     "sizeText": "8 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -2717,7 +2717,7 @@
     "confidence": "low",
     "packageGrams": null,
     "packageCount": null,
-    "productName": "Del Monte® Fresh Cut® Golden Sweet Whole Kernel Corn, 15.25 oz. Can",
+    "productName": "Del Monte\u00ae Fresh Cut\u00ae Golden Sweet Whole Kernel Corn, 15.25 oz. Can",
     "sizeText": "15.25 onz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -2748,7 +2748,7 @@
     "confidence": "high",
     "packageGrams": 43,
     "packageCount": null,
-    "productName": "Kroger® Ground Turmeric Shaker",
+    "productName": "Kroger\u00ae Ground Turmeric Shaker",
     "sizeText": "1.5 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -2767,7 +2767,7 @@
     "confidence": "high",
     "packageGrams": 46,
     "packageCount": null,
-    "productName": "Kroger® Curry Powder Shaker",
+    "productName": "Kroger\u00ae Curry Powder Shaker",
     "sizeText": "1.62 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -2805,7 +2805,7 @@
     "confidence": "high",
     "packageGrams": 43,
     "packageCount": null,
-    "productName": "Smart Way™ Crushed Red Pepper",
+    "productName": "Smart Way\u2122 Crushed Red Pepper",
     "sizeText": "1.5 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -2824,7 +2824,7 @@
     "confidence": "high",
     "packageGrams": 23,
     "packageCount": null,
-    "productName": "Simple Truth Organic® Italian Seasoning Shaker",
+    "productName": "Simple Truth Organic\u00ae Italian Seasoning Shaker",
     "sizeText": "0.8 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -2881,7 +2881,7 @@
     "confidence": "low",
     "packageGrams": 250,
     "packageCount": null,
-    "productName": "Red Boat® Premium Fish Sauce",
+    "productName": "Red Boat\u00ae Premium Fish Sauce",
     "sizeText": "8.45 fl oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -2938,7 +2938,7 @@
     "confidence": "high",
     "packageGrams": 510,
     "packageCount": null,
-    "productName": "Sweet Baby Ray's® BBQ Sauce",
+    "productName": "Sweet Baby Ray's\u00ae BBQ Sauce",
     "sizeText": "18 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -2976,7 +2976,7 @@
     "confidence": "high",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Simple Truth Organic® Tahini",
+    "productName": "Simple Truth Organic\u00ae Tahini",
     "sizeText": "16 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -2995,7 +2995,7 @@
     "confidence": "high",
     "packageGrams": 340,
     "packageCount": null,
-    "productName": "Kroger® Lightly Salted Peanuts",
+    "productName": "Kroger\u00ae Lightly Salted Peanuts",
     "sizeText": "12 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -3014,7 +3014,7 @@
     "confidence": "high",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Simple Truth® Raw Almonds",
+    "productName": "Simple Truth\u00ae Raw Almonds",
     "sizeText": "16 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -3033,7 +3033,7 @@
     "confidence": "high",
     "packageGrams": 340,
     "packageCount": null,
-    "productName": "Simple Truth® Pieces Walnuts",
+    "productName": "Simple Truth\u00ae Pieces Walnuts",
     "sizeText": "12 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -3261,7 +3261,7 @@
     "confidence": "high",
     "packageGrams": 340,
     "packageCount": null,
-    "productName": "Simple Truth® Wild Caught Mahi Mahi Fillets",
+    "productName": "Simple Truth\u00ae Wild Caught Mahi Mahi Fillets",
     "sizeText": "12 oz (340 g)",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -3280,7 +3280,7 @@
     "confidence": "high",
     "packageGrams": 106,
     "packageCount": null,
-    "productName": "Napoleon® Garlic Butter Smoked Oysters",
+    "productName": "Napoleon\u00ae Garlic Butter Smoked Oysters",
     "sizeText": "3.75 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -3299,7 +3299,7 @@
     "confidence": "high",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Private Selection® Mussels With White Wine, Butter & Garlic Sauce",
+    "productName": "Private Selection\u00ae Mussels With White Wine, Butter & Garlic Sauce",
     "sizeText": "16 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -3318,7 +3318,7 @@
     "confidence": "high",
     "packageGrams": 184,
     "packageCount": null,
-    "productName": "Snow's® MSC Chopped Clams",
+    "productName": "Snow's\u00ae MSC Chopped Clams",
     "sizeText": "6.5 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -3337,7 +3337,7 @@
     "confidence": "high",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Kroger® Catfish Nuggets",
+    "productName": "Kroger\u00ae Catfish Nuggets",
     "sizeText": "16 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -3368,7 +3368,7 @@
     "confidence": "low",
     "packageGrams": 227,
     "packageCount": null,
-    "productName": "Boar’s Head Smoked Gouda Cheese",
+    "productName": "Boar\u2019s Head Smoked Gouda Cheese",
     "sizeText": "8 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -3387,7 +3387,7 @@
     "confidence": "high",
     "packageGrams": 170,
     "packageCount": null,
-    "productName": "Kroger® Swiss Sliced Cheese",
+    "productName": "Kroger\u00ae Swiss Sliced Cheese",
     "sizeText": "8 slices / 6 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -3425,7 +3425,7 @@
     "confidence": "high",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Kroger® Singles American Sliced Cheese",
+    "productName": "Kroger\u00ae Singles American Sliced Cheese",
     "sizeText": "24 slices / 16 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -3444,7 +3444,7 @@
     "confidence": "medium",
     "packageGrams": 355,
     "packageCount": null,
-    "productName": "Nestlé Carnation Evaporated Milk Vitamin D Added Shelf Milk Evaporated Milk Canned",
+    "productName": "Nestl\u00e9 Carnation Evaporated Milk Vitamin D Added Shelf Milk Evaporated Milk Canned",
     "sizeText": "12 fl oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -3520,7 +3520,7 @@
     "confidence": "low",
     "packageGrams": 283,
     "packageCount": null,
-    "productName": "Private Selection® Petite Cherry Snacking Tomatoes",
+    "productName": "Private Selection\u00ae Petite Cherry Snacking Tomatoes",
     "sizeText": "10 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -3634,7 +3634,7 @@
     "confidence": "low",
     "packageGrams": 142,
     "packageCount": null,
-    "productName": "Simple Truth Organic® Baby Arugula",
+    "productName": "Simple Truth Organic\u00ae Baby Arugula",
     "sizeText": "5 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -3691,7 +3691,7 @@
     "confidence": "high",
     "packageGrams": 14,
     "packageCount": null,
-    "productName": "Simple Truth Organic® Mint",
+    "productName": "Simple Truth Organic\u00ae Mint",
     "sizeText": "0.5 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -3710,7 +3710,7 @@
     "confidence": "high",
     "packageGrams": 14,
     "packageCount": null,
-    "productName": "Simple Truth Organic® Baby Dill",
+    "productName": "Simple Truth Organic\u00ae Baby Dill",
     "sizeText": "0.5 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -3729,7 +3729,7 @@
     "confidence": "high",
     "packageGrams": 14,
     "packageCount": null,
-    "productName": "Simple Truth Organic® Chives",
+    "productName": "Simple Truth Organic\u00ae Chives",
     "sizeText": "0.5 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -3748,7 +3748,7 @@
     "confidence": "high",
     "packageGrams": 14,
     "packageCount": null,
-    "productName": "Simple Truth Organic® Sage",
+    "productName": "Simple Truth Organic\u00ae Sage",
     "sizeText": "0.5 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -3805,7 +3805,7 @@
     "confidence": "high",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Fresh California Yellow Peach – Each",
+    "productName": "Fresh California Yellow Peach \u2013 Each",
     "sizeText": "1 lb",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -3862,7 +3862,7 @@
     "confidence": "low",
     "packageGrams": 1538,
     "packageCount": null,
-    "productName": "Simply® Watermelon Juice Drink Bottle",
+    "productName": "Simply\u00ae Watermelon Juice Drink Bottle",
     "sizeText": "52 fl oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -3938,7 +3938,7 @@
     "confidence": "low",
     "packageGrams": 170,
     "packageCount": null,
-    "productName": "Ocean Spray® Craisins® Original Dried Cranberries - Dried Fruit",
+    "productName": "Ocean Spray\u00ae Craisins\u00ae Original Dried Cranberries - Dried Fruit",
     "sizeText": "6.000 ounces",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -4052,7 +4052,7 @@
     "confidence": "high",
     "packageGrams": 227,
     "packageCount": null,
-    "productName": "California Sun Dry® Sun-Dried Julienne Tomatoes in Oil with Herbs",
+    "productName": "California Sun Dry\u00ae Sun-Dried Julienne Tomatoes in Oil with Herbs",
     "sizeText": "8 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -4071,7 +4071,7 @@
     "confidence": "low",
     "packageGrams": 2268,
     "packageCount": null,
-    "productName": "King Arthur™ Flour White Whole Wheat Flour",
+    "productName": "King Arthur\u2122 Flour White Whole Wheat Flour",
     "sizeText": "5 lb",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -4109,7 +4109,7 @@
     "confidence": "low",
     "packageGrams": 680,
     "packageCount": null,
-    "productName": "Kroger® Yellow Cornmeal",
+    "productName": "Kroger\u00ae Yellow Cornmeal",
     "sizeText": "24 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -4159,7 +4159,7 @@
     "confidence": "low",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Kroger® Low Fat Ancient Grains Farro",
+    "productName": "Kroger\u00ae Low Fat Ancient Grains Farro",
     "sizeText": "16 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -4178,7 +4178,7 @@
     "confidence": "high",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Kroger® Extra Wide Egg Noodles",
+    "productName": "Kroger\u00ae Extra Wide Egg Noodles",
     "sizeText": "16 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -4197,7 +4197,7 @@
     "confidence": "low",
     "packageGrams": 249,
     "packageCount": null,
-    "productName": "A Taste of Thai® Vermicelli Rice Noodles",
+    "productName": "A Taste of Thai\u00ae Vermicelli Rice Noodles",
     "sizeText": "8.8 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -4273,7 +4273,7 @@
     "confidence": "high",
     "packageGrams": 397,
     "packageCount": null,
-    "productName": "Baker’s Sweetened Angel Flake Coconut, Bag",
+    "productName": "Baker\u2019s Sweetened Angel Flake Coconut, Bag",
     "sizeText": "14 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -4330,7 +4330,7 @@
     "confidence": "low",
     "packageGrams": 81,
     "packageCount": null,
-    "productName": "Kroger® Cream of Tartar Shaker",
+    "productName": "Kroger\u00ae Cream of Tartar Shaker",
     "sizeText": "2.85 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -4349,7 +4349,7 @@
     "confidence": "low",
     "packageGrams": 92,
     "packageCount": 8,
-    "productName": "Kroger® Zero Sugar Gelatin Cups",
+    "productName": "Kroger\u00ae Zero Sugar Gelatin Cups",
     "sizeText": "8 ct / 3.25 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -4406,7 +4406,7 @@
     "confidence": "low",
     "packageGrams": 355,
     "packageCount": null,
-    "productName": "Grandma's® Original Molasses 12 Fluid Ounce Bottle",
+    "productName": "Grandma's\u00ae Original Molasses 12 Fluid Ounce Bottle",
     "sizeText": "12 fl oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -4425,7 +4425,7 @@
     "confidence": "low",
     "packageGrams": 473,
     "packageCount": null,
-    "productName": "Karo® Light Corn Syrup with Real Vanilla",
+    "productName": "Karo\u00ae Light Corn Syrup with Real Vanilla",
     "sizeText": "16 fl oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -4463,7 +4463,7 @@
     "confidence": "medium",
     "packageGrams": 1420,
     "packageCount": null,
-    "productName": "Kroger® 100% Pure Canola Oil",
+    "productName": "Kroger\u00ae 100% Pure Canola Oil",
     "sizeText": "48 fl oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -4482,7 +4482,7 @@
     "confidence": "medium",
     "packageGrams": 3785,
     "packageCount": null,
-    "productName": "Kroger® 100% Pure Peanut Oil",
+    "productName": "Kroger\u00ae 100% Pure Peanut Oil",
     "sizeText": "1 gal",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -4501,7 +4501,7 @@
     "confidence": "medium",
     "packageGrams": 473,
     "packageCount": null,
-    "productName": "Holland House™ White Cooking Wine",
+    "productName": "Holland House\u2122 White Cooking Wine",
     "sizeText": "16 fl oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -4520,7 +4520,7 @@
     "confidence": "medium",
     "packageGrams": 473,
     "packageCount": null,
-    "productName": "Holland House® Red Cooking Wine",
+    "productName": "Holland House\u00ae Red Cooking Wine",
     "sizeText": "16 fl oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -4539,7 +4539,7 @@
     "confidence": "medium",
     "packageGrams": 473,
     "packageCount": null,
-    "productName": "Bragg® Organic Apple Cider Vinegar with the Mother",
+    "productName": "Bragg\u00ae Organic Apple Cider Vinegar with the Mother",
     "sizeText": "16 fl oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -4577,7 +4577,7 @@
     "confidence": "medium",
     "packageGrams": 355,
     "packageCount": null,
-    "productName": "Nakano® Natural Rice Vinegar",
+    "productName": "Nakano\u00ae Natural Rice Vinegar",
     "sizeText": "12 fl oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -4615,7 +4615,7 @@
     "confidence": "high",
     "packageGrams": 425,
     "packageCount": null,
-    "productName": "Kroger® 100% Pure Pumpkin",
+    "productName": "Kroger\u00ae 100% Pure Pumpkin",
     "sizeText": "15 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -4634,7 +4634,7 @@
     "confidence": "medium",
     "packageGrams": 104,
     "packageCount": null,
-    "productName": "Private Selection® Imported Non Pareil Capers",
+    "productName": "Private Selection\u00ae Imported Non Pareil Capers",
     "sizeText": "3.5 fl oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -4691,7 +4691,7 @@
     "confidence": "high",
     "packageGrams": 227,
     "packageCount": null,
-    "productName": "Kroger® Sliced Water Chestnuts",
+    "productName": "Kroger\u00ae Sliced Water Chestnuts",
     "sizeText": "8 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -4729,7 +4729,7 @@
     "confidence": "high",
     "packageGrams": 680,
     "packageCount": null,
-    "productName": "Kroger® Tomato Basil Pasta Sauce",
+    "productName": "Kroger\u00ae Tomato Basil Pasta Sauce",
     "sizeText": "24 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -4748,7 +4748,7 @@
     "confidence": "high",
     "packageGrams": 794,
     "packageCount": null,
-    "productName": "Las Palmas® Mild Enchilada Sauce",
+    "productName": "Las Palmas\u00ae Mild Enchilada Sauce",
     "sizeText": "28 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -4767,7 +4767,7 @@
     "confidence": "high",
     "packageGrams": 581,
     "packageCount": null,
-    "productName": "Panda Express® Mandarin Teriyaki Sauce",
+    "productName": "Panda Express\u00ae Mandarin Teriyaki Sauce",
     "sizeText": "20.5 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -4786,7 +4786,7 @@
     "confidence": "low",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Miso Master® Organic Mellow White Miso",
+    "productName": "Miso Master\u00ae Organic Mellow White Miso",
     "sizeText": "16 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -4817,7 +4817,7 @@
     "confidence": "high",
     "packageGrams": 57,
     "packageCount": null,
-    "productName": "Napoleon® Anchovy Paste",
+    "productName": "Napoleon\u00ae Anchovy Paste",
     "sizeText": "2 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -4855,7 +4855,7 @@
     "confidence": "high",
     "packageGrams": 198,
     "packageCount": null,
-    "productName": "Giovanni Rana™️Pesto Sauce",
+    "productName": "Giovanni Rana\u2122\ufe0fPesto Sauce",
     "sizeText": "7 oz.",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -4874,7 +4874,7 @@
     "confidence": "high",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Simple Truth® No Stir Creamy Almond Butter",
+    "productName": "Simple Truth\u00ae No Stir Creamy Almond Butter",
     "sizeText": "16 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -4893,7 +4893,7 @@
     "confidence": "high",
     "packageGrams": 666,
     "packageCount": null,
-    "productName": "Simple Truth Organic® Light Golden Blue Agave Nectar Syrup",
+    "productName": "Simple Truth Organic\u00ae Light Golden Blue Agave Nectar Syrup",
     "sizeText": "23.5 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -4950,7 +4950,7 @@
     "confidence": "high",
     "packageGrams": 46,
     "packageCount": null,
-    "productName": "Kroger® Ground Allspice Shaker",
+    "productName": "Kroger\u00ae Ground Allspice Shaker",
     "sizeText": "1.62 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -4969,7 +4969,7 @@
     "confidence": "high",
     "packageGrams": 57,
     "packageCount": null,
-    "productName": "Private Selection® Ground Cardamom Shaker",
+    "productName": "Private Selection\u00ae Ground Cardamom Shaker",
     "sizeText": "2.01 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -5007,7 +5007,7 @@
     "confidence": "high",
     "packageGrams": 42,
     "packageCount": null,
-    "productName": "Simple Truth Organic® Whole Fennel Seeds Shaker",
+    "productName": "Simple Truth Organic\u00ae Whole Fennel Seeds Shaker",
     "sizeText": "1.48 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -5026,7 +5026,7 @@
     "confidence": "high",
     "packageGrams": 14,
     "packageCount": null,
-    "productName": "SPICELY ORGANICS® ORGANIC ANISE STAR",
+    "productName": "SPICELY ORGANICS\u00ae ORGANIC ANISE STAR",
     "sizeText": "0.5 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -5045,7 +5045,7 @@
     "confidence": "high",
     "packageGrams": 35,
     "packageCount": null,
-    "productName": "Kroger® Whole Cloves Shaker",
+    "productName": "Kroger\u00ae Whole Cloves Shaker",
     "sizeText": "1.25 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -5064,7 +5064,7 @@
     "confidence": "high",
     "packageGrams": 55,
     "packageCount": null,
-    "productName": "Private Selection® Garam Masala Blend Shaker",
+    "productName": "Private Selection\u00ae Garam Masala Blend Shaker",
     "sizeText": "1.94 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -5133,7 +5133,7 @@
     "confidence": "high",
     "packageGrams": 74,
     "packageCount": null,
-    "productName": "Kroger® Mustard Seed Shaker",
+    "productName": "Kroger\u00ae Mustard Seed Shaker",
     "sizeText": "2.62 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -5152,7 +5152,7 @@
     "confidence": "high",
     "packageGrams": 106,
     "packageCount": null,
-    "productName": "Kroger® Celery Salt Shaker",
+    "productName": "Kroger\u00ae Celery Salt Shaker",
     "sizeText": "3.75 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -5171,7 +5171,7 @@
     "confidence": "high",
     "packageGrams": 30,
     "packageCount": null,
-    "productName": "Kroger® Poultry Seasoning Shaker",
+    "productName": "Kroger\u00ae Poultry Seasoning Shaker",
     "sizeText": "1.06 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -5190,7 +5190,7 @@
     "confidence": "high",
     "packageGrams": 22,
     "packageCount": null,
-    "productName": "Private Selection® Herbes De Provence Shaker",
+    "productName": "Private Selection\u00ae Herbes De Provence Shaker",
     "sizeText": "0.78 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -5209,7 +5209,7 @@
     "confidence": "high",
     "packageGrams": 340,
     "packageCount": null,
-    "productName": "Private Selection® Lemon Za'atar Broccoli",
+    "productName": "Private Selection\u00ae Lemon Za'atar Broccoli",
     "sizeText": "12 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -5228,7 +5228,7 @@
     "confidence": "high",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Simple Truth® Sea Salt Roasted Cashews",
+    "productName": "Simple Truth\u00ae Sea Salt Roasted Cashews",
     "sizeText": "16 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -5247,7 +5247,7 @@
     "confidence": "high",
     "packageGrams": 340,
     "packageCount": null,
-    "productName": "Simple Truth® Pieces Pecans",
+    "productName": "Simple Truth\u00ae Pieces Pecans",
     "sizeText": "12 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -5266,7 +5266,7 @@
     "confidence": "high",
     "packageGrams": 128,
     "packageCount": null,
-    "productName": "Simple Truth® Pine Nuts",
+    "productName": "Simple Truth\u00ae Pine Nuts",
     "sizeText": "4.5 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -5304,7 +5304,7 @@
     "confidence": "high",
     "packageGrams": 340,
     "packageCount": null,
-    "productName": "Simple Truth® Sea Salt Dry Roasted Macadamia Nuts",
+    "productName": "Simple Truth\u00ae Sea Salt Dry Roasted Macadamia Nuts",
     "sizeText": "12 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -5323,7 +5323,7 @@
     "confidence": "high",
     "packageGrams": 340,
     "packageCount": null,
-    "productName": "Simple Truth Organic® Whole Black Chia Seeds",
+    "productName": "Simple Truth Organic\u00ae Whole Black Chia Seeds",
     "sizeText": "12 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -5380,7 +5380,7 @@
     "confidence": "low",
     "packageGrams": 283,
     "packageCount": null,
-    "productName": "Go Raw® Organic Sprouted Pumpkin Seeds",
+    "productName": "Go Raw\u00ae Organic Sprouted Pumpkin Seeds",
     "sizeText": "10 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -5399,7 +5399,7 @@
     "confidence": "low",
     "packageGrams": 1361,
     "packageCount": null,
-    "productName": "Dr Teal's® Epsom Salt Magnesium Soak, Cannabis Sativa Hemp Seed Oil",
+    "productName": "Dr Teal's\u00ae Epsom Salt Magnesium Soak, Cannabis Sativa Hemp Seed Oil",
     "sizeText": "3 lbs",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -5475,7 +5475,7 @@
     "confidence": "high",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Kroger® Green Split Peas",
+    "productName": "Kroger\u00ae Green Split Peas",
     "sizeText": "16 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -5494,7 +5494,7 @@
     "confidence": "low",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Simple Truth Organic® Red Lentils",
+    "productName": "Simple Truth Organic\u00ae Red Lentils",
     "sizeText": "16 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -5551,7 +5551,7 @@
     "confidence": "low",
     "packageGrams": 680,
     "packageCount": null,
-    "productName": "Hormel® Herb Dry Seasoned Pork Loin Filet",
+    "productName": "Hormel\u00ae Herb Dry Seasoned Pork Loin Filet",
     "sizeText": "net wt 24 oz (1.5 lb)",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -5570,7 +5570,7 @@
     "confidence": "high",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Kroger® Fresh Natural Pork Tenderloin",
+    "productName": "Kroger\u00ae Fresh Natural Pork Tenderloin",
     "sizeText": "1 lb",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -5646,7 +5646,7 @@
     "confidence": "high",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Simple Truth® Natural Lamb Loin Chops",
+    "productName": "Simple Truth\u00ae Natural Lamb Loin Chops",
     "sizeText": "1 lb",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -5665,7 +5665,7 @@
     "confidence": "high",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Simple Truth® Natural Lamb Shoulder",
+    "productName": "Simple Truth\u00ae Natural Lamb Shoulder",
     "sizeText": "1 lb",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -5684,7 +5684,7 @@
     "confidence": "low",
     "packageGrams": 397,
     "packageCount": null,
-    "productName": "Maple Leaf Farms® All Natural Boneless Duck Breast",
+    "productName": "Maple Leaf Farms\u00ae All Natural Boneless Duck Breast",
     "sizeText": "14 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -5810,7 +5810,7 @@
     "confidence": "high",
     "packageGrams": 369,
     "packageCount": null,
-    "productName": "Nutella® Hazelnut Spread with Cocoa",
+    "productName": "Nutella\u00ae Hazelnut Spread with Cocoa",
     "sizeText": "13 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -5857,7 +5857,7 @@
     "confidence": "high",
     "packageGrams": 142,
     "packageCount": null,
-    "productName": "Kroger® Original Chicharrones Pork Rinds",
+    "productName": "Kroger\u00ae Original Chicharrones Pork Rinds",
     "sizeText": "5 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -5875,7 +5875,7 @@
     "confidence": "high",
     "packageGrams": 210,
     "packageCount": null,
-    "productName": "Lao Gan Ma® Fried Chili in Oil",
+    "productName": "Lao Gan Ma\u00ae Fried Chili in Oil",
     "sizeText": "7.41 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -5911,7 +5911,7 @@
     "confidence": "high",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Farmer John® Lard",
+    "productName": "Farmer John\u00ae Lard",
     "sizeText": "16 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -5947,7 +5947,7 @@
     "confidence": "high",
     "packageGrams": 340,
     "packageCount": null,
-    "productName": "General Mills Cinnamon Toast Crunch™ Cereal",
+    "productName": "General Mills Cinnamon Toast Crunch\u2122 Cereal",
     "sizeText": "12 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -6012,7 +6012,7 @@
     "confidence": "medium",
     "packageGrams": 444,
     "packageCount": null,
-    "productName": "Kroger® 100% Lemon Juice",
+    "productName": "Kroger\u00ae 100% Lemon Juice",
     "sizeText": "15 fl oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -6210,7 +6210,7 @@
     "confidence": "high",
     "packageGrams": 210,
     "packageCount": null,
-    "productName": "Quaker® Caramel Chocolate Chip Rice Cakes",
+    "productName": "Quaker\u00ae Caramel Chocolate Chip Rice Cakes",
     "sizeText": "7.4 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -6286,7 +6286,7 @@
     "confidence": "high",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Miso Master® Organic Mellow White Miso",
+    "productName": "Miso Master\u00ae Organic Mellow White Miso",
     "sizeText": "16 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -6400,7 +6400,7 @@
     "confidence": "medium",
     "packageGrams": 296,
     "packageCount": null,
-    "productName": "Kikkoman® Ponzu Citrus Seasoned Dressing and Sauce",
+    "productName": "Kikkoman\u00ae Ponzu Citrus Seasoned Dressing and Sauce",
     "sizeText": "10 fl oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -6576,7 +6576,7 @@
     "confidence": "high",
     "packageGrams": null,
     "packageCount": 1,
-    "productName": "Maruchan® Ramen Noodle Soup Chicken Flavor Instant Noodles Souper 6",
+    "productName": "Maruchan\u00ae Ramen Noodle Soup Chicken Flavor Instant Noodles Souper 6",
     "sizeText": "1 ea",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -6926,7 +6926,7 @@
     "confidence": "high",
     "packageGrams": 113,
     "packageCount": null,
-    "productName": "Guan's® Mushrooom Sliced King Oyster Mushroom",
+    "productName": "Guan's\u00ae Mushrooom Sliced King Oyster Mushroom",
     "sizeText": "4 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -7098,7 +7098,7 @@
     "confidence": "high",
     "packageGrams": null,
     "packageCount": 15,
-    "productName": "Kroger® Thai Basil Chicken Spring Rolls Family Size",
+    "productName": "Kroger\u00ae Thai Basil Chicken Spring Rolls Family Size",
     "sizeText": "15 ct",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -7141,7 +7141,7 @@
     "confidence": "high",
     "packageGrams": 397,
     "packageCount": null,
-    "productName": "Simple Truth Organic® Sweet Thai Style Chili Sauce",
+    "productName": "Simple Truth Organic\u00ae Sweet Thai Style Chili Sauce",
     "sizeText": "14 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -7160,7 +7160,7 @@
     "confidence": "high",
     "packageGrams": 130,
     "packageCount": null,
-    "productName": "Private Selection® Thai Style Green Curry Paste",
+    "productName": "Private Selection\u00ae Thai Style Green Curry Paste",
     "sizeText": "4.6 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -7179,7 +7179,7 @@
     "confidence": "high",
     "packageGrams": 128,
     "packageCount": null,
-    "productName": "Private Selection® Thai Style Red Curry Paste",
+    "productName": "Private Selection\u00ae Thai Style Red Curry Paste",
     "sizeText": "4.5 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -7286,7 +7286,7 @@
     "confidence": "medium",
     "packageGrams": 237,
     "packageCount": null,
-    "productName": "Kroger® Thai Inspirations Pad Thai Sauce",
+    "productName": "Kroger\u00ae Thai Inspirations Pad Thai Sauce",
     "sizeText": "8 fl oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -7374,7 +7374,7 @@
     "confidence": "medium",
     "packageGrams": 296,
     "packageCount": null,
-    "productName": "Kroger® Sweet Chili Sauce",
+    "productName": "Kroger\u00ae Sweet Chili Sauce",
     "sizeText": "10 fl oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -7417,7 +7417,7 @@
     "confidence": "high",
     "packageGrams": 249,
     "packageCount": null,
-    "productName": "A Taste of Thai® Vermicelli Rice Noodles",
+    "productName": "A Taste of Thai\u00ae Vermicelli Rice Noodles",
     "sizeText": "8.8 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -7493,7 +7493,7 @@
     "confidence": "high",
     "packageGrams": 397,
     "packageCount": null,
-    "productName": "Simple Truth Organic® Firm Tofu",
+    "productName": "Simple Truth Organic\u00ae Firm Tofu",
     "sizeText": "14 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -7512,7 +7512,7 @@
     "confidence": "high",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Simple Truth Organic® Soft Silken Tofu",
+    "productName": "Simple Truth Organic\u00ae Soft Silken Tofu",
     "sizeText": "16 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -7531,7 +7531,7 @@
     "confidence": "high",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Private Selection® Vegetable Fried Rice with Tofu Frozen Meal",
+    "productName": "Private Selection\u00ae Vegetable Fried Rice with Tofu Frozen Meal",
     "sizeText": "16 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -7702,7 +7702,7 @@
     "confidence": "high",
     "packageGrams": 680,
     "packageCount": null,
-    "productName": "Goya® Rice Flour",
+    "productName": "Goya\u00ae Rice Flour",
     "sizeText": "24 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -7740,7 +7740,7 @@
     "confidence": "high",
     "packageGrams": 57,
     "packageCount": null,
-    "productName": "Spicely Organics® Black Sesame Seeds",
+    "productName": "Spicely Organics\u00ae Black Sesame Seeds",
     "sizeText": "2 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -7828,7 +7828,7 @@
     "confidence": "high",
     "packageGrams": 227,
     "packageCount": null,
-    "productName": "Frieda's Quick Fires™ Shishito Peppers",
+    "productName": "Frieda's Quick Fires\u2122 Shishito Peppers",
     "sizeText": "8 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -7866,7 +7866,7 @@
     "confidence": "high",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Miso Master® Organic Mellow White Miso",
+    "productName": "Miso Master\u00ae Organic Mellow White Miso",
     "sizeText": "16 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -7904,7 +7904,7 @@
     "confidence": "high",
     "packageGrams": 142,
     "packageCount": null,
-    "productName": "Simple Truth Organic® Sliced Shiitake Mushrooms",
+    "productName": "Simple Truth Organic\u00ae Sliced Shiitake Mushrooms",
     "sizeText": "5 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -7923,7 +7923,7 @@
     "confidence": "medium",
     "packageGrams": 340,
     "packageCount": null,
-    "productName": "Best Foods ® Japanese Inspired Mayo",
+    "productName": "Best Foods \u00ae Japanese Inspired Mayo",
     "sizeText": "11.5 fl oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -7961,7 +7961,7 @@
     "confidence": "high",
     "packageGrams": 907,
     "packageCount": null,
-    "productName": "Kroger® Basmati Rice",
+    "productName": "Kroger\u00ae Basmati Rice",
     "sizeText": "2 lb",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -7980,7 +7980,7 @@
     "confidence": "high",
     "packageGrams": 255,
     "packageCount": null,
-    "productName": "Cacique® Beef Chorizo",
+    "productName": "Cacique\u00ae Beef Chorizo",
     "sizeText": "9 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -8007,20 +8007,20 @@
     "id": "manchego-us",
     "name": "manchego",
     "category": "dairy",
-    "priceUsd": 24.99,
+    "priceUsd": 23.97,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "manual",
     "updatedAt": 1797638400000,
     "densityGPerCup": null,
-    "lastGoodPriceUsd": 24.99,
+    "lastGoodPriceUsd": 23.97,
     "confidence": "medium",
-    "packageGrams": 454,
+    "packageGrams": 170,
     "packageCount": null,
     "productName": "manchego",
-    "sizeText": "1 lb",
-    "store": "Ralphs/Target"
+    "sizeText": "6 oz",
+    "store": "Ralphs"
   },
   {
     "id": "saffron-us",
@@ -8056,7 +8056,7 @@
     "confidence": "high",
     "packageGrams": 170,
     "packageCount": null,
-    "productName": "Private Selection® Cheddar Gruyere Block Cheese",
+    "productName": "Private Selection\u00ae Cheddar Gruyere Block Cheese",
     "sizeText": "6 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -8132,7 +8132,7 @@
     "confidence": "high",
     "packageGrams": 14,
     "packageCount": null,
-    "productName": "Simple Truth Organic® Tarragon",
+    "productName": "Simple Truth Organic\u00ae Tarragon",
     "sizeText": "0.5 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -8151,7 +8151,7 @@
     "confidence": "high",
     "packageGrams": 350,
     "packageCount": null,
-    "productName": "Trois Petits Cochons™ Original Cornichons",
+    "productName": "Trois Petits Cochons\u2122 Original Cornichons",
     "sizeText": "12.35 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -8189,7 +8189,7 @@
     "confidence": "medium",
     "packageGrams": 739,
     "packageCount": null,
-    "productName": "Bubbies® Sauerkraut",
+    "productName": "Bubbies\u00ae Sauerkraut",
     "sizeText": "25 fl oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -8284,7 +8284,7 @@
     "confidence": "high",
     "packageGrams": 283,
     "packageCount": null,
-    "productName": "Saffron Road® Honey Harissa Chicken",
+    "productName": "Saffron Road\u00ae Honey Harissa Chicken",
     "sizeText": "10 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -8303,7 +8303,7 @@
     "confidence": "high",
     "packageGrams": 57,
     "packageCount": null,
-    "productName": "Spicely® Organics Ground Sumac",
+    "productName": "Spicely\u00ae Organics Ground Sumac",
     "sizeText": "2 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -8341,7 +8341,7 @@
     "confidence": "high",
     "packageGrams": 224,
     "packageCount": null,
-    "productName": "Dodoni® Cypriot Halloumi Cheese",
+    "productName": "Dodoni\u00ae Cypriot Halloumi Cheese",
     "sizeText": "7.9 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -8360,7 +8360,7 @@
     "confidence": "high",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Athens® Phyllo Dough Pastry Sheets",
+    "productName": "Athens\u00ae Phyllo Dough Pastry Sheets",
     "sizeText": "16 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -8379,7 +8379,7 @@
     "confidence": "high",
     "packageGrams": 312,
     "packageCount": null,
-    "productName": "Goya® Ripe Plantains",
+    "productName": "Goya\u00ae Ripe Plantains",
     "sizeText": "11 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -8398,7 +8398,7 @@
     "confidence": "high",
     "packageGrams": 510,
     "packageCount": null,
-    "productName": "Goya® Yuca",
+    "productName": "Goya\u00ae Yuca",
     "sizeText": "18 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -8455,7 +8455,7 @@
     "confidence": "high",
     "packageGrams": 198,
     "packageCount": null,
-    "productName": "La Costeña® Chipotle Peppers in Adobo Sauce",
+    "productName": "La Coste\u00f1a\u00ae Chipotle Peppers in Adobo Sauce",
     "sizeText": "7 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -8474,7 +8474,7 @@
     "confidence": "high",
     "packageGrams": 283,
     "packageCount": null,
-    "productName": "Cacique® Ranchero® Part Skim Milk Queso Fresco Cheese",
+    "productName": "Cacique\u00ae Ranchero\u00ae Part Skim Milk Queso Fresco Cheese",
     "sizeText": "10 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -8493,7 +8493,7 @@
     "confidence": "high",
     "packageGrams": 283,
     "packageCount": null,
-    "productName": "El Mexicano® Cotija Cheese",
+    "productName": "El Mexicano\u00ae Cotija Cheese",
     "sizeText": "10 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -8531,7 +8531,7 @@
     "confidence": "high",
     "packageGrams": 340,
     "packageCount": null,
-    "productName": "Private Selection® Scotch Bonnet Pepper Hot Honey Infused with Chilies",
+    "productName": "Private Selection\u00ae Scotch Bonnet Pepper Hot Honey Infused with Chilies",
     "sizeText": "12 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -8569,7 +8569,7 @@
     "confidence": "high",
     "packageGrams": 101,
     "packageCount": null,
-    "productName": "Nongshim® Tonkotsu Ramen With Kuromayu Black Garlic Oil",
+    "productName": "Nongshim\u00ae Tonkotsu Ramen With Kuromayu Black Garlic Oil",
     "sizeText": "3.56 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -8607,7 +8607,7 @@
     "confidence": "high",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Simple Truth Organic® Coconut Sugar",
+    "productName": "Simple Truth Organic\u00ae Coconut Sugar",
     "sizeText": "16 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -8645,7 +8645,7 @@
     "confidence": "high",
     "packageGrams": 227,
     "packageCount": null,
-    "productName": "BelGioioso® Mascarpone Cheese",
+    "productName": "BelGioioso\u00ae Mascarpone Cheese",
     "sizeText": "8 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -8664,7 +8664,7 @@
     "confidence": "high",
     "packageGrams": 113,
     "packageCount": null,
-    "productName": "Private Selection® Uncured Pancetta",
+    "productName": "Private Selection\u00ae Uncured Pancetta",
     "sizeText": "4 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -8683,7 +8683,7 @@
     "confidence": "high",
     "packageGrams": 142,
     "packageCount": null,
-    "productName": "Murray's® Grated Pecorino Romano",
+    "productName": "Murray's\u00ae Grated Pecorino Romano",
     "sizeText": "5 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -8702,7 +8702,7 @@
     "confidence": "high",
     "packageGrams": 227,
     "packageCount": null,
-    "productName": "BelGioioso® Burrata Mini Mozzarella Cheese Balls",
+    "productName": "BelGioioso\u00ae Burrata Mini Mozzarella Cheese Balls",
     "sizeText": "4 ct / 2 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -12483,7 +12483,7 @@
     "confidence": "medium",
     "packageGrams": 100,
     "packageCount": null,
-    "productName": "Kroger® Stevia Zero Calorie Liquid Sweetener",
+    "productName": "Kroger\u00ae Stevia Zero Calorie Liquid Sweetener",
     "sizeText": "3.38 fl oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -12521,7 +12521,7 @@
     "confidence": "medium",
     "packageGrams": 340,
     "packageCount": null,
-    "productName": "Wilton™ Red Candy Melts®",
+    "productName": "Wilton\u2122 Red Candy Melts\u00ae",
     "sizeText": "12 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -12559,7 +12559,7 @@
     "confidence": "medium",
     "packageGrams": 113,
     "packageCount": null,
-    "productName": "Doritos® Nacho Cheese Tortilla Chips",
+    "productName": "Doritos\u00ae Nacho Cheese Tortilla Chips",
     "sizeText": "9 1/4 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -12578,7 +12578,7 @@
     "confidence": "medium",
     "packageGrams": 57,
     "packageCount": null,
-    "productName": "Medaglia D'oro® Espresso Instant Coffee",
+    "productName": "Medaglia D'oro\u00ae Espresso Instant Coffee",
     "sizeText": "2 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -12597,7 +12597,7 @@
     "confidence": "medium",
     "packageGrams": 340,
     "packageCount": null,
-    "productName": "Vita® Herring in Wine Sauce",
+    "productName": "Vita\u00ae Herring in Wine Sauce",
     "sizeText": "12 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -12635,7 +12635,7 @@
     "confidence": "medium",
     "packageGrams": 680,
     "packageCount": null,
-    "productName": "Kellogg's® Rice Krispies Giant Size Cereal",
+    "productName": "Kellogg's\u00ae Rice Krispies Giant Size Cereal",
     "sizeText": "24 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -12711,7 +12711,7 @@
     "confidence": "medium",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Simple Truth® Natural Lamb Shank",
+    "productName": "Simple Truth\u00ae Natural Lamb Shank",
     "sizeText": "1 lb",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -12749,7 +12749,7 @@
     "confidence": "medium",
     "packageGrams": 397,
     "packageCount": null,
-    "productName": "Maple Leaf Farms® All Natural Boneless Duck Breast",
+    "productName": "Maple Leaf Farms\u00ae All Natural Boneless Duck Breast",
     "sizeText": "14 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -12768,7 +12768,7 @@
     "confidence": "medium",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Simple Truth® 90/10 Natural Ground Bison Pack 1 LB",
+    "productName": "Simple Truth\u00ae 90/10 Natural Ground Bison Pack 1 LB",
     "sizeText": "1 lb",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -12806,7 +12806,7 @@
     "confidence": "medium",
     "packageGrams": 119,
     "packageCount": null,
-    "productName": "Seasons® Flat Fillet Anchovies in Olive Oil",
+    "productName": "Seasons\u00ae Flat Fillet Anchovies in Olive Oil",
     "sizeText": "4.2 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -12901,7 +12901,7 @@
     "confidence": "medium",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Frieda's® Guava",
+    "productName": "Frieda's\u00ae Guava",
     "sizeText": "16 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -12920,7 +12920,7 @@
     "confidence": "medium",
     "packageGrams": null,
     "packageCount": null,
-    "productName": "Vita Coco® The Original Coconut Bottled Water",
+    "productName": "Vita Coco\u00ae The Original Coconut Bottled Water",
     "sizeText": "1 liter",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -12996,7 +12996,7 @@
     "confidence": "medium",
     "packageGrams": 340,
     "packageCount": null,
-    "productName": "Kroger® Frozen Sweet Green Peas",
+    "productName": "Kroger\u00ae Frozen Sweet Green Peas",
     "sizeText": "12 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -13015,7 +13015,7 @@
     "confidence": "medium",
     "packageGrams": 340,
     "packageCount": null,
-    "productName": "Kroger® Frozen Spinach Chopped",
+    "productName": "Kroger\u00ae Frozen Spinach Chopped",
     "sizeText": "12 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -13034,7 +13034,7 @@
     "confidence": "medium",
     "packageGrams": 340,
     "packageCount": null,
-    "productName": "Kroger® Frozen Super Sweet Corn",
+    "productName": "Kroger\u00ae Frozen Super Sweet Corn",
     "sizeText": "12 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -13053,7 +13053,7 @@
     "confidence": "medium",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Private Selection® Triple Berry Medley Frozen Fruit",
+    "productName": "Private Selection\u00ae Triple Berry Medley Frozen Fruit",
     "sizeText": "16 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -13110,7 +13110,7 @@
     "confidence": "medium",
     "packageGrams": 376,
     "packageCount": null,
-    "productName": "Betty Crocker™ Super Moist™ Yellow Cake Mix",
+    "productName": "Betty Crocker\u2122 Super Moist\u2122 Yellow Cake Mix",
     "sizeText": "13.25 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -13148,7 +13148,7 @@
     "confidence": "medium",
     "packageGrams": 57,
     "packageCount": null,
-    "productName": "Lipton ® Onion Recipe Secrets Soup And Dip Mix",
+    "productName": "Lipton \u00ae Onion Recipe Secrets Soup And Dip Mix",
     "sizeText": "2 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -13224,7 +13224,7 @@
     "confidence": "medium",
     "packageGrams": 3062,
     "packageCount": null,
-    "productName": "Kroger® Plain Bagels",
+    "productName": "Kroger\u00ae Plain Bagels",
     "sizeText": "6 ct / 18 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -13300,7 +13300,7 @@
     "confidence": "medium",
     "packageGrams": 139,
     "packageCount": null,
-    "productName": "Ortega™ Yellow Corn Taco Shells",
+    "productName": "Ortega\u2122 Yellow Corn Taco Shells",
     "sizeText": "4.9 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -13319,7 +13319,7 @@
     "confidence": "medium",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Herdez® Salsa Verde Mild",
+    "productName": "Herdez\u00ae Salsa Verde Mild",
     "sizeText": "net wt 16 oz (1 lb) 454g",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -13338,7 +13338,7 @@
     "confidence": "medium",
     "packageGrams": 227,
     "packageCount": null,
-    "productName": "Goya® Adobo All Purpose Seasoning",
+    "productName": "Goya\u00ae Adobo All Purpose Seasoning",
     "sizeText": "8 oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
   },
@@ -13357,8 +13357,27 @@
     "confidence": "medium",
     "packageGrams": 104,
     "packageCount": null,
-    "productName": "Wright's® Hickory Liquid Smoke Concentrated Seasoning",
+    "productName": "Wright's\u00ae Hickory Liquid Smoke Concentrated Seasoning",
     "sizeText": "3.5 fl oz",
     "store": "Ralphs Fresh Fare - 9th Flower"
+  },
+  {
+    "id": "sliced-beef-us",
+    "name": "sliced beef",
+    "category": "meat",
+    "countryCode": "US",
+    "city": null,
+    "densityGPerCup": null,
+    "priceUsd": 8.89,
+    "priceUnit": "lb",
+    "source": "manual",
+    "updatedAt": 1797638400000,
+    "lastGoodPriceUsd": 8.89,
+    "confidence": "medium",
+    "packageGrams": 454,
+    "packageCount": null,
+    "productName": "sliced beef",
+    "sizeText": "1 lb",
+    "store": "Ralphs"
   }
 ]

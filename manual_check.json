@@ -317,6 +317,18 @@
       "scanSize": "15.5 oz",
       "scanProduct": "Bush's Dark Red Kidney Beans 15.5 oz",
       "status": "done"
+    },
+    {
+      "name": "ground pork",
+      "kind": "conflict",
+      "reason": "Ralphs only shows a 3 lb pack at 3.33/lb vs current 6.00/lb; need a 1 lb price",
+      "status": "pending"
+    },
+    {
+      "name": "short ribs",
+      "kind": "grade",
+      "reason": "only Choice bone-in at 9.99/lb found at Ralphs",
+      "status": "pending"
     }
   ]
 }

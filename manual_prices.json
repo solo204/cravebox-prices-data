@@ -745,12 +745,12 @@
       "category": "meat",
       "priceUnit": "lb",
       "recipeCount": null,
-      "currentInFile": "kroger",
-      "priceUsd": 8.99,
+      "currentInFile": "scan",
+      "priceUsd": 6.64,
       "sizeText": "1 lb",
-      "store": "Ralphs CA (Kroger 80/20 tray)",
+      "store": "Ralphs",
       "date": "2026-12-19",
-      "note": "list price; $6.79 on sale. Replaces Simple Truth grass-fed 93/7 at $10.49"
+      "note": "Kroger 80/20 tray: mid of 5.99 sale and 7.29 regular; Shipt 8.99 (other ZIP) not used"
     },
     {
       "name": "chicken breast",
@@ -3038,11 +3038,11 @@
       "priceUnit": "lb",
       "recipeCount": null,
       "currentInFile": "scan",
-      "priceUsd": 24.99,
-      "sizeText": "1 lb",
-      "store": "Ralphs/Target",
+      "priceUsd": 8.99,
+      "sizeText": "6 oz",
+      "store": "Ralphs",
       "date": "2026-12-19",
-      "note": "per-lb 22.99 (Murray) to 27 (Target); 45.98 discarded as double count"
+      "note": "Boar's Head 6 oz wedge, smallest size; search page"
     },
     {
       "name": "oats",
@@ -3055,6 +3055,54 @@
       "store": "Kroger/Walmart",
       "date": "2026-12-19",
       "note": "mid of per-oz 0.0995 (Walmart 42 oz) and 0.172 (Kroger 18 oz)"
+    },
+    {
+      "name": "chuck roast",
+      "category": "meat",
+      "priceUnit": "lb",
+      "recipeCount": null,
+      "currentInFile": "scan",
+      "priceUsd": 9.99,
+      "sizeText": "1 lb",
+      "store": "Ralphs",
+      "date": "2026-12-19",
+      "note": "boneless chuck roast, page, sale; Choice-grade scan price 11.99 is higher"
+    },
+    {
+      "name": "sliced beef",
+      "category": "meat",
+      "priceUnit": "lb",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 8.89,
+      "sizeText": "1 lb",
+      "store": "Ralphs",
+      "date": "2026-12-19",
+      "note": "Kroger shaved steak: mid of 8.66 and 9.12/lb; search page"
+    },
+    {
+      "name": "bacon",
+      "category": "meat",
+      "priceUnit": "lb",
+      "recipeCount": null,
+      "currentInFile": "scan",
+      "priceUsd": 6.74,
+      "sizeText": "12 oz",
+      "store": "Ralphs",
+      "date": "2026-12-19",
+      "note": "Kroger hardwood smoked 12 oz: mid of 5.99 sale and 7.49 regular"
+    },
+    {
+      "name": "all-purpose flour",
+      "category": "baking",
+      "priceUnit": "lb",
+      "recipeCount": null,
+      "currentInFile": "scan",
+      "priceUsd": 1.4,
+      "sizeText": "2 lb",
+      "store": "Walmart",
+      "date": "2026-12-19",
+      "note": "Great Value 2 lb: mid of 1.32 and 1.47"
     }
   ]
 }
