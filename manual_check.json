@@ -1,0 +1,322 @@
+{
+  "_howto": "Anything we doubt goes here. Research a real standard price, add it to manual_prices.json (items), then mark status done. Manual prices under 60 days old are not overwritten by scans.",
+  "items": [
+    {
+      "name": "lychee",
+      "kind": "new from scan",
+      "reason": "scan matched a deodorant",
+      "scanPrice": 7.49,
+      "scanUnit": "each",
+      "scanSize": "2.6 oz",
+      "scanProduct": "Degree Advanced Protection Antiperspirant Deodorant White Flowers & Lychee",
+      "status": "pending - removed from live file until a real price is found",
+      "research": "Target 12 oz fresh 4.99 (snippet only)"
+    },
+    {
+      "name": "rabbit",
+      "kind": "new from scan",
+      "reason": "scan matched baby food",
+      "scanPrice": 1.32,
+      "scanUnit": "lb",
+      "scanSize": "10 ct / 4 oz",
+      "scanProduct": "Pumpkin Tree™ Peter Rabbit™ Organics Banana Raspberry & Blueberry Puree Baby Food Pouch",
+      "status": "pending - removed from live file until a real price is found",
+      "research": "Kroger.com 5.49/lb, Texas store, unavailable"
+    },
+    {
+      "name": "ginseng",
+      "kind": "new from scan",
+      "reason": "scan matched an iced tea",
+      "scanPrice": 0.99,
+      "scanUnit": "each",
+      "scanSize": "22 fl oz",
+      "scanProduct": "AriZona® Green Tea with Ginseng & Honey Can",
+      "status": "pending - removed from live file until a real price is found",
+      "research": "no standard price; fresh root 35.99 per 0.2 oz wild, red 109.99 per 4 oz"
+    },
+    {
+      "name": "nettle",
+      "kind": "new from scan",
+      "reason": "scan matched a tea (want stinging nettle leaves)",
+      "scanPrice": 7.29,
+      "scanUnit": "each",
+      "scanSize": "16 ct",
+      "scanProduct": "Traditional Medicinals Organic Nettle Leaf Tea",
+      "status": "pending - removed from live file until a real price is found",
+      "research": "only tea-grade dried 5.26 per 4 oz online"
+    },
+    {
+      "name": "mirepoix",
+      "kind": "new from scan",
+      "reason": "scan matched a chicken product",
+      "scanPrice": 10,
+      "scanUnit": "each",
+      "scanSize": "14.5 oz",
+      "scanProduct": "Private Selection® Italian Inspired Chicken Breast with Mirepoix",
+      "status": "done"
+    },
+    {
+      "name": "octopus",
+      "kind": "new from scan",
+      "reason": "4 oz tin shown as 59.96/lb",
+      "scanPrice": 59.96,
+      "scanUnit": "lb",
+      "scanSize": "4 oz",
+      "scanProduct": "Matiz Wild Pulpo Octopus in Spanish Oilve Oil",
+      "status": "done"
+    },
+    {
+      "name": "plantains",
+      "kind": "new from scan",
+      "reason": "7.26/lb looks wrong (canned?)",
+      "scanPrice": 7.26,
+      "scanUnit": "lb",
+      "scanSize": "11 oz",
+      "scanProduct": "Goya® Ripe Plantains",
+      "status": "done"
+    },
+    {
+      "name": "passion fruit",
+      "kind": "new from scan",
+      "reason": "matched canned pulp",
+      "scanPrice": 6.49,
+      "scanUnit": "each",
+      "scanSize": "14 oz",
+      "scanProduct": "Goya® Fruta Passion Fruit Pulp",
+      "status": "pending - removed from live file until a real price is found",
+      "research": "frozen pieces 4.29 per 12 oz Target snippet"
+    },
+    {
+      "name": "brisket",
+      "kind": "new from scan",
+      "reason": "matched corned beef",
+      "scanPrice": 6.99,
+      "scanUnit": "lb",
+      "scanSize": "1 lb",
+      "scanProduct": "Kroger® Flat Cut Corned Beef Brisket",
+      "status": "done"
+    },
+    {
+      "name": "cacao powder",
+      "kind": "new from scan",
+      "reason": "organic, 24.99/lb; may just map to cocoa powder",
+      "scanPrice": 24.99,
+      "scanUnit": "each",
+      "scanSize": "16 oz",
+      "scanProduct": "BetterBody Foods Organic Cacao Powder 1 Lb. Bag",
+      "status": "done"
+    },
+    {
+      "name": "marjoram",
+      "kind": "new from scan",
+      "reason": "organic only",
+      "scanPrice": 8.99,
+      "scanUnit": "each",
+      "scanSize": "0.5 oz",
+      "scanProduct": "Spicely Organics Whole Marjoram",
+      "status": "pending - removed from live file until a real price is found",
+      "research": "McCormick 0.2 oz 5.99 non-CA snippet; Ralphs organic only"
+    },
+    {
+      "name": "duck",
+      "kind": "new from scan",
+      "reason": "18.27/lb for boneless breast; whole duck?",
+      "scanPrice": 18.27,
+      "scanUnit": "lb",
+      "scanSize": "14 oz",
+      "scanProduct": "Maple Leaf Farms® All Natural Boneless Duck Breast",
+      "status": "pending",
+      "research": "whole duck 5.33/lb Weee snippet; breast 13.99/14 oz Ralphs sale"
+    },
+    {
+      "name": "condensed cream of chicken soup",
+      "kind": "new from scan",
+      "reason": "4-pack priced as one can",
+      "scanPrice": 5.79,
+      "scanUnit": "each",
+      "scanSize": "4 ct / 10.5 oz",
+      "scanProduct": "Campbell's Condensed Cream Of Chicken Soup",
+      "status": "done"
+    },
+    {
+      "name": "greek yogurt",
+      "kind": "changed by scan",
+      "reason": "scan changed price or product",
+      "oldPrice": 2.65,
+      "scanPrice": 3.82,
+      "scanUnit": "lb",
+      "scanSize": "12 fl oz",
+      "scanProduct": "Pillars Strawberry Drinkable Greek Yogurt 12 Fl Oz",
+      "status": "done"
+    },
+    {
+      "name": "fennel",
+      "kind": "changed by scan",
+      "reason": "scan changed price or product",
+      "oldPrice": 5,
+      "scanPrice": 2.93,
+      "scanUnit": "lb",
+      "scanSize": "4 ct / 12.95 oz",
+      "scanProduct": "Field Roast Italian Garlic & Fennel Plant-Based Sausage",
+      "status": "pending - removed from live file until a real price is found",
+      "research": "Ralphs shows no price"
+    },
+    {
+      "name": "sesame oil",
+      "kind": "changed by scan",
+      "reason": "scan changed price or product",
+      "oldPrice": 10.82,
+      "scanPrice": 20.89,
+      "scanUnit": "lb",
+      "scanSize": "5.5 fl oz",
+      "scanProduct": "Kadoya Pure Sesame Oil",
+      "status": "done"
+    },
+    {
+      "name": "manchego",
+      "kind": "changed by scan",
+      "reason": "scan changed price or product",
+      "oldPrice": 23.97,
+      "scanPrice": 45.98,
+      "scanUnit": "lb",
+      "scanSize": "8 oz",
+      "scanProduct": "Murray's Young Manchego Cheese Wedge",
+      "status": "done",
+      "research": "conflicting per-lb vs wedge; Murray 8 oz 22.99 page"
+    },
+    {
+      "name": "coriander",
+      "kind": "changed by scan",
+      "reason": "scan changed price or product",
+      "oldPrice": 124.09,
+      "scanPrice": 205.49,
+      "scanUnit": "lb",
+      "scanSize": "0.7 oz",
+      "scanProduct": "Spicely Organics Coriander Seeds",
+      "status": "done"
+    },
+    {
+      "name": "ghee",
+      "kind": "changed by scan",
+      "reason": "scan changed price or product",
+      "oldPrice": 18.27,
+      "scanPrice": 26.65,
+      "scanUnit": "lb",
+      "scanSize": "9 oz",
+      "scanProduct": "4th & Heart Original Recipe Ghee 9 oz",
+      "status": "done"
+    },
+    {
+      "name": "pecorino romano",
+      "kind": "changed by scan",
+      "reason": "scan changed price or product",
+      "oldPrice": 33.98,
+      "scanPrice": 19.17,
+      "scanUnit": "lb",
+      "scanSize": "5 oz",
+      "scanProduct": "Murray's® Grated Pecorino Romano",
+      "status": "done"
+    },
+    {
+      "name": "ketchup",
+      "kind": "changed by scan",
+      "reason": "scan changed price or product",
+      "oldPrice": 3.89,
+      "scanPrice": 6.29,
+      "scanUnit": "each",
+      "scanSize": "32 oz",
+      "scanProduct": "Heinz Tomato Ketchup",
+      "status": "done"
+    },
+    {
+      "name": "hot sauce",
+      "kind": "changed by scan",
+      "reason": "scan changed price or product",
+      "oldPrice": 1.89,
+      "scanPrice": 2.79,
+      "scanUnit": "each",
+      "scanSize": "2 fl oz",
+      "scanProduct": "TABASCO® Original Red Pepper Sauce, Hot Sauce",
+      "status": "done"
+    },
+    {
+      "name": "chicken thigh",
+      "kind": "changed by scan",
+      "reason": "scan changed price or product",
+      "oldPrice": 2.99,
+      "scanPrice": 4.99,
+      "scanUnit": "lb",
+      "scanSize": "1 lb",
+      "scanProduct": "All Natural Boneless Skinless Fresh Chicken Thighs",
+      "status": "done",
+      "research": "1.99/lb sale pack type unclear; reverted to old 2.99"
+    },
+    {
+      "name": "oats",
+      "kind": "changed by scan",
+      "reason": "scan changed price or product",
+      "oldPrice": 2.02,
+      "scanPrice": 3.1,
+      "scanUnit": "lb",
+      "scanSize": "18 oz",
+      "scanProduct": "Kroger® 100% Whole Grain Old Fashioned Oats",
+      "status": "done"
+    },
+    {
+      "name": "olives",
+      "kind": "changed by scan",
+      "reason": "scan changed price or product",
+      "oldPrice": 1.99,
+      "scanPrice": 2.99,
+      "scanUnit": "each",
+      "scanSize": "6 oz",
+      "scanProduct": "Early California® Large Pitted Ripe Black Olives",
+      "status": "done"
+    },
+    {
+      "name": "sushi rice",
+      "kind": "changed by scan",
+      "reason": "scan changed price or product",
+      "oldPrice": 7.49,
+      "scanPrice": 10.49,
+      "scanUnit": "each",
+      "scanSize": "32 onz",
+      "scanProduct": "RiceSelect® Premium Sushi Rice, Gluten-Free, Non-GMO",
+      "status": "done",
+      "research": "Nishiki 5 lb 6.73 Walmart snippet vs 9.99 Kroger.com"
+    },
+    {
+      "name": "sardines",
+      "kind": "changed by scan",
+      "reason": "scan changed price or product",
+      "oldPrice": 1.29,
+      "scanPrice": 1.99,
+      "scanUnit": "each",
+      "scanSize": "3.75 oz",
+      "scanProduct": "Chicken of the Sea Wild Caught Sardines in Water",
+      "status": "done"
+    },
+    {
+      "name": "almond flour",
+      "kind": "changed by scan",
+      "reason": "scan changed price or product",
+      "oldPrice": 15.49,
+      "scanPrice": 8.49,
+      "scanUnit": "lb",
+      "scanSize": "16 oz",
+      "scanProduct": "Simple Truth® Gluten Free Superfine Almond Flour",
+      "status": "done"
+    },
+    {
+      "name": "kidney beans",
+      "kind": "changed by scan",
+      "reason": "scan changed price or product",
+      "oldPrice": 1.69,
+      "scanPrice": 2.29,
+      "scanUnit": "each",
+      "scanSize": "15.5 oz",
+      "scanProduct": "Bush's Dark Red Kidney Beans 15.5 oz",
+      "status": "done"
+    }
+  ]
+}

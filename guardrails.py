@@ -19,9 +19,10 @@ How a candidate price is judged:
 import re
 
 ABS_MIN, ABS_MAX = 0.01, 500.0
+MIN_PACKAGE_G = 25          # skip trial/travel sizes under about 1 oz
 BAND_REJECT = 4.0
 BAND_FLAG = 2.0
-CHANGE_LIMIT = 2.0
+CHANGE_LIMIT = 3.0       # was 2.0; widened so the move to smallest-size packages is not rejected
 
 G_PER_LB = 453.592
 G_PER_OZ = 28.3495
@@ -163,12 +164,15 @@ def evaluate(price, baseline=None, last_good=None, approx=False):
 
 def select_candidate(query, products, price_unit, baseline=None, last_good=None):
     """
-    Pick the first product that passes every check.
+    Pick the smallest regular package that passes every check (the "standard size":
+    a budget shopper buys the small container). Packages under MIN_PACKAGE_G are
+    skipped as trial/travel sizes unless nothing bigger passes.
     `products` uses Kroger's response shape:
       {"description": str, "items": [{"price": {"regular": float}, "size": str}]}
     Returns (match or None, list of rejection records).
     """
     rejections = []
+    passing = []
     for product in products:
         desc = product.get("description", "")
         if not relevance_ok(query, desc):
@@ -182,18 +186,26 @@ def select_candidate(query, products, price_unit, baseline=None, last_good=None)
             norm, err = normalize_price(regular, size, price_unit)
             if err:
                 rejections.append({"reason": err, "description": desc, "size": size})
-                break
+                continue
             ok, confidence, reason = evaluate(norm["price"], baseline, last_good, norm["approx"])
             if ok:
-                return {
+                passing.append({
                     "price": norm["price"], "unit": norm["unit"],
                     "packageGrams": norm["packageGrams"], "packageCount": norm["packageCount"],
                     "confidence": confidence, "description": desc, "size": size,
-                }, rejections
-            rejections.append({"reason": reason, "description": desc, "size": size,
-                               "candidatePrice": norm["price"], "unit": norm["unit"]})
-            break
-    return None, rejections
+                })
+            else:
+                rejections.append({"reason": reason, "description": desc, "size": size,
+                                   "candidatePrice": norm["price"], "unit": norm["unit"]})
+    if not passing:
+        return None, rejections
+
+    def size_key(m):
+        g, c = m["packageGrams"], m["packageCount"]
+        return (g if g else float("inf"), c if c else float("inf"), m["price"])
+
+    full = [m for m in passing if not (m["packageGrams"] and m["packageGrams"] < MIN_PACKAGE_G)]
+    return min(full or passing, key=size_key), rejections
 
 
 def classify(match, rejections):

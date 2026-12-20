@@ -1019,14 +1019,6 @@
       "searchTerm": "shishito peppers"
     },
     {
-      "name": "marjoram",
-      "cuisine": "general",
-      "category": "spices",
-      "priceUnit": "each",
-      "replaces": null,
-      "searchTerm": "dried marjoram"
-    },
-    {
       "name": "whole cardamom pods",
       "cuisine": "general",
       "category": "spices",
@@ -1251,14 +1243,6 @@
       "searchTerm": "herring fillets"
     },
     {
-      "name": "nettle",
-      "cuisine": "general",
-      "category": "produce",
-      "priceUnit": "each",
-      "replaces": null,
-      "searchTerm": "nettle"
-    },
-    {
       "name": "cubanelle pepper",
       "cuisine": "general",
       "category": "produce",
@@ -1403,14 +1387,6 @@
       "searchTerm": "yuzu kosho"
     },
     {
-      "name": "ginseng",
-      "cuisine": "general",
-      "category": "pantry",
-      "priceUnit": "each",
-      "replaces": null,
-      "searchTerm": "ginseng"
-    },
-    {
       "name": "broccoli crowns",
       "cuisine": "general",
       "category": "produce",
@@ -1473,14 +1449,6 @@
       "priceUnit": "each",
       "replaces": null,
       "searchTerm": "quail eggs"
-    },
-    {
-      "name": "rabbit",
-      "cuisine": "general",
-      "category": "meat",
-      "priceUnit": "lb",
-      "replaces": null,
-      "searchTerm": "rabbit"
     },
     {
       "name": "bison",
@@ -1571,28 +1539,12 @@
       "searchTerm": "dragon fruit"
     },
     {
-      "name": "lychee",
-      "cuisine": "general",
-      "category": "produce",
-      "priceUnit": "each",
-      "replaces": null,
-      "searchTerm": "lychee"
-    },
-    {
       "name": "guava",
       "cuisine": "general",
       "category": "produce",
       "priceUnit": "lb",
       "replaces": null,
       "searchTerm": "guava"
-    },
-    {
-      "name": "passion fruit",
-      "cuisine": "general",
-      "category": "produce",
-      "priceUnit": "each",
-      "replaces": null,
-      "searchTerm": "passion fruit"
     },
     {
       "name": "coconut water",

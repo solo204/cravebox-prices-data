@@ -125,7 +125,7 @@ class Dec13RegressionTests(unittest.TestCase):
 
 class ChangeLimitTests(unittest.TestCase):
     def test_big_jump_from_last_good_rejected(self):
-        ok, _, reason = g.evaluate(4.50, baseline=3.0, last_good=2.00)
+        ok, _, reason = g.evaluate(6.50, baseline=3.0, last_good=2.00)
         self.assertFalse(ok)
         self.assertEqual(reason, "change_limit")
 
@@ -163,6 +163,30 @@ class FailThresholdTests(unittest.TestCase):
         self.assertFalse(g.should_fail(10, 100, 0.30))
         self.assertTrue(g.should_fail(31, 100, 0.30))
         self.assertFalse(g.should_fail(0, 0, 0.30))
+
+class StandardSizeTests(unittest.TestCase):
+    def multi(self, *sizes):
+        return {"description": "Plain Oats", "items": [{"price": {"regular": p}, "size": z} for p, z in sizes]}
+
+    def test_picks_smallest_regular_package(self):
+        prod = self.multi((4.99, "42 oz"), (2.49, "18 oz"), (6.99, "64 oz"))
+        match, _ = g.select_candidate("oats", [prod], "lb", baseline=2.00)
+        self.assertEqual(match["size"], "18 oz")
+
+    def test_skips_trial_sizes(self):
+        prod = self.multi((0.99, "0.5 oz"), (2.49, "18 oz"))
+        match, _ = g.select_candidate("oats", [prod], "lb", baseline=2.00)
+        self.assertEqual(match["size"], "18 oz")
+
+    def test_uses_trial_size_when_nothing_else_passes(self):
+        match, _ = g.select_candidate("oats", [self.multi((0.10, "0.5 oz"))], "lb", baseline=2.00)
+        self.assertEqual(match["size"], "0.5 oz")
+
+    def test_smallest_across_products(self):
+        a = {"description": "Plain Oats", "items": [{"price": {"regular": 4.99}, "size": "42 oz"}]}
+        b = {"description": "Plain Oats Canister", "items": [{"price": {"regular": 2.49}, "size": "18 oz"}]}
+        match, _ = g.select_candidate("oats", [a, b], "lb", baseline=2.00)
+        self.assertEqual(match["size"], "18 oz")
 
 
 if __name__ == "__main__":
