@@ -329,6 +329,114 @@
       "kind": "grade",
       "reason": "only Choice bone-in at 9.99/lb found at Ralphs",
       "status": "pending"
+    },
+    {
+      "name": "aji amarillo paste",
+      "kind": "wave 5 research",
+      "reason": "Goya 7.5 oz 9.99-11.95 Walmart snippets, maybe marketplace",
+      "status": "pending"
+    },
+    {
+      "name": "achiote",
+      "kind": "wave 5 research",
+      "reason": "Goya paste 3.5 oz 6.58 Walmart snippet, maybe marketplace",
+      "status": "pending"
+    },
+    {
+      "name": "dried kelp / kombu",
+      "kind": "wave 5 research",
+      "reason": "different sizes: Ocean's Halo 1.76 oz 4.98 vs Kurakon 28 g 6.95",
+      "status": "pending"
+    },
+    {
+      "name": "urad dal",
+      "kind": "wave 5 research",
+      "reason": "Laxmi 2 lb 7.99 (reach.dog) to 14.99 (Walmart marketplace)",
+      "status": "pending"
+    },
+    {
+      "name": "chana dal",
+      "kind": "wave 5 research",
+      "reason": "Swad 2 lb 12.96 Walmart, likely markup",
+      "status": "pending"
+    },
+    {
+      "name": "raki / ouzo",
+      "kind": "wave 5 research",
+      "reason": "Hermes ouzo 14.99-23.99 Total Wine; Ouzo 12 19.99-21.99",
+      "status": "pending"
+    },
+    {
+      "name": "beef top round",
+      "kind": "wave 5 research",
+      "reason": "3.68/lb (Food 4 Less, stale?) to 11.19; London broil 9.99/lb Ralphs",
+      "status": "pending"
+    },
+    {
+      "name": "bijol",
+      "kind": "wave 5 research",
+      "reason": "0.5 oz 5.99, 4 oz 8.99 Walmart snippet",
+      "status": "pending"
+    },
+    {
+      "name": "ube flavoring",
+      "kind": "wave 5 research",
+      "reason": "25-30 ml bottles 7.48-8.25, sizes differ",
+      "status": "pending"
+    },
+    {
+      "name": "milo",
+      "kind": "wave 5 research",
+      "reason": "400 g 8.99-14.99 imported or marketplace",
+      "status": "pending"
+    },
+    {
+      "name": "cacao nibs",
+      "kind": "wave 5 research",
+      "reason": "only organic 8 oz 13.99-16.97",
+      "status": "pending"
+    },
+    {
+      "name": "yuzu kosho",
+      "kind": "wave 5 research",
+      "reason": "S&B 43 g 9.99 Walmart snippet only",
+      "status": "pending"
+    },
+    {
+      "name": "marjoram",
+      "kind": "wave 5 research",
+      "reason": "no standard jar price confirmed (organic only)",
+      "status": "pending"
+    },
+    {
+      "name": "anise seed",
+      "kind": "wave 5 research",
+      "reason": "organic only",
+      "status": "pending"
+    },
+    {
+      "name": "asafoetida",
+      "kind": "wave 5 research",
+      "reason": "no US price",
+      "status": "pending"
+    },
+    {
+      "name": "masago",
+      "kind": "wave 5 research",
+      "reason": "no price visible",
+      "status": "pending"
+    },
+    {
+      "name": "candied orange peel",
+      "kind": "wave 5 research",
+      "reason": "no SoCal listing",
+      "status": "pending"
+    },
+    {
+      "name": "sourdough starter",
+      "kind": "wave 5 research",
+      "reason": "dried 5-10 g 9.99-14.99 marketplace",
+      "status": "pending"
     }
   ]
 }
