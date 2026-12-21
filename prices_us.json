@@ -14621,5 +14621,43 @@
     "productName": "red bean paste",
     "sizeText": "475 g",
     "store": "Weee! (Akebono can)"
+  },
+  {
+    "id": "imitation-crab-us",
+    "name": "imitation crab",
+    "category": "seafood",
+    "countryCode": "US",
+    "city": null,
+    "densityGPerCup": null,
+    "priceUsd": 3.99,
+    "priceUnit": "each",
+    "source": "manual",
+    "updatedAt": 1797811200000,
+    "lastGoodPriceUsd": 3.99,
+    "confidence": "medium",
+    "packageGrams": 227,
+    "packageCount": null,
+    "productName": "imitation crab",
+    "sizeText": "8 oz",
+    "store": "Ralphs (Kroger Crab Select flake style)"
+  },
+  {
+    "id": "beef-back-ribs-us",
+    "name": "beef back ribs",
+    "category": "meat",
+    "countryCode": "US",
+    "city": null,
+    "densityGPerCup": null,
+    "priceUsd": 8.99,
+    "priceUnit": "lb",
+    "source": "manual",
+    "updatedAt": 1797811200000,
+    "lastGoodPriceUsd": 8.99,
+    "confidence": "medium",
+    "packageGrams": 454,
+    "packageCount": null,
+    "productName": "beef back ribs",
+    "sizeText": "1 lb",
+    "store": "Ralphs (Beef Choice Ribs Back Value Pack)"
   }
 ]

@@ -539,6 +539,18 @@
       "kind": "wave 10 research",
       "reason": "no Ralphs/H Mart price found",
       "status": "done - 4.99 / 475 g Weee! Akebono (low confidence, recheck if a Ralphs or H Mart price turns up)"
+    },
+    {
+      "name": "imitation crab",
+      "kind": "wave 10 research",
+      "reason": "priced as real crab at 14.99/lb",
+      "status": "done - 3.99 / 8 oz Ralphs Kroger Crab Select flake style"
+    },
+    {
+      "name": "beef back ribs",
+      "kind": "wave 10 research",
+      "reason": "beef ribs matched pork ribs, then short ribs 9.99/lb",
+      "status": "done - 8.99/lb Ralphs value pack (Walmart 8.84, Smith's 7.89)"
     }
   ]
 }

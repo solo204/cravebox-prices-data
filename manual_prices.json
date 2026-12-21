@@ -3931,6 +3931,30 @@
       "store": "Weee! (Akebono can)",
       "date": "2026-12-20",
       "note": "low confidence; Akebono sweetened red beans 475 g 4.99; Shirakiku 7.4 oz 3.25-7.99; no Ralphs/H Mart price found; recheck"
+    },
+    {
+      "name": "imitation crab",
+      "category": "seafood",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "crab (real crab 14.99/lb)",
+      "priceUsd": 3.99,
+      "sizeText": "8 oz",
+      "store": "Ralphs (Kroger Crab Select flake style)",
+      "date": "2026-12-21",
+      "note": "Ralphs 3.99 / 8 oz = 0.50/oz; Shipt 4.09-4.79 not used"
+    },
+    {
+      "name": "beef back ribs",
+      "category": "meat",
+      "priceUnit": "lb",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 8.99,
+      "sizeText": "1 lb",
+      "store": "Ralphs (Beef Choice Ribs Back Value Pack)",
+      "date": "2026-12-21",
+      "note": "Ralphs 8.99/lb value pack; Walmart 8.84, Smith's 7.89; only slightly under short ribs 9.99"
     }
   ]
 }
