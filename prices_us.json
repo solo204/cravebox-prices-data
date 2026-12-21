@@ -14602,5 +14602,24 @@
     "productName": "veal",
     "sizeText": "1 lb",
     "store": "ShopRite/H-E-B midpoint"
+  },
+  {
+    "id": "red-bean-paste-us",
+    "name": "red bean paste",
+    "category": "pantry",
+    "countryCode": "US",
+    "city": null,
+    "densityGPerCup": null,
+    "priceUsd": 4.99,
+    "priceUnit": "each",
+    "source": "manual",
+    "updatedAt": 1797724800000,
+    "lastGoodPriceUsd": 4.99,
+    "confidence": "medium",
+    "packageGrams": 475,
+    "packageCount": null,
+    "productName": "red bean paste",
+    "sizeText": "475 g",
+    "store": "Weee! (Akebono can)"
   }
 ]

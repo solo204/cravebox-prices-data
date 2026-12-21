@@ -3919,6 +3919,18 @@
       "store": "ShopRite/H-E-B midpoint",
       "date": "2026-12-20",
       "note": "ground veal 7.49-10.99/lb; cutlets 15-18/lb not used; low confidence; no Ralphs price"
+    },
+    {
+      "name": "red bean paste",
+      "category": "pantry",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 4.99,
+      "sizeText": "475 g",
+      "store": "Weee! (Akebono can)",
+      "date": "2026-12-20",
+      "note": "low confidence; Akebono sweetened red beans 475 g 4.99; Shirakiku 7.4 oz 3.25-7.99; no Ralphs/H Mart price found; recheck"
     }
   ]
 }
