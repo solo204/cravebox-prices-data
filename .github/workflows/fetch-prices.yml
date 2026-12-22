@@ -67,7 +67,17 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           DATE=$(date -u +%Y-%m-%d)
           BRANCH="prices/${DATE}"
-          git checkout -b "$BRANCH"
+          # Base the branch on the latest main, so a push made while this run was going
+          # (workflow files, for example) cannot make GitHub reject the branch.
+          cp prices_us.json /tmp/prices_new.json
+          git fetch origin main
+          git show origin/main:prices_us.json > /tmp/prices_main.json
+          if ! cmp -s /tmp/prices_main.json /tmp/prices_before.json; then
+            echo "::error::prices_us.json changed on main while this run was going. Re-run the workflow."
+            exit 1
+          fi
+          git checkout -f -B "$BRANCH" origin/main
+          cp /tmp/prices_new.json prices_us.json
           git add prices_us.json
           git commit -m "chore: update prices from Kroger API [${DATE}] - ${GATE_SUMMARY}"
           git push origin "$BRANCH" --force
