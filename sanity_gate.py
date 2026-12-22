@@ -19,6 +19,7 @@ MIN_CHANGED_FOR_MEDIAN = 30
 MAX_BIG_MOVER_SHARE = 0.10   # more than 10% of all items move by over 25%
 BIG_MOVE = 0.25
 HARD_RATIO = 2.0             # any single item more than 2x up, or under 0.5x
+SWITCH_MOVE = 0.50           # a product switch that also moves the price over 50% holds the update
 LIST_MOVE = 0.20             # items moving more than 20% are listed in the summary
 MAX_ROWS = 100
 
@@ -49,6 +50,21 @@ def compare(old, new):
     return changed, unit_changed, removed, added
 
 
+def product_switches(old, new):
+    """Items whose product name changed between the two files: (name, old product, new product, pct)."""
+    out = []
+    for name, n in new.items():
+        o = old.get(name)
+        if not o or not o.get("productName") or not n.get("productName"):
+            continue
+        if o["productName"].strip().lower() == n["productName"].strip().lower():
+            continue
+        op, np_ = o.get("priceUsd"), n.get("priceUsd")
+        pct = (np_ / op - 1.0) if op and np_ is not None and o.get("priceUnit") == n.get("priceUnit") else 0.0
+        out.append((name, o["productName"], n["productName"], op, np_, pct))
+    return sorted(out, key=lambda t: -abs(t[5]))
+
+
 def evaluate(old, new):
     changed, unit_changed, removed, added = compare(old, new)
     reasons = []
@@ -74,7 +90,7 @@ def summary_line(old, new, changed, reasons):
     return f"{len(changed)} changed, {big} moved over 50%, {len(old)} to {len(new)} entries [{tag}]"
 
 
-def write_md(path, old, new, changed, unit_changed, removed, added, reasons):
+def write_md(path, old, new, changed, unit_changed, removed, added, reasons, switches=None):
     lines = ["## Price update review", ""]
     if reasons:
         lines += ["**HOLD: this update looks unusual. Review before merging.**", ""]
@@ -83,6 +99,13 @@ def write_md(path, old, new, changed, unit_changed, removed, added, reasons):
         lines += ["Routine update: no sanity limit was hit.", ""]
     lines += [f"- Entries: {len(old)} to {len(new)} ({len(added)} added, {len(removed)} removed)",
               f"- Changed prices: {len(changed)}", ""]
+    if switches:
+        lines += [f"### Product changed ({len(switches)})", "",
+                  "A different product is now priced for these items. Check each one is a fair swap.", "",
+                  "| Item | Old product | New product | Old | New | Change |", "|---|---|---|---|---|---|"]
+        for name, op_, np_n, o_price, n_price, pct in switches[:MAX_ROWS]:
+            lines.append(f"| {name} | {op_} | {np_n} | {o_price} | {n_price} | {pct:+.0%} |")
+        lines.append("")
     movers = sorted((c for c in changed if abs(c[3]) > LIST_MOVE), key=lambda c: -abs(c[3]))
     if movers:
         lines += [f"### Moved over {LIST_MOVE:.0%} ({len(movers)})", "",
@@ -112,7 +135,12 @@ def main():
     args = ap.parse_args()
     old, new = load(args.old), load(args.new)
     changed, unit_changed, removed, added, reasons = evaluate(old, new)
-    write_md(args.md, old, new, changed, unit_changed, removed, added, reasons)
+    switches = product_switches(old, new)
+    swapped_big = [s_ for s_ in switches if abs(s_[5]) > SWITCH_MOVE]
+    if swapped_big:
+        reasons.append(f"{len(swapped_big)} items switched product and moved over {SWITCH_MOVE:.0%}: "
+                       + ", ".join(s_[0] for s_ in swapped_big[:8]))
+    write_md(args.md, old, new, changed, unit_changed, removed, added, reasons, switches)
     line = summary_line(old, new, changed, reasons)
     print(line)
     for r in reasons:

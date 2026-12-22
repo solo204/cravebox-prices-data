@@ -51,5 +51,19 @@ class SanityGateTest(unittest.TestCase):
         self.assertEqual((len(changed), len(unit_changed), reasons), (0, 1, []))
 
 
+class ProductSwitchTest(unittest.TestCase):
+    def test_switch_detected_and_sorted(self):
+        old = {"a": dict(e("a", 2.0), productName="Kroger A"), "b": dict(e("b", 2.0), productName="Kroger B")}
+        new = {"a": dict(e("a", 6.0), productName="Brand A"), "b": dict(e("b", 2.1), productName="Brand B")}
+        sw = g.product_switches(old, new)
+        self.assertEqual([s[0] for s in sw], ["a", "b"])
+        self.assertAlmostEqual(sw[0][5], 2.0)
+
+    def test_same_product_is_not_a_switch(self):
+        old = {"a": dict(e("a", 2.0), productName="Kroger A")}
+        new = {"a": dict(e("a", 2.4), productName="kroger a ")}
+        self.assertEqual(g.product_switches(old, new), [])
+
+
 if __name__ == "__main__":
     unittest.main()

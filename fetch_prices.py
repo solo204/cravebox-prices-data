@@ -22,6 +22,7 @@ from base64 import b64encode
 from datetime import datetime, timezone
 
 import guardrails
+import product_pick
 
 CLIENT_ID = os.environ["KROGER_CLIENT_ID"]
 CLIENT_SECRET = os.environ["KROGER_CLIENT_SECRET"]
@@ -74,14 +75,14 @@ def get_store(token):
 # ── Price lookup ──────────────────────────────────────────────────────────────
 
 def search_products(token, store_id, ingredient_name):
-    """Return up to 10 products for an ingredient (Kroger response shape)."""
+    """Return up to 30 products for an ingredient (Kroger response shape)."""
     r = requests.get(
         f"{BASE_URL}/products",
         headers={"Authorization": f"Bearer {token}"},
         params={
             "filter.term": ingredient_name,
             "filter.locationId": store_id,
-            "filter.limit": 10,
+            "filter.limit": 30,
             "filter.fulfillment": "ais",   # in-store
         },
     )
@@ -92,6 +93,25 @@ def search_products(token, store_id, ingredient_name):
     if r.status_code != 200:
         return []
     return r.json().get("data", [])
+
+
+def get_product(token, store_id, product_id):
+    """One product by id at the store (the saved product from the last scan), or None."""
+    r = requests.get(
+        f"{BASE_URL}/products/{product_id}",
+        headers={"Authorization": f"Bearer {token}"},
+        params={"filter.locationId": store_id},
+    )
+    if r.status_code == 429:
+        print("  Rate limited — sleeping 60s")
+        time.sleep(60)
+        return get_product(token, store_id, product_id)
+    if r.status_code != 200:
+        return None
+    data = r.json().get("data")
+    if isinstance(data, list):
+        data = data[0] if data else None
+    return data if isinstance(data, dict) else None
 
 
 # ── Main ──────────────────────────────────────────────────────────────────────
@@ -126,7 +146,8 @@ def slug(name):
     return "".join(c if c.isalnum() else "-" for c in name.lower()).strip("-") + "-us"
 
 
-def write_report(path, store_name, total, counts, rejected, no_match, restored, unit_mismatch, new_added=None):
+def write_report(path, store_name, total, counts, rejected, no_match, restored, unit_mismatch, new_added=None,
+                 switched=None, stale=None):
     report = {
         "generatedAt": datetime.now(timezone.utc).isoformat(),
         "store": store_name,
@@ -137,6 +158,8 @@ def write_report(path, store_name, total, counts, rejected, no_match, restored, 
         "restoredFromBaseline": restored,
         "noBaselineUnitMismatch": unit_mismatch,
         "newTargetsAdded": new_added or [],
+        "productChanges": switched or [],
+        "keptStale": stale or [],
     }
     with open(path, "w") as f:
         json.dump(report, f, indent=2)
@@ -156,8 +179,9 @@ def main():
     token = get_token()
     store_id, store_name = get_store(token)
 
-    counts = {"accepted": 0, "rejected": 0, "no_match": 0, "error": 0, "kept_manual": 0}
+    counts = {"accepted": 0, "rejected": 0, "no_match": 0, "error": 0, "kept_manual": 0, "kept_stale": 0}
     rejected, no_match, restored, unit_mismatch = [], [], [], []
+    switched, stale = [], []
 
     # New targets are scanned after the existing entries; they join the file only if accepted.
     queue = [(i, False) for i in ingredients] + [
@@ -195,12 +219,36 @@ def main():
         try:
             term = aliases.get(name, name)
             products = search_products(token, store_id, term)
-            match, rejections = guardrails.select_candidate(term, products, unit, base_price, last_good)
-            status = guardrails.classify(match, rejections)
+            saved = None
+            if not is_new and (ingredient.get("productId") or ingredient.get("productName")):
+                saved = {"productId": ingredient.get("productId"),
+                         "productName": ingredient.get("productName"),
+                         "sizeText": ingredient.get("sizeText")}
+            decision = product_pick.resolve_product(
+                term, products, unit, base_price, last_good, saved,
+                direct_fetch=lambda pid: get_product(token, store_id, pid),
+                miss_count=ingredient.get("missCount", 0))
+            match, rejections, how = decision["match"], decision["rejections"], decision["how"]
+            status = "accepted" if decision["action"] == "accept" else decision["action"]
+            if saved and decision["missCount"] != ingredient.get("missCount", 0):
+                ingredient["missCount"] = decision["missCount"]
+
+            if status == "keep_stale":
+                print(f"saved product not found (miss {decision['missCount']}), keeping ${ingredient['priceUsd']}")
+                stale.append({"name": name, "product": ingredient.get("productName"), "misses": decision["missCount"]})
+                counts["kept_stale"] += 1
+                time.sleep(0.5)
+                continue
 
             if status == "accepted":
                 if is_new and match["confidence"] == "high":
                     match["confidence"] = "medium"   # no baseline to check a new item against
+                if saved and (how.startswith("replaced") or match.get("sizeChanged")):
+                    switched.append({"name": name, "kind": "replaced" if how.startswith("replaced") else "size_changed",
+                                     "fromProduct": saved["productName"], "fromSize": saved["sizeText"],
+                                     "fromPrice": ingredient["priceUsd"],
+                                     "toProduct": match["description"], "toSize": match["size"],
+                                     "toPrice": match["price"]})
                 ingredient["priceUsd"] = match["price"]
                 ingredient["priceUnit"] = match["unit"]
                 ingredient["source"] = "kroger"
@@ -210,12 +258,15 @@ def main():
                 ingredient["packageGrams"] = match["packageGrams"]
                 ingredient["packageCount"] = match["packageCount"]
                 ingredient["productName"] = match["description"]
+                ingredient["productId"] = match.get("productId")
+                if "missCount" in ingredient:
+                    ingredient["missCount"] = 0
                 ingredient["sizeText"] = match["size"]
                 ingredient["store"] = store_name
                 if is_new:
                     ingredients.append(ingredient)
                     new_added.append(name)
-                print(f"${match['price']:.2f}/{match['unit']} [{match['confidence']}] ({match['description'][:40]})")
+                print(f"${match['price']:.2f}/{match['unit']} [{match['confidence']}] {how} ({match['description'][:40]})")
             elif status == "rejected":
                 print(f"REJECTED ({rejections[-1]['reason']})")
                 rejected.append({"name": name, "reference": base_price, "lastGood": last_good,
@@ -231,10 +282,12 @@ def main():
         # Polite delay — stay well under 1600/day limit
         time.sleep(0.5)
 
-    write_report("rejected.json", store_name, len(queue), counts, rejected, no_match, restored, unit_mismatch, new_added)
+    write_report("rejected.json", store_name, len(queue), counts, rejected, no_match, restored, unit_mismatch, new_added,
+                 switched, stale)
 
     print(f"\nDone: {counts['accepted']} accepted, {counts['rejected']} rejected, "
-          f"{counts['no_match']} no match, {counts['error']} errors, {len(restored)} restored from baseline")
+          f"{counts['no_match']} no match, {counts['error']} errors, {len(restored)} restored from baseline, "
+          f"{counts['kept_stale']} kept (saved product missing), {len(switched)} product/size changes")
 
     if guardrails.should_fail(counts["rejected"], existing_count, MAX_REJECT_SHARE):
         print(f"FAILED: more than {MAX_REJECT_SHARE:.0%} of ingredients were rejected. "
