@@ -147,7 +147,7 @@ def slug(name):
 
 
 def write_report(path, store_name, total, counts, rejected, no_match, restored, unit_mismatch, new_added=None,
-                 switched=None, stale=None):
+                 switched=None, stale=None, review=None):
     report = {
         "generatedAt": datetime.now(timezone.utc).isoformat(),
         "store": store_name,
@@ -160,6 +160,7 @@ def write_report(path, store_name, total, counts, rejected, no_match, restored, 
         "newTargetsAdded": new_added or [],
         "productChanges": switched or [],
         "keptStale": stale or [],
+        "needsManualPrice": review or [],
     }
     with open(path, "w") as f:
         json.dump(report, f, indent=2)
@@ -179,9 +180,9 @@ def main():
     token = get_token()
     store_id, store_name = get_store(token)
 
-    counts = {"accepted": 0, "rejected": 0, "no_match": 0, "error": 0, "kept_manual": 0, "kept_stale": 0}
+    counts = {"accepted": 0, "rejected": 0, "no_match": 0, "error": 0, "kept_manual": 0, "kept_stale": 0, "needs_review": 0}
     rejected, no_match, restored, unit_mismatch = [], [], [], []
-    switched, stale = [], []
+    switched, stale, review = [], [], []
 
     # New targets are scanned after the existing entries; they join the file only if accepted.
     queue = [(i, False) for i in ingredients] + [
@@ -227,7 +228,8 @@ def main():
             decision = product_pick.resolve_product(
                 term, products, unit, base_price, last_good, saved,
                 direct_fetch=lambda pid: get_product(token, store_id, pid),
-                miss_count=ingredient.get("missCount", 0))
+                miss_count=ingredient.get("missCount", 0),
+                last_price=None if is_new else ingredient.get("priceUsd"))
             match, rejections, how = decision["match"], decision["rejections"], decision["how"]
             status = "accepted" if decision["action"] == "accept" else decision["action"]
             if saved and decision["missCount"] != ingredient.get("missCount", 0):
@@ -237,6 +239,17 @@ def main():
                 print(f"saved product not found (miss {decision['missCount']}), keeping ${ingredient['priceUsd']}")
                 stale.append({"name": name, "product": ingredient.get("productName"), "misses": decision["missCount"]})
                 counts["kept_stale"] += 1
+                time.sleep(0.5)
+                continue
+
+            if status == "needs_review":
+                print(f"replacement ${match['price']:.2f} is over {product_pick.REPLACE_MAX_RATIO}x the old "
+                      f"${ingredient['priceUsd']}, keeping the old price for a manual decision")
+                review.append({"name": name, "oldProduct": ingredient.get("productName"),
+                               "oldSize": ingredient.get("sizeText"), "oldPrice": ingredient["priceUsd"],
+                               "candidateProduct": match["description"], "candidateSize": match["size"],
+                               "candidatePrice": match["price"], "unit": match["unit"]})
+                counts["needs_review"] += 1
                 time.sleep(0.5)
                 continue
 
@@ -283,11 +296,12 @@ def main():
         time.sleep(0.5)
 
     write_report("rejected.json", store_name, len(queue), counts, rejected, no_match, restored, unit_mismatch, new_added,
-                 switched, stale)
+                 switched, stale, review)
 
     print(f"\nDone: {counts['accepted']} accepted, {counts['rejected']} rejected, "
           f"{counts['no_match']} no match, {counts['error']} errors, {len(restored)} restored from baseline, "
-          f"{counts['kept_stale']} kept (saved product missing), {len(switched)} product/size changes")
+          f"{counts['kept_stale']} kept (saved product missing), {counts['needs_review']} need a manual price, "
+          f"{len(switched)} product/size changes")
 
     if guardrails.should_fail(counts["rejected"], existing_count, MAX_REJECT_SHARE):
         print(f"FAILED: more than {MAX_REJECT_SHARE:.0%} of ingredients were rejected. "

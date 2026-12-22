@@ -50,7 +50,11 @@ jobs:
 
       - name: Whole-file sanity check
         id: gate
-        run: python sanity_gate.py /tmp/prices_before.json prices_us.json --md price_changes.md --github-output "$GITHUB_OUTPUT"
+        run: python sanity_gate.py /tmp/prices_before.json prices_us.json --md price_changes.md --report rejected.json --github-output "$GITHUB_OUTPUT"
+
+      - name: Show review summary on the run page
+        if: always()
+        run: cat price_changes.md >> "$GITHUB_STEP_SUMMARY" || true
 
       - name: Open pull request for review
         if: steps.gate.outputs.changed == 'true'

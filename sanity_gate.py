@@ -9,6 +9,7 @@ Usage:  python sanity_gate.py OLD.json NEW.json [--md price_changes.md] [--githu
 """
 import argparse
 import json
+import os
 import statistics
 import sys
 
@@ -90,7 +91,7 @@ def summary_line(old, new, changed, reasons):
     return f"{len(changed)} changed, {big} moved over 50%, {len(old)} to {len(new)} entries [{tag}]"
 
 
-def write_md(path, old, new, changed, unit_changed, removed, added, reasons, switches=None):
+def write_md(path, old, new, changed, unit_changed, removed, added, reasons, switches=None, report=None):
     lines = ["## Price update review", ""]
     if reasons:
         lines += ["**HOLD: this update looks unusual. Review before merging.**", ""]
@@ -99,6 +100,21 @@ def write_md(path, old, new, changed, unit_changed, removed, added, reasons, swi
         lines += ["Routine update: no sanity limit was hit.", ""]
     lines += [f"- Entries: {len(old)} to {len(new)} ({len(added)} added, {len(removed)} removed)",
               f"- Changed prices: {len(changed)}", ""]
+    report = report or {}
+    review = report.get("needsManualPrice") or []
+    if review:
+        lines += [f"### Needs a manual price ({len(review)})", "",
+                  "The saved product is gone and the only replacement costs much more. The old price was kept.",
+                  "Enter a price by hand (manual_prices.json) or accept the replacement.", "",
+                  "| Item | Old product | Old | Replacement | Replacement price |", "|---|---|---|---|---|"]
+        for r in review[:MAX_ROWS]:
+            lines.append(f"| {r['name']} | {r['oldProduct']} {r['oldSize']} | {r['oldPrice']} | "
+                         f"{r['candidateProduct']} {r['candidateSize']} | {r['candidatePrice']} |")
+        lines.append("")
+    stale = report.get("keptStale") or []
+    if stale:
+        lines += [f"### Saved product not found, old price kept ({len(stale)})", "",
+                  ", ".join(f"{r['name']} ({r['misses']})" for r in stale[:MAX_ROWS]), ""]
     if switches:
         lines += [f"### Product changed ({len(switches)})", "",
                   "A different product is now priced for these items. Check each one is a fair swap.", "",
@@ -132,6 +148,7 @@ def main():
     ap.add_argument("new")
     ap.add_argument("--md", default="price_changes.md")
     ap.add_argument("--github-output")
+    ap.add_argument("--report", help="rejected.json from the fetch step (adds manual-price and stale sections)")
     args = ap.parse_args()
     old, new = load(args.old), load(args.new)
     changed, unit_changed, removed, added, reasons = evaluate(old, new)
@@ -140,7 +157,11 @@ def main():
     if swapped_big:
         reasons.append(f"{len(swapped_big)} items switched product and moved over {SWITCH_MOVE:.0%}: "
                        + ", ".join(s_[0] for s_ in swapped_big[:8]))
-    write_md(args.md, old, new, changed, unit_changed, removed, added, reasons, switches)
+    report = None
+    if args.report and os.path.exists(args.report):
+        with open(args.report, encoding="utf-8") as f:
+            report = json.load(f)
+    write_md(args.md, old, new, changed, unit_changed, removed, added, reasons, switches, report)
     line = summary_line(old, new, changed, reasons)
     print(line)
     for r in reasons:

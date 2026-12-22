@@ -17,7 +17,8 @@ import re
 
 import guardrails as g
 
-MISS_LIMIT = 2             # consecutive scans without the saved product before it is replaced
+MISS_LIMIT = 3             # consecutive scans without the saved product before it is replaced
+REPLACE_MAX_RATIO = 1.5    # a replacement priced above this multiple of the old price needs a manual decision
 STORE_BRAND_SLACK = 1.25   # store brand wins when within 25% of the cheapest unit price
 
 # Premium lines: the budget estimate prices the standard product (never organic, grass-fed, ...).
@@ -172,9 +173,11 @@ def select_saved(product, saved, price_unit, baseline=None, last_good=None):
 
 
 def resolve_product(query, products, price_unit, baseline=None, last_good=None, saved=None,
-                    direct_fetch=None, miss_count=0):
+                    direct_fetch=None, miss_count=0, last_price=None):
     """Decide what to do with one ingredient. Returns a dict:
-      action     accept | keep_stale | rejected | no_match
+      action     accept | keep_stale | needs_review | rejected | no_match
+                 (needs_review: a replacement exists but costs over REPLACE_MAX_RATIO x the old
+                 price, so the old price is kept and a person decides)
       match      the chosen package (accept only)
       how        same | new | replaced | replaced_filtered
       rejections guardrail and filter records
@@ -203,6 +206,10 @@ def resolve_product(query, products, price_unit, baseline=None, last_good=None, 
         if not match:
             return {"action": g.classify(None, rej), "match": None, "how": how,
                     "rejections": rej, "missCount": misses}
+    if match and how in ("replaced", "replaced_filtered") and last_price and \
+            match["price"] > last_price * REPLACE_MAX_RATIO:
+        return {"action": "needs_review", "match": match, "how": how, "rejections": rej,
+                "missCount": miss_count + 1 if how == "replaced" else miss_count}
     if match:
         return {"action": "accept", "match": match, "how": how or "new", "rejections": rej, "missCount": 0}
     return {"action": g.classify(None, rej), "match": None, "how": how, "rejections": rej,

@@ -107,7 +107,7 @@ class StickyTests(unittest.TestCase):
         saved = {"productId": "P9", "productName": "Private Selection Red Curry Paste", "sizeText": "4.5 oz"}
         old = prod("P9", "Private Selection Red Curry Paste", "Private Selection", (4.69, "4.5 oz"))
         new = prod("T1", "Thai Kitchen Red Curry Paste", "Thai Kitchen", (3.49, "4 oz"))
-        d = pp.resolve_product("red curry paste", [old, new], "each", baseline=4.0, saved=saved)
+        d = pp.resolve_product("red curry paste", [old, new], "each", baseline=4.0, saved=saved, last_price=4.69)
         self.assertEqual((d["action"], d["how"], d["match"]["productId"]), ("accept", "replaced_filtered", "T1"))
 
 
@@ -116,14 +116,37 @@ class ResolveTests(unittest.TestCase):
         d = pp.resolve_product("worcestershire sauce", [BRAND_WS], "each", baseline=2.5, saved=SAVED_WS)
         self.assertEqual((d["action"], d["missCount"]), ("keep_stale", 1))
 
-    def test_second_miss_replaces(self):
+    def test_second_miss_still_keeps_price(self):
         d = pp.resolve_product("worcestershire sauce", [BRAND_WS], "each", baseline=2.5,
                                saved=SAVED_WS, miss_count=1)
+        self.assertEqual((d["action"], d["missCount"]), ("keep_stale", 2))
+
+    def test_third_miss_replaces(self):
+        d = pp.resolve_product("worcestershire sauce", [BRAND_WS], "each", baseline=2.5,
+                               saved=SAVED_WS, miss_count=2, last_price=2.19 * 3)
         self.assertEqual((d["action"], d["how"], d["match"]["productId"]), ("accept", "replaced", "L1"))
 
-    def test_second_miss_with_no_candidates_is_no_match(self):
-        d = pp.resolve_product("worcestershire sauce", [], "each", baseline=2.5, saved=SAVED_WS, miss_count=1)
+    def test_third_miss_with_no_candidates_is_no_match(self):
+        d = pp.resolve_product("worcestershire sauce", [], "each", baseline=2.5, saved=SAVED_WS, miss_count=2)
         self.assertEqual(d["action"], "no_match")
+
+    def test_expensive_replacement_needs_a_manual_decision(self):
+        d = pp.resolve_product("worcestershire sauce", [BRAND_WS], "each", baseline=2.5,
+                               saved=SAVED_WS, miss_count=2, last_price=2.19)
+        self.assertEqual((d["action"], d["match"]["productId"]), ("needs_review", "L1"))
+
+    def test_replacement_within_ratio_is_accepted(self):
+        near = prod("N1", "Name Brand Worcestershire Sauce", "Name", (3.19, "10 oz"))
+        d = pp.resolve_product("worcestershire sauce", [near], "each", baseline=2.5,
+                               saved=SAVED_WS, miss_count=2, last_price=2.19)
+        self.assertEqual(d["action"], "accept")
+
+    def test_premium_saved_product_with_expensive_replacement_needs_review(self):
+        saved = {"productId": "P9", "productName": "Private Selection Red Curry Paste", "sizeText": "4.5 oz"}
+        old = prod("P9", "Private Selection Red Curry Paste", "Private Selection", (4.69, "4.5 oz"))
+        new = prod("T1", "Thai Kitchen Red Curry Paste", "Thai Kitchen", (8.99, "4 oz"))
+        d = pp.resolve_product("red curry paste", [old, new], "each", baseline=6.0, saved=saved, last_price=4.69)
+        self.assertEqual(d["action"], "needs_review")
 
     def test_direct_lookup_finds_saved_product_outside_search_results(self):
         calls = []

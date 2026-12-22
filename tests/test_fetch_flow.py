@@ -67,12 +67,21 @@ class FetchFlowTest(unittest.TestCase):
         self.assertEqual(rep["totals"]["kept_stale"], 1)
 
     def test_second_miss_replaces_and_reports_the_switch(self):
-        ings = [entry("dijon mustard", 2.49, "each", "Kroger® Dijon Mustard", "K2", "12 oz", missCount=1)]
+        ings = [entry("dijon mustard", 2.49, "each", "Kroger® Dijon Mustard", "K2", "12 oz", missCount=2)]
         res = {"dijon mustard": [prod("G1", "Grey Poupon Dijon Mustard", "Grey Poupon", 3.29, "12 oz")]}
         out, rep = self.run_main(ings, res)
         self.assertEqual((out["dijon mustard"]["priceUsd"], out["dijon mustard"]["productId"]), (3.29, "G1"))
         self.assertEqual(out["dijon mustard"]["missCount"], 0)
         self.assertEqual([c["kind"] for c in rep["productChanges"]], ["replaced"])
+
+    def test_expensive_replacement_keeps_old_price_and_lists_it(self):
+        ings = [entry("dijon mustard", 2.49, "each", "Kroger® Dijon Mustard", "K2", "12 oz", missCount=2)]
+        res = {"dijon mustard": [prod("G1", "Grey Poupon Dijon Mustard", "Grey Poupon", 6.79, "12 oz")]}
+        out, rep = self.run_main(ings, res)
+        self.assertEqual((out["dijon mustard"]["priceUsd"], out["dijon mustard"]["productName"]),
+                         (2.49, "Kroger® Dijon Mustard"))
+        self.assertEqual(rep["totals"]["needs_review"], 1)
+        self.assertEqual(rep["needsManualPrice"][0]["candidatePrice"], 6.79)
 
     def test_direct_lookup_rescues_product_missing_from_search(self):
         ings = [entry("dijon mustard", 2.49, "each", "Kroger® Dijon Mustard", "K2", "12 oz")]
