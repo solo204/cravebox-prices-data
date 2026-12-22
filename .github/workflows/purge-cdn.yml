@@ -1,0 +1,13 @@
+name: Purge jsDelivr cache
+
+on:
+  push:
+    branches: [main]
+    paths: [prices_us.json]
+
+jobs:
+  purge:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Purge jsDelivr cache for prices_us.json
+        run: curl -fsS "https://purge.jsdelivr.net/gh/solo204/cravebox-prices-data@main/prices_us.json"

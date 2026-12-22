@@ -10,6 +10,7 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      pull-requests: write
 
     steps:
       - name: Checkout repo
@@ -25,6 +26,9 @@ jobs:
 
       - name: Run guardrail tests
         run: python -m unittest discover -s tests
+
+      - name: Keep a copy of the current prices
+        run: cp prices_us.json /tmp/prices_before.json
 
       - name: Fetch prices from Kroger API
         env:
@@ -44,11 +48,31 @@ jobs:
           path: rejected.json
           if-no-files-found: ignore
 
-      - name: Commit updated prices
+      - name: Whole-file sanity check
+        id: gate
+        run: python sanity_gate.py /tmp/prices_before.json prices_us.json --md price_changes.md --github-output "$GITHUB_OUTPUT"
+
+      - name: Open pull request for review
+        if: steps.gate.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GATE_STATUS: ${{ steps.gate.outputs.status }}
+          GATE_SUMMARY: ${{ steps.gate.outputs.summary }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
+          DATE=$(date -u +%Y-%m-%d)
+          BRANCH="prices/${DATE}"
+          git checkout -b "$BRANCH"
           git add prices_us.json
-          git diff --staged --quiet || git commit -m "chore: update prices from Kroger API [$(date -u +%Y-%m-%d)]"
-          git pull --rebase origin main
-          git push
+          git commit -m "chore: update prices from Kroger API [${DATE}] - ${GATE_SUMMARY}"
+          git push origin "$BRANCH" --force
+          TITLE="prices: Kroger update ${DATE} - ${GATE_SUMMARY}"
+          DRAFT=""
+          if [ "$GATE_STATUS" = "hold" ]; then
+            DRAFT="--draft"
+            TITLE="HOLD - ${TITLE}"
+          fi
+          gh pr create --base main --head "$BRANCH" --title "$TITLE" --body-file price_changes.md $DRAFT \
+            || gh pr edit "$BRANCH" --title "$TITLE" --body-file price_changes.md \
+            || echo "Branch pushed; create the PR manually."
