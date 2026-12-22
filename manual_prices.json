@@ -4111,6 +4111,18 @@
       "store": "Ralphs (Kikkoman Unagi Sushi Sauce)",
       "date": "2026-12-21",
       "note": "Ralphs 7.99 / 11.8 oz; only eel sauce seen"
+    },
+    {
+      "name": "ribeye steak",
+      "category": "meat",
+      "priceUnit": "lb",
+      "recipeCount": null,
+      "currentInFile": "25.58/lb",
+      "priceUsd": 20.99,
+      "sizeText": "1 lb",
+      "store": "Ralphs (Choice Boneless Ribeye)",
+      "date": "2026-12-22",
+      "note": "Ralphs regular $20.99/lb (sale $18.05); thin bone-in $14.99 sale from $22.99"
     }
   ]
 }
