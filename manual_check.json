@@ -551,6 +551,18 @@
       "kind": "wave 10 research",
       "reason": "beef ribs matched pork ribs, then short ribs 9.99/lb",
       "status": "done - 8.99/lb Ralphs value pack (Walmart 8.84, Smith's 7.89)"
+    },
+    {
+      "name": "wasabi powder",
+      "kind": "not found",
+      "reason": "Ralphs shows S&B Wasabi 1.52 oz 4.29 and House Wasabi 1.5 oz 4.49, but the pages do not say powder or paste",
+      "status": "open"
+    },
+    {
+      "name": "gochujang",
+      "kind": "not found",
+      "reason": "Ralphs search returns no gochujang paste; wait for H Mart scan or check an Asian market",
+      "status": "open"
     }
   ]
 }
