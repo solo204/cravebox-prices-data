@@ -7,10 +7,13 @@ on:
 
 jobs:
   fetch:
+    # Skipped until the Apify actor is set up (repository variable APIFY_ACTOR_ID + secret APIFY_TOKEN).
+    if: ${{ vars.APIFY_ACTOR_ID != '' }}
     runs-on: ubuntu-latest
     timeout-minutes: 240
     permissions:
       contents: write
+      pull-requests: write
 
     steps:
       - uses: actions/checkout@v4
@@ -23,6 +26,9 @@ jobs:
 
       - name: Run tests
         run: python -m unittest discover -s tests
+
+      - name: Keep a copy of the current prices
+        run: cp prices_us.json /tmp/prices_before.json
 
       - name: Run H Mart actor on Apify
         env:
@@ -41,11 +47,31 @@ jobs:
           path: hmart_report.json
           if-no-files-found: ignore
 
-      - name: Commit updated prices
+      - name: Whole-file sanity check
+        id: gate
+        run: python sanity_gate.py /tmp/prices_before.json prices_us.json --md price_changes.md --github-output "$GITHUB_OUTPUT"
+
+      - name: Open pull request for review
+        if: steps.gate.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GATE_STATUS: ${{ steps.gate.outputs.status }}
+          GATE_SUMMARY: ${{ steps.gate.outputs.summary }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
+          DATE=$(date -u +%Y-%m-%d)
+          BRANCH="prices-hmart/${DATE}"
+          git checkout -b "$BRANCH"
           git add prices_us.json
-          git diff --staged --quiet || git commit -m "chore: update prices from H Mart [$(date -u +%Y-%m-%d)]"
-          git pull --rebase origin main
-          git push
+          git commit -m "chore: update prices from H Mart [${DATE}] - ${GATE_SUMMARY}"
+          git push origin "$BRANCH" --force
+          TITLE="prices: H Mart update ${DATE} - ${GATE_SUMMARY}"
+          DRAFT=""
+          if [ "$GATE_STATUS" = "hold" ]; then
+            DRAFT="--draft"
+            TITLE="HOLD - ${TITLE}"
+          fi
+          gh pr create --base main --head "$BRANCH" --title "$TITLE" --body-file price_changes.md $DRAFT \
+            || gh pr edit "$BRANCH" --title "$TITLE" --body-file price_changes.md \
+            || echo "Branch pushed; create the PR manually."
