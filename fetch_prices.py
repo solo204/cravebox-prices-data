@@ -243,8 +243,8 @@ def main():
                 continue
 
             if status == "needs_review":
-                print(f"replacement ${match['price']:.2f} is over {product_pick.REPLACE_MAX_RATIO}x the old "
-                      f"${ingredient['priceUsd']}, keeping the old price for a manual decision")
+                print(f"candidate '{match['description'][:40]}' ${match['price']:.2f} needs a person to decide "
+                      f"(unclear name or over {product_pick.REPLACE_MAX_RATIO}x the old price); not written")
                 review.append({"name": name, "oldProduct": ingredient.get("productName"),
                                "oldSize": ingredient.get("sizeText"), "oldPrice": ingredient["priceUsd"],
                                "candidateProduct": match["description"], "candidateSize": match["size"],

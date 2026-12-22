@@ -29,6 +29,34 @@ FLAVOR_WORDS = {"strawberry", "blueberry", "raspberry", "peach", "cherry", "bana
                 "honey", "maple", "cinnamon", "caramel", "chocolate", "vanilla"}
 
 
+# Never an ingredient: pet food, bath and cleaning products, dye. Skipped unless the ingredient name has the word.
+NON_FOOD_WORDS = {"dog", "cat", "pet", "puppy", "kitten", "litter", "bath", "soak", "soap", "dye", "epsom",
+                  "shampoo", "conditioner", "lotion", "detergent", "candle", "foaming", "cleaner", "freshener",
+                  "diaper", "wipes", "vitamin", "supplement", "capsule", "toothpaste"}
+# Prepared or snack products that merely contain the ingredient word (rosemary crisps, pecan pound cake).
+PREPARED_WORDS = {"crisps", "cereal", "bar", "bars", "soup", "cake", "cakes", "candy", "creamer", "pancake",
+                  "waffle", "cookie", "cookies", "cracker", "crackers", "snack", "snacks", "pickles", "pickle",
+                  "bites", "puffs", "gummies", "gummy", "cupcake", "brownie", "muffin", "pudding", "mints"}
+NON_FOOD_CATEGORIES = {"health & beauty", "personal care", "pet care", "pets", "household", "baby", "baby & child",
+                       "cleaning products", "floral", "apparel", "home", "general merchandise", "automotive",
+                       "beauty", "health", "kitchen & dining", "toys"}
+
+# Words that may sit around the ingredient name without changing what the product is.
+# A replacement whose name has any other extra word is not auto-accepted (see is_clean).
+CLEAN_EXTRAS = {
+    "fresh", "whole", "raw", "ground", "light", "dark", "plain", "regular", "original", "pure", "natural",
+    "unsalted", "salted", "sea", "roasted", "dry", "dried", "frozen", "canned", "sliced", "chopped", "shredded",
+    "diced", "minced", "halves", "pieces", "spears", "cut", "baby", "large", "small", "medium", "extra", "firm",
+    "soft", "low", "fat", "free", "sodium", "reduced", "lean", "boneless", "skinless", "bone", "skin", "thin",
+    "thick", "imitation", "clear", "shaker", "bottle", "jar", "can", "bag", "tub", "pack", "package", "container",
+    "tray", "box", "pouch", "bunch", "loaf", "bulk", "value", "family", "size", "count", "refrigerated", "kosher",
+    "and", "in", "on", "of", "the", "a", "grade", "all", "purpose", "unbleached", "enriched", "white", "red",
+    "yellow", "green", "black", "brown", "pure", "vegetable", "table",
+    # unit words (sizes are digits, which the tokenizer drops)
+    "oz", "ounce", "ounces", "lb", "lbs", "pound", "pounds", "fl", "ct", "g", "kg", "ml", "l", "liter", "gallon", "qt",
+}
+
+
 def _plain(text):
     return re.sub(r"\s+", " ", re.sub(r"[^a-z]+", " ", (text or "").lower())).strip()
 
@@ -43,6 +71,27 @@ def is_flavored(query, description):
     want = {g._norm(w) for w in g._tokens(query)}
     have = {g._norm(w) for w in g._tokens(description)}
     return any(w in have and w not in want for w in FLAVOR_WORDS)
+
+
+def is_non_ingredient(query, description, categories=()):
+    """True for products that are not the ingredient: pet or bath products, prepared snacks, non-food departments."""
+    q = {g._norm(w) for w in g._tokens(query)}
+    d = {g._norm(w) for w in g._tokens(description)}
+    banned = {g._norm(w) for w in NON_FOOD_WORDS | PREPARED_WORDS}
+    if any(w in d and w not in q for w in banned):
+        return True
+    if "ice cream" in _plain(description) and "ice cream" not in _plain(query):
+        return True
+    return any((c or "").strip().lower() in NON_FOOD_CATEGORIES for c in (categories or ()))
+
+
+def is_clean(query, description, brand=""):
+    """True when the product name is the ingredient plus harmless words only (brand, size, fresh, whole, ...).
+    Anything else, for example 'chive and onion cream cheese spread' for 'chives', is left for a person."""
+    q = {g._norm(w) for w in g._tokens(query)}
+    brand_words = {g._norm(w) for w in g._tokens(brand)} | {"kroger"}
+    extras = {g._norm(w) for w in g._tokens(description)} - q - brand_words
+    return not (extras - {g._norm(w) for w in CLEAN_EXTRAS})
 
 
 def is_store_brand(description, brand=""):
@@ -133,6 +182,10 @@ def select_product(query, products, price_unit, baseline=None, last_good=None, s
             rejections.append({"reason": "flavored", "description": desc})
             saved_filtered = saved_filtered or mine
             continue
+        if is_non_ingredient(query, desc, product.get("categories")):
+            rejections.append({"reason": "not_ingredient", "description": desc})
+            saved_filtered = saved_filtered or mine
+            continue
         before = len(rejections)
         passing = _passing_items(product, price_unit, baseline, last_good, rejections)
         if not passing:
@@ -155,8 +208,11 @@ def select_product(query, products, price_unit, baseline=None, last_good=None, s
     if not cands:
         return None, rejections, how
 
-    smalls = [dict(_smallest(c["passing"]), storeBrand=is_store_brand(c["description"], c["brand"]))
+    smalls = [dict(_smallest(c["passing"]), storeBrand=is_store_brand(c["description"], c["brand"]),
+                   clean=is_clean(query, c["description"], c["brand"]))
               for c in cands]
+    if any(m["clean"] for m in smalls):
+        smalls = [m for m in smalls if m["clean"]]   # only unreviewable names are left out when a clean one exists
     cheapest = min(_unit_price(m) for m in smalls)
     stores = [m for m in smalls if m["storeBrand"] and _unit_price(m) <= cheapest * STORE_BRAND_SLACK]
     pick = min(stores or smalls, key=_unit_price)
@@ -176,8 +232,8 @@ def resolve_product(query, products, price_unit, baseline=None, last_good=None, 
                     direct_fetch=None, miss_count=0, last_price=None):
     """Decide what to do with one ingredient. Returns a dict:
       action     accept | keep_stale | needs_review | rejected | no_match
-                 (needs_review: a replacement exists but costs over REPLACE_MAX_RATIO x the old
-                 price, so the old price is kept and a person decides)
+                 (needs_review: a replacement or new pick exists but its name is not clean, or it costs
+                 over REPLACE_MAX_RATIO x the old price, so the old price is kept and a person decides)
       match      the chosen package (accept only)
       how        same | new | replaced | replaced_filtered
       rejections guardrail and filter records
@@ -206,6 +262,9 @@ def resolve_product(query, products, price_unit, baseline=None, last_good=None, 
         if not match:
             return {"action": g.classify(None, rej), "match": None, "how": how,
                     "rejections": rej, "missCount": misses}
+    if match and how in (None, "new", "replaced", "replaced_filtered") and not match.get("clean", True):
+        return {"action": "needs_review", "match": match, "how": how or "new", "rejections": rej,
+                "missCount": miss_count + 1 if how == "replaced" else miss_count}
     if match and how in ("replaced", "replaced_filtered") and last_price and \
             match["price"] > last_price * REPLACE_MAX_RATIO:
         return {"action": "needs_review", "match": match, "how": how, "rejections": rej,

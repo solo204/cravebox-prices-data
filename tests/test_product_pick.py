@@ -136,7 +136,7 @@ class ResolveTests(unittest.TestCase):
         self.assertEqual((d["action"], d["match"]["productId"]), ("needs_review", "L1"))
 
     def test_replacement_within_ratio_is_accepted(self):
-        near = prod("N1", "Name Brand Worcestershire Sauce", "Name", (3.19, "10 oz"))
+        near = prod("N1", "Heinz Worcestershire Sauce", "Heinz", (3.19, "10 oz"))
         d = pp.resolve_product("worcestershire sauce", [near], "each", baseline=2.5,
                                saved=SAVED_WS, miss_count=2, last_price=2.19)
         self.assertEqual(d["action"], "accept")
@@ -180,6 +180,99 @@ class ResolveTests(unittest.TestCase):
     def test_new_item_without_saved_product(self):
         d = pp.resolve_product("worcestershire sauce", [BRAND_WS, KROGER_WS], "each", baseline=2.5)
         self.assertEqual((d["action"], d["how"], d["match"]["productId"]), ("accept", "new", "K1"))
+
+
+# Real swaps from the 2026-12-22 review PR. Junk must never be written; sensible store-brand swaps must pass.
+JUNK = [
+    ("rosemary", "34 Degrees Rosemary Crisps", "34 Degrees"),
+    ("coconut oil", "Primal Elements Foot Soak Coconut Oil Epsom Salt", "Primal Elements"),
+    ("almond butter", "Dr Teal's Foaming Bath with Pure Epsom Salt Shea Butter & Almond Oil", "Dr Teal's"),
+    ("lamb", "Beneful Kitchen Creations With Beef, Chicken, or Lamb Wet Dog Food Variety Pack", "Beneful"),
+    ("pecans", "Bimbo Panqué con Nuez Plain Pound Cake with Pecans", "Bimbo"),
+    ("celery", "Kroger® Condensed Cream of Celery Soup", "Kroger"),
+    ("blueberry", "Kroger® Fruit and Grain Blueberry Cereal Bars", "Kroger"),
+    ("sage", "Rit® All-Purpose Liquid Dye - Sage", "Rit"),
+    ("mint", "LIFE SAVERS MINT ORANGE MINT PEG PACK", "Life Savers"),
+    ("dill", "Mt. Olive Kosher Baby Dill Pickles", "Mt. Olive"),
+    ("lemongrass", "Seventh Generation Clementine Zest Lemongrass Dish Liquid Soap", "Seventh Generation"),
+    ("mochi", "Cravings By Chrissy Teigen Buttermilk Mochi Pancake & Waffle Mix", "Cravings"),
+    ("fish sauce", "Louisiana Fish Fry Products Cocktail Sauce", "Louisiana"),
+]
+UNCLEAR = [
+    ("chives", "Kroger® Chive and Onion Cream Cheese Spread", "Kroger"),
+    ("miso", "Red Shell Foods Miso Dressing Ginger", "Red Shell Foods"),
+]
+GOOD = [
+    ("italian seasoning", "Kroger® Italian Seasoning Shaker", "Kroger"),
+    ("corn syrup", "Kroger® Light Corn Syrup", "Kroger"),
+    ("chicken wings", "Kroger® Raw Frozen Bone In Skin On Chicken Wings", "Kroger"),
+    ("red lentils", "Kroger® Red Lentils", "Kroger"),
+    ("pine nuts", "Kroger® Whole Pine Nuts", "Kroger"),
+    ("walnuts", "Kroger® Halves and Pieces Walnuts", "Kroger"),
+    ("arugula", "Kroger® Baby Arugula", "Kroger"),
+    ("pumpkin seeds", "Kroger® Salted Pumpkin Seeds", "Kroger"),
+    ("vegetable broth", "Kroger® Fat Free Vegetable Broth", "Kroger"),
+    ("tofu", "House Foods Extra Firm Tofu", "House Foods"),
+    ("yogurt", "Mountain High™ Plain Yogurt Tub", "Mountain High"),
+    ("vanilla extract", "Kroger® Clear Imitation Vanilla Extract", "Kroger"),
+    ("ground turkey", "Kroger® 85/15 Fresh Ground Turkey Tray", "Kroger"),
+]
+
+
+class ReviewPrRegressionTests(unittest.TestCase):
+    def test_junk_is_never_auto_accepted(self):
+        for query, desc, brand in JUNK:
+            with self.subTest(query=query):
+                d = pp.resolve_product(query, [prod("J", desc, brand, (2.0, "8 oz"))], "each", baseline=2.0)
+                self.assertNotEqual(d["action"], "accept", desc)
+                saved = {"productId": "OLD", "productName": "Simple Truth Organic " + query, "sizeText": "1 oz"}
+                d = pp.resolve_product(query, [prod("J", desc, brand, (2.0, "8 oz"))], "each", baseline=2.0,
+                                       saved=saved, miss_count=2, last_price=2.0)
+                self.assertNotEqual(d["action"], "accept", desc)
+
+    def test_obvious_junk_is_filtered_out_entirely(self):
+        for query, desc, _ in JUNK:
+            if query in ("mint", "fish sauce"):
+                continue   # not filtered by word; the clean-name rule holds them for a person
+            with self.subTest(query=query):
+                self.assertTrue(pp.is_non_ingredient(query, desc), desc)
+
+    def test_unclear_names_are_held_for_a_person(self):
+        for query, desc, brand in UNCLEAR:
+            with self.subTest(query=query):
+                self.assertFalse(pp.is_clean(query, desc, brand))
+                saved = {"productId": "OLD", "productName": "Simple Truth Organic " + query, "sizeText": "1 oz"}
+                d = pp.resolve_product(query, [prod("U", desc, brand, (2.0, "8 oz"))], "each", baseline=2.0,
+                                       saved=saved, miss_count=2, last_price=2.0)
+                self.assertEqual(d["action"], "needs_review")
+
+    def test_good_store_brand_swaps_pass(self):
+        for query, desc, brand in GOOD:
+            with self.subTest(query=query):
+                self.assertFalse(pp.is_non_ingredient(query, desc), desc)
+                self.assertTrue(pp.is_clean(query, desc, brand), desc)
+
+    def test_clean_candidate_beats_unclear_one(self):
+        unclear = prod("U", "Kroger Chive and Onion Cream Cheese Spread", "Kroger", (1.0, "8 oz"))
+        clean = prod("C", "Kroger® Fresh Chives", "Kroger", (2.0, "0.5 oz"))
+        m, _, _ = pp.select_product("chives", [unclear, clean], "each", baseline=2.0)
+        self.assertEqual(m["productId"], "C")
+
+    def test_only_unclear_candidate_is_marked_not_clean(self):
+        unclear = prod("U", "Kroger Chive and Onion Cream Cheese Spread", "Kroger", (1.0, "8 oz"))
+        d = pp.resolve_product("chives", [unclear], "each", baseline=2.0)
+        self.assertEqual(d["action"], "needs_review")
+
+    def test_non_food_department_is_skipped(self):
+        p = prod("D", "Kroger Lemongrass", "Kroger", (2.0, "1 oz"))
+        p["categories"] = ["Health & Beauty"]
+        m, rej, _ = pp.select_product("lemongrass", [p], "each", baseline=2.0)
+        self.assertIsNone(m)
+        self.assertIn("not_ingredient", {r["reason"] for r in rej})
+
+    def test_word_in_the_ingredient_name_is_allowed(self):
+        self.assertFalse(pp.is_non_ingredient("pancake mix", "Kroger Original Pancake Mix"))
+        self.assertFalse(pp.is_non_ingredient("cream of celery soup", "Kroger Cream of Celery Soup"))
 
 
 if __name__ == "__main__":
