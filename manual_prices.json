@@ -4123,6 +4123,54 @@
       "store": "Ralphs (Choice Boneless Ribeye)",
       "date": "2026-12-22",
       "note": "Ralphs regular $20.99/lb (sale $18.05); thin bone-in $14.99 sale from $22.99"
+    },
+    {
+      "name": "barley",
+      "category": "pantry",
+      "priceUnit": "lb",
+      "recipeCount": null,
+      "currentInFile": "2.37/lb (soup)",
+      "priceUsd": 3.79,
+      "sizeText": "11 oz",
+      "store": "Ralphs (Quaker Quick Pearled Barley)",
+      "date": "2026-12-22",
+      "note": "ralphs.com search, no store selected; replaces Campbell's soup match"
+    },
+    {
+      "name": "dark chocolate",
+      "category": "pantry",
+      "priceUnit": "lb",
+      "recipeCount": null,
+      "currentInFile": "14.7/lb (candy)",
+      "priceUsd": 6.29,
+      "sizeText": "10 oz",
+      "store": "Ralphs (Nestle Toll House Dark Chocolate Morsels)",
+      "date": "2026-12-22",
+      "note": "regular $6.29, sale $4.49; replaces Dove candy match"
+    },
+    {
+      "name": "ramen noodles",
+      "category": "pantry",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "2.99/each (soup bowl)",
+      "priceUsd": 0.55,
+      "sizeText": "3 oz",
+      "store": "Ralphs (Maruchan Ramen Noodle Soup, 3 oz pack)",
+      "date": "2026-12-22",
+      "note": "10 for $5.50; replaces Souper 6 bowl match"
+    },
+    {
+      "name": "flaxseeds",
+      "category": "pantry",
+      "priceUnit": "lb",
+      "recipeCount": null,
+      "currentInFile": "6.9/lb (soap)",
+      "priceUsd": 4.49,
+      "sizeText": "16 oz",
+      "store": "Ralphs (Simple Truth Organic Whole Ground Flaxseed Meal)",
+      "date": "2026-12-22",
+      "note": "only flax product at Ralphs (organic line); ground meal, not whole seed; replaces Irish Spring soap match"
     }
   ]
 }

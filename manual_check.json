@@ -563,6 +563,36 @@
       "kind": "not found",
       "reason": "Ralphs search returns no gochujang paste; wait for H Mart scan or check an Asian market",
       "status": "open"
+    },
+    {
+      "name": "hemp seeds",
+      "kind": "removed from prices",
+      "reason": "scan matched Epsom soak; not at Ralphs",
+      "status": "open - needs H Mart or other Asian/Indian grocer price"
+    },
+    {
+      "name": "mochi",
+      "kind": "removed from prices",
+      "reason": "scan matched mochi ice cream",
+      "status": "open - needs H Mart or other Asian/Indian grocer price"
+    },
+    {
+      "name": "paneer",
+      "kind": "removed from prices",
+      "reason": "scan matched a frozen curry meal; no paneer at Ralphs",
+      "status": "open - needs H Mart or other Asian/Indian grocer price"
+    },
+    {
+      "name": "tapioca starch",
+      "kind": "removed from prices",
+      "reason": "scan matched pudding cups; Ralphs has only Minute Tapioca pearls",
+      "status": "open - needs H Mart or other Asian/Indian grocer price"
+    },
+    {
+      "name": "tteokbokki sauce",
+      "kind": "removed from prices",
+      "reason": "scan matched a rice cake cup",
+      "status": "open - needs H Mart or other Asian/Indian grocer price"
     }
   ]
 }
