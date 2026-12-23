@@ -13,7 +13,7 @@ import requests
 API = "https://api.apify.com/v2"
 ACTOR_ID = os.environ.get("APIFY_ACTOR_ID") or "GuWOcR7Fa5IxytseT"
 TIMEOUT_SECS = 10800     # actor run limit (3 h); the full 109-target run needs about 1-2 h
-MEMORY_MB = 256
+MEMORY_MB = 2048   # Chromium crashes at 256 MB (run 2026-12-22: 15 of 109 targets in 1h45m)
 MIN_OK_SHARE = 0.3
 OUT = "hmart_dataset.json"
 
