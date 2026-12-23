@@ -45,6 +45,10 @@ class SizeTests(unittest.TestCase):
         self.assertAlmostEqual(g.parse_size("12 ct / 16 oz")["grams"], 453.592, places=0)
         self.assertAlmostEqual(g.parse_size("6 ct / 13 oz")["grams"], 368.544, places=0)
 
+    def test_count_slash_small_weight_is_per_piece(self):
+        self.assertAlmostEqual(g.parse_size("4 ct / 2 oz")["grams"], 4 * 56.699, delta=1)
+        self.assertAlmostEqual(g.parse_size("6 ct / 4 oz")["grams"], 6 * 113.398, delta=1)
+
     def test_count_slash_volume_is_per_container(self):
         self.assertAlmostEqual(g.parse_size("8 pk / 12 fl oz")["grams"], 8 * 12 * 29.5735, delta=5)
 

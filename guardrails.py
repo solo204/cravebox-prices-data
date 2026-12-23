@@ -95,9 +95,11 @@ def parse_size(text):
         m = re.match(r"(\d+)\s*(?:ct|count|pk|pack)\s*/\s*(?=\d)", t)   # "8 pk / 12 fl oz", "12 ct / 16 oz"
         if m:
             t = t[m.end():]
-            if re.search(r"fl\.?\s*oz|\bml\b|\bl\b|\bgal\b|\bqt\b|\bpt\b", t):
-                mult = float(m.group(1))      # drinks: the size after the slash is per can/bottle
-            # weights ("12 ct / 16 oz" rolls, "6 ct / 13 oz" muffins): the weight is the whole package
+            w = re.match(r"(\d+(?:\.\d+)?)\s*(lbs?|oz|ounces?|g|grams?)\b", t)
+            small_each = bool(w) and float(w.group(1)) * _WEIGHT_G[w.group(2)] <= 115   # up to ~4 oz
+            if re.search(r"fl\.?\s*oz|\bml\b|\bl\b|\bgal\b|\bqt\b|\bpt\b", t) or small_each:
+                mult = float(m.group(1))      # drinks, pudding cups, mini burrata: the size is per piece
+            # bigger weights ("12 ct / 16 oz" rolls, "6 ct / 13 oz" muffins): the whole package
 
     m = re.search(r"(\d+(?:\.\d+)?)\s*(fl\.?\s*oz|ml|l|gal|qt|pt)\b", t)
     if m:
