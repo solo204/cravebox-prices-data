@@ -41,11 +41,12 @@ class PreparedFoodTests(unittest.TestCase):
 
 
 class SizeTests(unittest.TestCase):
-    def test_count_slash_weight_multipack(self):
-        s = g.parse_size("3 ct / 1 lb")
-        self.assertAlmostEqual(s["grams"], 3 * 453.592, places=0)
-        ok, _ = g.normalize_price(20.0, "3 ct / 1 lb", "lb")
-        self.assertAlmostEqual(ok["price"], 6.67, places=2)
+    def test_count_slash_weight_is_total_weight(self):
+        self.assertAlmostEqual(g.parse_size("12 ct / 16 oz")["grams"], 453.592, places=0)
+        self.assertAlmostEqual(g.parse_size("6 ct / 13 oz")["grams"], 368.544, places=0)
+
+    def test_count_slash_volume_is_per_container(self):
+        self.assertAlmostEqual(g.parse_size("8 pk / 12 fl oz")["grams"], 8 * 12 * 29.5735, delta=5)
 
     def test_weights(self):
         self.assertAlmostEqual(g.parse_size("16 oz")["grams"], 453.592, places=1)
