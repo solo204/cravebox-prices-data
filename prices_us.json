@@ -65,7 +65,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798328744,
+    "updatedAt": 1797988345085,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 2.99,
     "confidence": "high",
@@ -73,7 +73,8 @@
     "packageCount": null,
     "productName": "Foster Farms Fresh & Natural Chicken Drumsticks Family Pack",
     "sizeText": "1 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0027077300000"
   },
   {
     "id": "ground-beef-us",
@@ -103,7 +104,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798329711,
+    "updatedAt": 1797988346474,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 13.99,
     "confidence": "high",
@@ -111,7 +112,8 @@
     "packageCount": null,
     "productName": "Choice Top Sirloin Beef Steak Family Pack (About 3-4 Steaks Per Pack)",
     "sizeText": "1 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0020223900000"
   },
   {
     "id": "beef-ribeye-us",
@@ -187,7 +189,8 @@
     "packageCount": null,
     "productName": "Sliced Single Pork Belly, Frozen 1.75-2lb(907g)",
     "sizeText": "Sliced Single Pork Belly, Frozen 1.75-2lb(907g)",
-    "store": "H Mart (default store)"
+    "store": "H Mart (default store)",
+    "missCount": 1
   },
   {
     "id": "bacon-us",
@@ -217,7 +220,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798332697,
+    "updatedAt": 1797988349222,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 5.38,
     "confidence": "high",
@@ -225,7 +228,8 @@
     "packageCount": null,
     "productName": "Farmer John Classic Pork Sausage Links",
     "sizeText": "8 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0005050000227"
   },
   {
     "id": "salmon-us",
@@ -255,7 +259,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798333702,
+    "updatedAt": 1797988350472,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 10.0,
     "confidence": "high",
@@ -263,7 +267,8 @@
     "packageCount": null,
     "productName": "Farm Raised Large Peeled and Deveined Raw Shrimp",
     "sizeText": "16 ounces",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111070174"
   },
   {
     "id": "tilapia-us",
@@ -274,7 +279,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798334646,
+    "updatedAt": 1797988351590,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 8.0,
     "confidence": "high",
@@ -282,7 +287,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Fresh Farm Raised Tilapia Fillets",
     "sizeText": "16 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111067446"
   },
   {
     "id": "tuna-canned-us",
@@ -293,7 +299,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798335623,
+    "updatedAt": 1797988353185,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 1.79,
     "confidence": "high",
@@ -301,7 +307,8 @@
     "packageCount": null,
     "productName": "Chicken of the Sea Chunk Light Tuna in Water 5 ounces",
     "sizeText": "5 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0004800000245"
   },
   {
     "id": "eggs-us",
@@ -369,7 +376,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798337841,
+    "updatedAt": 1797988355883,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 5.0,
     "confidence": "high",
@@ -377,7 +384,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Sharp Cheddar Block Cheese",
     "sizeText": "8 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111058627"
   },
   {
     "id": "mozzarella-us",
@@ -388,7 +396,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798338890,
+    "updatedAt": 1797988357029,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 5.0,
     "confidence": "high",
@@ -396,7 +404,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Mozzarella Shredded Cheese",
     "sizeText": "8 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111050159"
   },
   {
     "id": "parmesan-us",
@@ -426,7 +435,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798340851,
+    "updatedAt": 1797988359346,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 8.98,
     "confidence": "high",
@@ -434,7 +443,8 @@
     "packageCount": null,
     "productName": "Philadelphia Original Cream Cheese Brick",
     "sizeText": "8 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0002100061223"
   },
   {
     "id": "heavy-cream-us",
@@ -445,7 +455,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798341806,
+    "updatedAt": 1797988360440,
     "densityGPerCup": 238.0,
     "lastGoodPriceUsd": 4.3,
     "confidence": "medium",
@@ -453,7 +463,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Heavy Whipping Cream Pint",
     "sizeText": "1 pt",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111050315"
   },
   {
     "id": "sour-cream-us",
@@ -464,7 +475,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798342769,
+    "updatedAt": 1797988361684,
     "densityGPerCup": 230.0,
     "lastGoodPriceUsd": 2.99,
     "confidence": "high",
@@ -472,26 +483,28 @@
     "packageCount": null,
     "productName": "Daisy Pure and Natural Sour Cream",
     "sizeText": "16 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0007342000011"
   },
   {
     "id": "yogurt-us",
     "name": "yogurt",
     "category": "dairy",
-    "priceUsd": 2.0,
+    "priceUsd": 2.5,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798343777,
+    "updatedAt": 1797988363175,
     "densityGPerCup": 245.0,
-    "lastGoodPriceUsd": 2.0,
+    "lastGoodPriceUsd": 2.5,
     "confidence": "high",
     "packageGrams": 907,
     "packageCount": null,
-    "productName": "Yoplait\u00ae Original Smooth Style Strawberry Low Fat Yogurt Tub",
+    "productName": "Mountain High\u2122 Plain Yogurt Tub",
     "sizeText": "32 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0007527000160"
   },
   {
     "id": "apple-us",
@@ -521,7 +534,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798344807,
+    "updatedAt": 1797988364361,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 0.69,
     "confidence": "high",
@@ -529,7 +542,8 @@
     "packageCount": null,
     "productName": "Fresh Bunch of Bananas \u2013 5-7 Bananas",
     "sizeText": "1 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0000000004011"
   },
   {
     "id": "strawberry-us",
@@ -540,7 +554,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798346148,
+    "updatedAt": 1797988365781,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 5.49,
     "confidence": "low",
@@ -548,7 +562,8 @@
     "packageCount": null,
     "productName": "Fresh Strawberries \u2013 1 LB Clamshell",
     "sizeText": "1 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0003338320027"
   },
   {
     "id": "blueberry-us",
@@ -578,7 +593,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798348329,
+    "updatedAt": 1797988368453,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 3.99,
     "confidence": "high",
@@ -586,7 +601,8 @@
     "packageCount": null,
     "productName": "Fresh Seedless Green Grapes",
     "sizeText": "1 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0000000004022"
   },
   {
     "id": "orange-us",
@@ -597,7 +613,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798349467,
+    "updatedAt": 1797988369715,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 1.25,
     "confidence": "high",
@@ -605,7 +621,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Fresh Navel Oranges Bag",
     "sizeText": "4 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111091836"
   },
   {
     "id": "lemon-us",
@@ -616,7 +633,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798350523,
+    "updatedAt": 1797988370923,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 0.79,
     "confidence": "high",
@@ -624,7 +641,8 @@
     "packageCount": 1,
     "productName": "Fresh Large Lemon - Each",
     "sizeText": "1 each",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0000000004053"
   },
   {
     "id": "lime-us",
@@ -635,7 +653,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798351544,
+    "updatedAt": 1797988372046,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 0.5,
     "confidence": "high",
@@ -643,7 +661,8 @@
     "packageCount": 1,
     "productName": "Fresh Large Limes - Each",
     "sizeText": "1 each",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0000000004048"
   },
   {
     "id": "avocado-us",
@@ -654,7 +673,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798352503,
+    "updatedAt": 1797988373165,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 1.5,
     "confidence": "high",
@@ -662,7 +681,8 @@
     "packageCount": 1,
     "productName": "Fresh Medium Ripe Avocado",
     "sizeText": "1 each",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0000000004046"
   },
   {
     "id": "tomato-us",
@@ -692,7 +712,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798354587,
+    "updatedAt": 1797988374368,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 0.7,
     "confidence": "high",
@@ -700,7 +720,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Russet Potatoes Bag",
     "sizeText": "5 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111091760"
   },
   {
     "id": "sweet-potato-us",
@@ -711,7 +732,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798355549,
+    "updatedAt": 1797988375594,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 1.99,
     "confidence": "high",
@@ -719,7 +740,8 @@
     "packageCount": null,
     "productName": "Red Sweet Potato",
     "sizeText": "1 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0000000004074"
   },
   {
     "id": "onion-us",
@@ -730,7 +752,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798356545,
+    "updatedAt": 1797988376752,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 1.29,
     "confidence": "high",
@@ -738,7 +760,8 @@
     "packageCount": null,
     "productName": "Jumbo Yellow Onions",
     "sizeText": "1 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0000000004093"
   },
   {
     "id": "garlic-us",
@@ -749,7 +772,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798357754,
+    "updatedAt": 1797988377921,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 0.59,
     "confidence": "high",
@@ -757,7 +780,8 @@
     "packageCount": 1,
     "productName": "Garlic",
     "sizeText": "1 ct",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0000000004608"
   },
   {
     "id": "ginger-us",
@@ -768,7 +792,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798358739,
+    "updatedAt": 1797988379147,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 3.99,
     "confidence": "high",
@@ -776,7 +800,8 @@
     "packageCount": null,
     "productName": "Ginger Root",
     "sizeText": "1 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0000000004612"
   },
   {
     "id": "carrot-us",
@@ -806,7 +831,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798359771,
+    "updatedAt": 1797988380249,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 2.29,
     "confidence": "high",
@@ -814,7 +839,8 @@
     "packageCount": null,
     "productName": "Broccoli Bunch",
     "sizeText": "1 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0000000004060"
   },
   {
     "id": "spinach-us",
@@ -844,7 +870,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798360847,
+    "updatedAt": 1797988381537,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 2.99,
     "confidence": "high",
@@ -852,7 +878,8 @@
     "packageCount": null,
     "productName": "Kale Bag",
     "sizeText": "16 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111018170"
   },
   {
     "id": "romaine-us",
@@ -863,7 +890,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798361798,
+    "updatedAt": 1797988382696,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 4.44,
     "confidence": "low",
@@ -871,7 +898,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Romaine Lettuce Hearts",
     "sizeText": "18 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111091629"
   },
   {
     "id": "cabbage-us",
@@ -882,7 +910,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798362757,
+    "updatedAt": 1797988383821,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 1.19,
     "confidence": "high",
@@ -890,7 +918,8 @@
     "packageCount": null,
     "productName": "Green Cabbage",
     "sizeText": "1 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0000000004069"
   },
   {
     "id": "celery-us",
@@ -920,7 +949,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798364888,
+    "updatedAt": 1797988386211,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 0.99,
     "confidence": "high",
@@ -928,7 +957,8 @@
     "packageCount": 1,
     "productName": "Cucumber",
     "sizeText": "1 ct",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0000000004062"
   },
   {
     "id": "bell-pepper-us",
@@ -939,7 +969,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798365840,
+    "updatedAt": 1797988387253,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 3.19,
     "confidence": "low",
@@ -947,7 +977,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Tri-Color Bell Peppers",
     "sizeText": "20 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111091116"
   },
   {
     "id": "zucchini-us",
@@ -958,7 +989,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798366774,
+    "updatedAt": 1797988388278,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 1.99,
     "confidence": "high",
@@ -966,7 +997,8 @@
     "packageCount": null,
     "productName": "Zucchini",
     "sizeText": "1 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0000000004067"
   },
   {
     "id": "mushroom-us",
@@ -977,7 +1009,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798367718,
+    "updatedAt": 1797988389455,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 5.98,
     "confidence": "high",
@@ -985,7 +1017,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Sliced Baby Bella Mushrooms",
     "sizeText": "8 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111091493"
   },
   {
     "id": "corn-us",
@@ -996,7 +1029,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798368886,
+    "updatedAt": 1797988390903,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 1,
     "confidence": "high",
@@ -1004,7 +1037,8 @@
     "packageCount": null,
     "productName": "Kroger Sweet Golden Whole Kernel Corn - 15.25oz can",
     "sizeText": "15.25 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111080803"
   },
   {
     "id": "jalapeno-us",
@@ -1015,7 +1049,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798369869,
+    "updatedAt": 1797988392090,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 1.49,
     "confidence": "high",
@@ -1023,7 +1057,8 @@
     "packageCount": null,
     "productName": "Fresh Jalapeno Peppers",
     "sizeText": "1 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0000000004693"
   },
   {
     "id": "green-onion-us",
@@ -1067,20 +1102,21 @@
     "id": "asparagus-us",
     "name": "asparagus",
     "category": "produce",
-    "priceUsd": 6.99,
+    "priceUsd": 3.08,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798370955,
+    "updatedAt": 1797988393114,
     "densityGPerCup": null,
-    "lastGoodPriceUsd": 6.99,
+    "lastGoodPriceUsd": 3.08,
     "confidence": "high",
-    "packageGrams": 454,
+    "packageGrams": 411,
     "packageCount": null,
-    "productName": "Organic Green Asparagus",
-    "sizeText": "1 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "productName": "Kroger\u00ae Cut Asparagus Spears",
+    "sizeText": "14.5 oz",
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111080126"
   },
   {
     "id": "flour-us",
@@ -1129,7 +1165,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798372061,
+    "updatedAt": 1797988394810,
     "densityGPerCup": 220.0,
     "lastGoodPriceUsd": 1.75,
     "confidence": "low",
@@ -1137,7 +1173,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Light Brown Sugar",
     "sizeText": "32 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111085585"
   },
   {
     "id": "powdered-sugar-us",
@@ -1148,7 +1185,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798373021,
+    "updatedAt": 1797988395946,
     "densityGPerCup": 120.0,
     "lastGoodPriceUsd": 1.75,
     "confidence": "low",
@@ -1156,7 +1193,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Powdered Sugar",
     "sizeText": "32 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111085587"
   },
   {
     "id": "baking-powder-us",
@@ -1167,7 +1205,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798373973,
+    "updatedAt": 1797988397112,
     "densityGPerCup": 192.0,
     "lastGoodPriceUsd": 9.86,
     "confidence": "low",
@@ -1175,7 +1213,8 @@
     "packageCount": null,
     "productName": "Clabber Girl\u00ae Double Acting Baking Powder",
     "sizeText": "8.1 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001990000320"
   },
   {
     "id": "baking-soda-us",
@@ -1186,7 +1225,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798374955,
+    "updatedAt": 1797988398347,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 1.99,
     "confidence": "high",
@@ -1194,7 +1233,8 @@
     "packageCount": null,
     "productName": "ARM & HAMMER Pure Baking Soda",
     "sizeText": "1 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0003320001110"
   },
   {
     "id": "salt-us",
@@ -1217,7 +1257,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798377005,
+    "updatedAt": 1797988401079,
     "densityGPerCup": 96.0,
     "lastGoodPriceUsd": 28.45,
     "confidence": "high",
@@ -1225,7 +1265,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Pure Ground Black Pepper Shaker",
     "sizeText": "1.85 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111001054"
   },
   {
     "id": "olive-oil-us",
@@ -1236,7 +1277,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798379105,
+    "updatedAt": 1797988402580,
     "densityGPerCup": 216.0,
     "lastGoodPriceUsd": 7.25,
     "confidence": "medium",
@@ -1244,7 +1285,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Extra Virgin Olive Oil",
     "sizeText": "16.9 fl oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111087856"
   },
   {
     "id": "vegetable-oil-us",
@@ -1255,7 +1297,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798380095,
+    "updatedAt": 1797988403790,
     "densityGPerCup": 218.0,
     "lastGoodPriceUsd": 1.34,
     "confidence": "medium",
@@ -1263,7 +1305,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae 100% Pure Vegetable Oil",
     "sizeText": "48 fl oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111085605"
   },
   {
     "id": "sesame-oil-us",
@@ -1312,7 +1355,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798381154,
+    "updatedAt": 1797988405186,
     "densityGPerCup": 185.0,
     "lastGoodPriceUsd": 0.99,
     "confidence": "high",
@@ -1320,7 +1363,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Enriched Long Grain White Rice",
     "sizeText": "32 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111089875"
   },
   {
     "id": "rice-brown-us",
@@ -1331,7 +1375,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798382194,
+    "updatedAt": 1797988407014,
     "densityGPerCup": 185.0,
     "lastGoodPriceUsd": 1.19,
     "confidence": "high",
@@ -1339,7 +1383,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Long Grain Brown Rice",
     "sizeText": "16 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111089711"
   },
   {
     "id": "pasta-us",
@@ -1350,7 +1395,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798383215,
+    "updatedAt": 1797988409254,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 1.39,
     "confidence": "high",
@@ -1358,7 +1403,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Penne Rigate Pasta",
     "sizeText": "16 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111085033"
   },
   {
     "id": "bread-us",
@@ -1407,7 +1453,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798385188,
+    "updatedAt": 1797988412102,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 1.19,
     "confidence": "high",
@@ -1415,7 +1461,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Tomato Paste",
     "sizeText": "6 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111081633"
   },
   {
     "id": "chicken-broth-us",
@@ -1426,7 +1473,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798386207,
+    "updatedAt": 1797988413812,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 4.69,
     "confidence": "high",
@@ -1434,7 +1481,8 @@
     "packageCount": null,
     "productName": "Swanson\u00ae Chicken Broth",
     "sizeText": "32 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0005100012114"
   },
   {
     "id": "beef-broth-us",
@@ -1445,7 +1493,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798387241,
+    "updatedAt": 1797988415238,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 4.69,
     "confidence": "high",
@@ -1453,7 +1501,8 @@
     "packageCount": null,
     "productName": "Swanson\u00ae Beef Broth, 32 oz Carton",
     "sizeText": "32 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0005100014604"
   },
   {
     "id": "coconut-milk-us",
@@ -1483,7 +1532,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798389856,
+    "updatedAt": 1797988418188,
     "densityGPerCup": 340.0,
     "lastGoodPriceUsd": 7.05,
     "confidence": "high",
@@ -1491,7 +1540,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Clover Honey Bear",
     "sizeText": "12 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111086170"
   },
   {
     "id": "vinegar-us",
@@ -1502,7 +1552,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798390830,
+    "updatedAt": 1797988419610,
     "densityGPerCup": 240.0,
     "lastGoodPriceUsd": 0.48,
     "confidence": "low",
@@ -1510,7 +1560,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Distilled White Vinegar",
     "sizeText": "1 gal",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111086206"
   },
   {
     "id": "hot-sauce-us",
@@ -1540,7 +1591,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798391771,
+    "updatedAt": 1797988420903,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 2.19,
     "confidence": "high",
@@ -1548,7 +1599,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Worcestershire Sauce",
     "sizeText": "10 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111066985"
   },
   {
     "id": "mustard-us",
@@ -1559,7 +1611,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798392740,
+    "updatedAt": 1797988422012,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 3.49,
     "confidence": "high",
@@ -1567,7 +1619,8 @@
     "packageCount": null,
     "productName": "French's Classic Yellow Mustard",
     "sizeText": "14 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0004150000025"
   },
   {
     "id": "ketchup-us",
@@ -1635,7 +1688,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798394771,
+    "updatedAt": 1797988424316,
     "densityGPerCup": 60.0,
     "lastGoodPriceUsd": 6.78,
     "confidence": "low",
@@ -1643,7 +1696,8 @@
     "packageCount": null,
     "productName": "Kikkoman\u00ae Panko Japanese Style Bread Crumbs",
     "sizeText": "8 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0004139005004"
   },
   {
     "id": "breadcrumbs-us",
@@ -1654,7 +1708,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798395822,
+    "updatedAt": 1797988425781,
     "densityGPerCup": 120.0,
     "lastGoodPriceUsd": 1.7,
     "confidence": "high",
@@ -1662,7 +1716,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Italian Bread Crumbs",
     "sizeText": "15 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111013527"
   },
   {
     "id": "cumin-us",
@@ -1673,7 +1728,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798396768,
+    "updatedAt": 1797988426977,
     "densityGPerCup": 112.0,
     "lastGoodPriceUsd": 39.41,
     "confidence": "high",
@@ -1681,7 +1736,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Ground Cumin Shaker",
     "sizeText": "1.62 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111068304"
   },
   {
     "id": "paprika-us",
@@ -1692,7 +1748,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798397717,
+    "updatedAt": 1797988428038,
     "densityGPerCup": 108.0,
     "lastGoodPriceUsd": 17.02,
     "confidence": "high",
@@ -1700,7 +1756,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Ground Paprika Shaker",
     "sizeText": "3.75 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111068309"
   },
   {
     "id": "oregano-us",
@@ -1711,7 +1768,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798398741,
+    "updatedAt": 1797988429024,
     "densityGPerCup": 35.0,
     "lastGoodPriceUsd": 38.1,
     "confidence": "high",
@@ -1719,45 +1776,48 @@
     "packageCount": null,
     "productName": "Smart Way\u2122 Oregano Leaves",
     "sizeText": "0.63 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111011752"
   },
   {
     "id": "thyme-us",
     "name": "thyme",
     "category": "spice",
-    "priceUsd": 63.68,
+    "priceUsd": 23.42,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798399753,
+    "updatedAt": 1797988430149,
     "densityGPerCup": 14.0,
-    "lastGoodPriceUsd": 63.68,
+    "lastGoodPriceUsd": 23.42,
     "confidence": "high",
-    "packageGrams": 14,
+    "packageGrams": 106,
     "packageCount": null,
-    "productName": "Simple Truth Organic\u00ae Thyme",
-    "sizeText": "0.5 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "productName": "It's Delish Thyme",
+    "sizeText": "3.75 oz",
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0079913713791"
   },
   {
     "id": "rosemary-us",
     "name": "rosemary",
     "category": "spice",
-    "priceUsd": 63.68,
+    "priceUsd": 38.34,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798400764,
+    "updatedAt": 1797988431517,
     "densityGPerCup": 14.0,
-    "lastGoodPriceUsd": 63.68,
+    "lastGoodPriceUsd": 38.34,
     "confidence": "high",
-    "packageGrams": 14,
+    "packageGrams": 71,
     "packageCount": null,
-    "productName": "Simple Truth Organic\u00ae Rosemary",
-    "sizeText": "0.5 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "productName": "It's Delish Rosemary",
+    "sizeText": "2.5 oz",
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0079913713501"
   },
   {
     "id": "cinnamon-us",
@@ -1768,7 +1828,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798401854,
+    "updatedAt": 1797988433015,
     "densityGPerCup": 120.0,
     "lastGoodPriceUsd": 15.96,
     "confidence": "high",
@@ -1776,7 +1836,8 @@
     "packageCount": null,
     "productName": "Ground Cinnamon - Kroger - 4 Oz",
     "sizeText": "4 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111068274"
   },
   {
     "id": "chili-powder-us",
@@ -1787,7 +1848,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798402871,
+    "updatedAt": 1797988434219,
     "densityGPerCup": 76.0,
     "lastGoodPriceUsd": 15.96,
     "confidence": "high",
@@ -1795,7 +1856,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Chili Powder Shaker",
     "sizeText": "4 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111068268"
   },
   {
     "id": "garlic-powder-us",
@@ -1806,7 +1868,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798403927,
+    "updatedAt": 1797988435449,
     "densityGPerCup": 96.0,
     "lastGoodPriceUsd": 11.61,
     "confidence": "high",
@@ -1814,7 +1876,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Garlic Powder Shaker",
     "sizeText": "5.5 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111000295"
   },
   {
     "id": "onion-powder-us",
@@ -1825,7 +1888,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798404946,
+    "updatedAt": 1797988436509,
     "densityGPerCup": 88.0,
     "lastGoodPriceUsd": 12.78,
     "confidence": "high",
@@ -1833,7 +1896,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Onion Powder Shaker",
     "sizeText": "7.5 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111000321"
   },
   {
     "id": "cayenne-us",
@@ -1844,7 +1908,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798406051,
+    "updatedAt": 1797988437607,
     "densityGPerCup": 88.0,
     "lastGoodPriceUsd": 42.56,
     "confidence": "high",
@@ -1852,7 +1916,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Ground Red Cayenne Pepper Shaker",
     "sizeText": "1.5 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111068327"
   },
   {
     "id": "lentil-us",
@@ -1863,7 +1928,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798407018,
+    "updatedAt": 1797988438956,
     "densityGPerCup": 192.0,
     "lastGoodPriceUsd": 1.99,
     "confidence": "high",
@@ -1871,7 +1936,8 @@
     "packageCount": null,
     "productName": "Goya\u00ae Lentils",
     "sizeText": "16 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0004133102476"
   },
   {
     "id": "black-bean-us",
@@ -1882,7 +1948,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798408043,
+    "updatedAt": 1797988440409,
     "densityGPerCup": 185.0,
     "lastGoodPriceUsd": 1.03,
     "confidence": "high",
@@ -1890,83 +1956,88 @@
     "packageCount": null,
     "productName": "Kroger Black Bean Each",
     "sizeText": "15.5oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111012114"
   },
   {
     "id": "chickpea-us",
     "name": "chickpeas",
     "category": "legume",
-    "priceUsd": 2.55,
+    "priceUsd": 2.36,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798409136,
+    "updatedAt": 1797988441765,
     "densityGPerCup": 200.0,
-    "lastGoodPriceUsd": 2.55,
+    "lastGoodPriceUsd": 2.36,
     "confidence": "high",
-    "packageGrams": 425,
+    "packageGrams": 439,
     "packageCount": null,
-    "productName": "Bush's Organic Chickpeas 15 oz",
-    "sizeText": "15 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "productName": "Bush's Chickpeas 15.5 oz",
+    "sizeText": "15.5 oz",
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0003940000117"
   },
   {
     "id": "tofu-us",
     "name": "tofu",
     "category": "protein",
-    "priceUsd": 2.5,
+    "priceUsd": 3.39,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798410219,
+    "updatedAt": 1797988442944,
     "densityGPerCup": null,
-    "lastGoodPriceUsd": 2.5,
+    "lastGoodPriceUsd": 3.39,
     "confidence": "high",
-    "packageGrams": 397,
+    "packageGrams": 454,
     "packageCount": null,
-    "productName": "Simple Truth Organic\u00ae Extra Firm Tofu",
-    "sizeText": "14 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "productName": "House Foods Extra Firm Tofu",
+    "sizeText": "16 oz",
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0007637101117"
   },
   {
     "id": "ground-turkey-us",
     "name": "ground turkey",
     "category": "meat",
-    "priceUsd": 6.49,
+    "priceUsd": 4.0,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798411272,
+    "updatedAt": 1797988444249,
     "densityGPerCup": null,
-    "lastGoodPriceUsd": 6.49,
+    "lastGoodPriceUsd": 4.0,
     "confidence": "high",
-    "packageGrams": 454,
+    "packageGrams": 1361,
     "packageCount": null,
-    "productName": "Simple Truth\u00ae Natural 93/7 Ground Turkey Tray",
-    "sizeText": "16 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "productName": "Kroger\u00ae 85/15 Fresh Ground Turkey Tray 3 LB",
+    "sizeText": "3 lb",
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111097993"
   },
   {
     "id": "chicken-wings-us",
     "name": "chicken wings",
     "category": "meat",
-    "priceUsd": 7.99,
+    "priceUsd": 4.4,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798412342,
+    "updatedAt": 1797988445717,
     "densityGPerCup": null,
-    "lastGoodPriceUsd": 7.99,
-    "confidence": "low",
-    "packageGrams": 454,
+    "lastGoodPriceUsd": 4.4,
+    "confidence": "high",
+    "packageGrams": 1134,
     "packageCount": null,
-    "productName": "Foster Farms Free Range Party Chicken Wings",
-    "sizeText": "1 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "productName": "Kroger\u00ae Raw Frozen Bone In Skin On Chicken Wings",
+    "sizeText": "2.5 lb",
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111096942"
   },
   {
     "id": "ham-us",
@@ -1977,7 +2048,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798413457,
+    "updatedAt": 1797988446871,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 3.49,
     "confidence": "high",
@@ -1985,7 +2056,8 @@
     "packageCount": null,
     "productName": "Farmer John's Bone-In Smoked Ham Half-Portion Limit 1 at Sale Price",
     "sizeText": "1 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0029330150000"
   },
   {
     "id": "pepperoni-us",
@@ -1996,7 +2068,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798414496,
+    "updatedAt": 1797988448242,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 9.84,
     "confidence": "high",
@@ -2004,7 +2076,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Sliced Pepperoni",
     "sizeText": "6 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111099380"
   },
   {
     "id": "lamb-us",
@@ -2034,7 +2107,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798416461,
+    "updatedAt": 1797988451289,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 12.0,
     "confidence": "high",
@@ -2042,7 +2115,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Wild Caught Alaskan Cod Fillets",
     "sizeText": "16 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111067447"
   },
   {
     "id": "scallops-us",
@@ -2053,7 +2127,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798417494,
+    "updatedAt": 1797988452421,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 22.99,
     "confidence": "high",
@@ -2061,7 +2135,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Wild Caught Sea Scallops Frozen",
     "sizeText": "16 ounces",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111062789"
   },
   {
     "id": "crab-us",
@@ -2072,7 +2147,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798418450,
+    "updatedAt": 1797988453537,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 14.99,
     "confidence": "high",
@@ -2080,7 +2155,8 @@
     "packageCount": null,
     "productName": "Ocean Choice Wild North Atlantic Snow Crab Clusters",
     "sizeText": "2 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0067670982543"
   },
   {
     "id": "sardines-us",
@@ -2110,7 +2186,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798419374,
+    "updatedAt": 1797988454496,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 2.89,
     "confidence": "high",
@@ -2118,7 +2194,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Wild Caught Flat Anchovies in Olive Oil and Salt",
     "sizeText": "2 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111090561"
   },
   {
     "id": "ricotta-us",
@@ -2129,7 +2206,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798420316,
+    "updatedAt": 1797988455621,
     "densityGPerCup": 246.0,
     "lastGoodPriceUsd": 4.47,
     "confidence": "high",
@@ -2137,7 +2214,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Whole Milk Ricotta Cheese",
     "sizeText": "15 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111048888"
   },
   {
     "id": "feta-us",
@@ -2148,7 +2226,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798421323,
+    "updatedAt": 1797988456769,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 11.97,
     "confidence": "high",
@@ -2156,7 +2234,8 @@
     "packageCount": null,
     "productName": "President Feta Cheese Crumbles, 6 oz",
     "sizeText": "6 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0007790100781"
   },
   {
     "id": "cottage-cheese-us",
@@ -2167,7 +2246,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798422332,
+    "updatedAt": 1797988457954,
     "densityGPerCup": 226.0,
     "lastGoodPriceUsd": 2.59,
     "confidence": "high",
@@ -2175,7 +2254,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae 2% Low Fat Small Curd Cottage Cheese",
     "sizeText": "16 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111045043"
   },
   {
     "id": "half-and-half-us",
@@ -2186,7 +2266,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798423357,
+    "updatedAt": 1797988459623,
     "densityGPerCup": 242.0,
     "lastGoodPriceUsd": 2.58,
     "confidence": "medium",
@@ -2194,7 +2274,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Half and Half Pint",
     "sizeText": "1 pt",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111050266"
   },
   {
     "id": "condensed-milk-us",
@@ -2224,7 +2305,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798424637,
+    "updatedAt": 1797988460862,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 2,
     "confidence": "high",
@@ -2232,7 +2313,8 @@
     "packageCount": 1,
     "productName": "Large Mangos",
     "sizeText": "1 ct",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0000000004959"
   },
   {
     "id": "pineapple-us",
@@ -2243,7 +2325,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798425699,
+    "updatedAt": 1797988462016,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 4.99,
     "confidence": "high",
@@ -2251,7 +2333,8 @@
     "packageCount": 1,
     "productName": "Fresh Ripe Whole Pineapple",
     "sizeText": "1 ct",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0000000004430"
   },
   {
     "id": "peas-us",
@@ -2262,7 +2345,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798426655,
+    "updatedAt": 1797988463186,
     "densityGPerCup": 160.0,
     "lastGoodPriceUsd": 2.12,
     "confidence": "high",
@@ -2270,7 +2353,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Frozen Sweet Green Peas",
     "sizeText": "12 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111089736"
   },
   {
     "id": "green-beans-us",
@@ -2281,7 +2365,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798427656,
+    "updatedAt": 1797988464712,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 3.99,
     "confidence": "high",
@@ -2289,7 +2373,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Green Beans",
     "sizeText": "12 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111022236"
   },
   {
     "id": "cilantro-us",
@@ -2300,7 +2385,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798428861,
+    "updatedAt": 1797988465864,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 0.99,
     "confidence": "high",
@@ -2308,7 +2393,8 @@
     "packageCount": 1,
     "productName": "Cilantro",
     "sizeText": "1 ct",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0000000004889"
   },
   {
     "id": "parsley-us",
@@ -2319,7 +2405,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798430035,
+    "updatedAt": 1797988467008,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 0.99,
     "confidence": "high",
@@ -2327,7 +2413,8 @@
     "packageCount": 1,
     "productName": "Parsley",
     "sizeText": "1 ct",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0000000004899"
   },
   {
     "id": "basil-fresh-us",
@@ -2369,7 +2456,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798432866,
+    "updatedAt": 1797988470370,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 2.99,
     "confidence": "high",
@@ -2377,7 +2464,8 @@
     "packageCount": null,
     "productName": "Shallots",
     "sizeText": "1 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0000000004662"
   },
   {
     "id": "beet-us",
@@ -2396,7 +2484,8 @@
     "packageCount": null,
     "productName": "Beets Bunch",
     "sizeText": "1 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "missCount": 1
   },
   {
     "id": "radish-us",
@@ -2407,7 +2496,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798434839,
+    "updatedAt": 1797988472646,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 2.5,
     "confidence": "high",
@@ -2415,7 +2504,8 @@
     "packageCount": null,
     "productName": "Radish Red Tray",
     "sizeText": "1 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0085007650300"
   },
   {
     "id": "snap-peas-us",
@@ -2426,7 +2516,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798435879,
+    "updatedAt": 1797988474060,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 5.33,
     "confidence": "high",
@@ -2434,7 +2524,8 @@
     "packageCount": null,
     "productName": "Sugar Snap Peas",
     "sizeText": "12 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0085007650302"
   },
   {
     "id": "bok-choy-us",
@@ -2478,20 +2569,21 @@
     "id": "quinoa-us",
     "name": "quinoa",
     "category": "pantry",
-    "priceUsd": 4.69,
+    "priceUsd": 4.79,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798436946,
+    "updatedAt": 1797988475266,
     "densityGPerCup": 170.0,
-    "lastGoodPriceUsd": 4.69,
+    "lastGoodPriceUsd": 4.79,
     "confidence": "high",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Simple Truth Organic\u00ae Quinoa",
+    "productName": "Kroger\u00ae Quinoa",
     "sizeText": "16 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111086099"
   },
   {
     "id": "flour-tortilla-us",
@@ -2502,7 +2594,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798439013,
+    "updatedAt": 1797988476553,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 3.69,
     "confidence": "high",
@@ -2510,7 +2602,8 @@
     "packageCount": 10,
     "productName": "Guerrero Riquisimas Soft Taco Size Flour Tortillas",
     "sizeText": "10 count",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0004856407101"
   },
   {
     "id": "peanut-butter-us",
@@ -2521,7 +2614,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798440103,
+    "updatedAt": 1797988477734,
     "densityGPerCup": 258.0,
     "lastGoodPriceUsd": 2.99,
     "confidence": "high",
@@ -2529,45 +2622,48 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Creamy Peanut Butter",
     "sizeText": "16 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111001618"
   },
   {
     "id": "maple-syrup-us",
     "name": "maple syrup",
     "category": "pantry",
-    "priceUsd": 12.06,
+    "priceUsd": 12.99,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798441147,
+    "updatedAt": 1797988478871,
     "densityGPerCup": 322.0,
-    "lastGoodPriceUsd": 12.06,
-    "confidence": "medium",
-    "packageGrams": 237,
+    "lastGoodPriceUsd": 12.99,
+    "confidence": "high",
+    "packageGrams": 907,
     "packageCount": null,
-    "productName": "Simple Truth Organic\u00ae Amber Color Maple Syrup",
-    "sizeText": "8 fl oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "productName": "Spring Tree 100% Pure Maple Syrup",
+    "sizeText": "32 oz",
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0003905943085"
   },
   {
     "id": "vanilla-extract-us",
     "name": "vanilla extract",
     "category": "pantry",
-    "priceUsd": 27.96,
+    "priceUsd": 22.93,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798442268,
+    "updatedAt": 1797988479992,
     "densityGPerCup": 243.0,
-    "lastGoodPriceUsd": 27.96,
-    "confidence": "high",
-    "packageGrams": 113,
+    "lastGoodPriceUsd": 22.93,
+    "confidence": "medium",
+    "packageGrams": 59,
     "packageCount": null,
-    "productName": "Private Selection Pure Vanilla Extract",
-    "sizeText": "4 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "productName": "Kroger\u00ae Clear Imitation Vanilla Extract",
+    "sizeText": "2 fl oz",
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111005453"
   },
   {
     "id": "cocoa-powder-us",
@@ -2578,7 +2674,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798443362,
+    "updatedAt": 1797988481417,
     "densityGPerCup": 85.0,
     "lastGoodPriceUsd": 15.98,
     "confidence": "low",
@@ -2586,7 +2682,8 @@
     "packageCount": null,
     "productName": "HERSHEY'S Natural Unsweetened Cocoa Powder Can",
     "sizeText": "8 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0003400005200"
   },
   {
     "id": "chocolate-chips-us",
@@ -2597,7 +2694,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798444605,
+    "updatedAt": 1797988483448,
     "densityGPerCup": 170.0,
     "lastGoodPriceUsd": 8.39,
     "confidence": "high",
@@ -2605,7 +2702,8 @@
     "packageCount": null,
     "productName": "Nestle Toll House Semi-Sweet Chocolate Morsels Chocolate Chips",
     "sizeText": "12 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0002800021580"
   },
   {
     "id": "coconut-oil-us",
@@ -2630,20 +2728,21 @@
     "id": "vegetable-broth-us",
     "name": "vegetable broth",
     "category": "pantry",
-    "priceUsd": 2.69,
+    "priceUsd": 2.49,
     "priceUnit": "each",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798446626,
+    "updatedAt": 1797988486096,
     "densityGPerCup": null,
-    "lastGoodPriceUsd": 2.69,
+    "lastGoodPriceUsd": 2.49,
     "confidence": "high",
     "packageGrams": 907,
     "packageCount": null,
-    "productName": "Simple Truth Organic\u00ae Low Sodium Vegetable Broth",
+    "productName": "Kroger\u00ae Fat Free Vegetable Broth",
     "sizeText": "32 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111004968"
   },
   {
     "id": "tomato-sauce-us",
@@ -2654,7 +2753,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798447727,
+    "updatedAt": 1797988487297,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 0.69,
     "confidence": "low",
@@ -2662,7 +2761,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Tomato Sauce",
     "sizeText": "8 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111081654"
   },
   {
     "id": "cream-of-mushroom-us",
@@ -2673,7 +2773,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798448733,
+    "updatedAt": 1797988488846,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 2.79,
     "confidence": "high",
@@ -2681,7 +2781,8 @@
     "packageCount": null,
     "productName": "Campbell's Condensed Cream of Mushroom Soup, 10.5 oz Can",
     "sizeText": "10.5 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0005100001261"
   },
   {
     "id": "kidney-beans-us",
@@ -2711,7 +2812,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798449700,
+    "updatedAt": 1797988490736,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 2.49,
     "confidence": "low",
@@ -2719,7 +2820,8 @@
     "packageCount": null,
     "productName": "Del Monte\u00ae Fresh Cut\u00ae Golden Sweet Whole Kernel Corn, 15.25 oz. Can",
     "sizeText": "15.25 onz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0002400016302"
   },
   {
     "id": "active-yeast-us",
@@ -2742,7 +2844,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798451918,
+    "updatedAt": 1797988493312,
     "densityGPerCup": 96.0,
     "lastGoodPriceUsd": 42.56,
     "confidence": "high",
@@ -2750,7 +2852,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Ground Turmeric Shaker",
     "sizeText": "1.5 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111068337"
   },
   {
     "id": "curry-powder-us",
@@ -2761,7 +2864,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798452911,
+    "updatedAt": 1797988494492,
     "densityGPerCup": 90.0,
     "lastGoodPriceUsd": 39.41,
     "confidence": "high",
@@ -2769,7 +2872,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Curry Powder Shaker",
     "sizeText": "1.62 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111068368"
   },
   {
     "id": "smoked-paprika-us",
@@ -2780,7 +2884,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798453873,
+    "updatedAt": 1797988495933,
     "densityGPerCup": 108.0,
     "lastGoodPriceUsd": 50.19,
     "confidence": "high",
@@ -2788,7 +2892,8 @@
     "packageCount": null,
     "productName": "McCormick Smoked Paprika",
     "sizeText": "1.75 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0005210002276"
   },
   {
     "id": "red-pepper-flakes-us",
@@ -2799,7 +2904,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798454847,
+    "updatedAt": 1797988497049,
     "densityGPerCup": 48.0,
     "lastGoodPriceUsd": 16.0,
     "confidence": "high",
@@ -2807,45 +2912,48 @@
     "packageCount": null,
     "productName": "Smart Way\u2122 Crushed Red Pepper",
     "sizeText": "1.5 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111011745"
   },
   {
     "id": "italian-seasoning-us",
     "name": "italian seasoning",
     "category": "spice",
-    "priceUsd": 83.8,
+    "priceUsd": 31.95,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798455855,
+    "updatedAt": 1797988498268,
     "densityGPerCup": 32.0,
-    "lastGoodPriceUsd": 83.8,
+    "lastGoodPriceUsd": 31.95,
     "confidence": "high",
-    "packageGrams": 23,
+    "packageGrams": 85,
     "packageCount": null,
-    "productName": "Simple Truth Organic\u00ae Italian Seasoning Shaker",
-    "sizeText": "0.8 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "productName": "Kroger\u00ae Italian Seasoning Shaker",
+    "sizeText": "3 oz",
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111000317"
   },
   {
     "id": "bay-leaves-us",
     "name": "bay leaves",
     "category": "spice",
-    "priceUsd": 120.73,
+    "priceUsd": 64.43,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798456836,
+    "updatedAt": 1797988499417,
     "densityGPerCup": 14.0,
-    "lastGoodPriceUsd": 120.73,
+    "lastGoodPriceUsd": 64.43,
     "confidence": "high",
-    "packageGrams": 9,
+    "packageGrams": 10,
     "packageCount": null,
-    "productName": "Jacobs Farm Organic Bay Leaves",
-    "sizeText": "0.33 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "productName": "La Fiesta Bay Leaves",
+    "sizeText": "0.37 oz",
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0003232700018"
   },
   {
     "id": "nutmeg-us",
@@ -2856,7 +2964,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798457780,
+    "updatedAt": 1797988500429,
     "densityGPerCup": 112.0,
     "lastGoodPriceUsd": 34.51,
     "confidence": "high",
@@ -2864,7 +2972,8 @@
     "packageCount": null,
     "productName": "Ground Nutmeg - Kroger - 1.85 Oz",
     "sizeText": "1.85 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111001055"
   },
   {
     "id": "fish-sauce-us",
@@ -2894,7 +3003,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798459851,
+    "updatedAt": 1797988503171,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 4.29,
     "confidence": "medium",
@@ -2902,7 +3011,8 @@
     "packageCount": null,
     "productName": "Lee Kum Kee Panda Brand Oyster Flavored Sauce",
     "sizeText": "9 fl oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0007889530001"
   },
   {
     "id": "hoisin-sauce-us",
@@ -2913,7 +3023,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798460807,
+    "updatedAt": 1797988504371,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 5.79,
     "confidence": "high",
@@ -2921,7 +3031,8 @@
     "packageCount": null,
     "productName": "Lee Kum Kee Hoisin Sauce",
     "sizeText": "20 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0074281270061"
   },
   {
     "id": "bbq-sauce-us",
@@ -2932,7 +3043,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798461933,
+    "updatedAt": 1797988505772,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 3.29,
     "confidence": "high",
@@ -2940,7 +3051,8 @@
     "packageCount": null,
     "productName": "Sweet Baby Ray's\u00ae BBQ Sauce",
     "sizeText": "18 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001340991810"
   },
   {
     "id": "sriracha-us",
@@ -2951,7 +3063,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798462969,
+    "updatedAt": 1797988507052,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 4.99,
     "confidence": "high",
@@ -2959,26 +3071,28 @@
     "packageCount": null,
     "productName": "Huy Fong Sriracha Hot Chili Sauce",
     "sizeText": "17 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0002446306109"
   },
   {
     "id": "tahini-us",
     "name": "tahini",
     "category": "sauce",
-    "priceUsd": 8.79,
+    "priceUsd": 8.99,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798464958,
+    "updatedAt": 1797988508589,
     "densityGPerCup": 270.0,
-    "lastGoodPriceUsd": 8.79,
+    "lastGoodPriceUsd": 8.99,
     "confidence": "high",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Simple Truth Organic\u00ae Tahini",
+    "productName": "Sadaf Tahini",
     "sizeText": "16 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0005285105045"
   },
   {
     "id": "peanuts-us",
@@ -2989,7 +3103,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798465947,
+    "updatedAt": 1797988509827,
     "densityGPerCup": 146.0,
     "lastGoodPriceUsd": 3.72,
     "confidence": "high",
@@ -2997,45 +3111,48 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Lightly Salted Peanuts",
     "sizeText": "12 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111072451"
   },
   {
     "id": "almonds-us",
     "name": "almonds",
     "category": "nut",
-    "priceUsd": 7.99,
+    "priceUsd": 7.0,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798466985,
+    "updatedAt": 1797988511119,
     "densityGPerCup": 143.0,
-    "lastGoodPriceUsd": 7.99,
+    "lastGoodPriceUsd": 7.0,
     "confidence": "high",
-    "packageGrams": 454,
+    "packageGrams": 907,
     "packageCount": null,
-    "productName": "Simple Truth\u00ae Raw Almonds",
-    "sizeText": "16 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "productName": "Kroger\u00ae Roasted Sea Salted Almonds",
+    "sizeText": "32 oz",
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111014323"
   },
   {
     "id": "walnuts-us",
     "name": "walnuts",
     "category": "nut",
-    "priceUsd": 13.32,
+    "priceUsd": 11.99,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798467991,
+    "updatedAt": 1797988512275,
     "densityGPerCup": 117.0,
-    "lastGoodPriceUsd": 13.32,
+    "lastGoodPriceUsd": 11.99,
     "confidence": "high",
-    "packageGrams": 340,
+    "packageGrams": 454,
     "packageCount": null,
-    "productName": "Simple Truth\u00ae Pieces Walnuts",
-    "sizeText": "12 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "productName": "Kroger\u00ae Halves and Pieces Walnuts",
+    "sizeText": "16 oz",
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111010701"
   },
   {
     "id": "sesame-seeds-us",
@@ -3084,7 +3201,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798469135,
+    "updatedAt": 1797988513356,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 13.99,
     "confidence": "high",
@@ -3092,7 +3209,8 @@
     "packageCount": null,
     "productName": "Beef Choice Boneless Flank Steak",
     "sizeText": "1 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0020240000000"
   },
   {
     "id": "pork-ribs-us",
@@ -3141,7 +3259,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798470116,
+    "updatedAt": 1797988514696,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 3.99,
     "confidence": "high",
@@ -3149,7 +3267,8 @@
     "packageCount": null,
     "productName": "Foster Farms Fresh & Natural Chicken Livers",
     "sizeText": "1 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0027081300000"
   },
   {
     "id": "beef-short-rib-us",
@@ -3160,7 +3279,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798471371,
+    "updatedAt": 1797988516124,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 9.99,
     "confidence": "high",
@@ -3168,7 +3287,8 @@
     "packageCount": null,
     "productName": "Butcher Counter Beef Choice Bone-In Short Ribs (4 per Pack)",
     "sizeText": "1 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0020241400000"
   },
   {
     "id": "turkey-breast-us",
@@ -3179,7 +3299,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798472458,
+    "updatedAt": 1797988517527,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 3.99,
     "confidence": "high",
@@ -3187,7 +3307,8 @@
     "packageCount": null,
     "productName": "Butterball Fresh Bone-In Turkey Breast, All Natural, 3-9 lbs., Serves 3-5",
     "sizeText": "1 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0022008400000"
   },
   {
     "id": "chicken-tender-us",
@@ -3217,7 +3338,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798474697,
+    "updatedAt": 1797988519826,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 30.0,
     "confidence": "high",
@@ -3225,7 +3346,8 @@
     "packageCount": null,
     "productName": "Wild Caught Warm Water Lobster Tail",
     "sizeText": "8 ounces",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111070165"
   },
   {
     "id": "halibut-us",
@@ -3236,7 +3358,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798475623,
+    "updatedAt": 1797988520863,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 40.0,
     "confidence": "low",
@@ -3244,7 +3366,8 @@
     "packageCount": null,
     "productName": "Wild Caught Halibut Filet Portion",
     "sizeText": "6 ounces",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111070164"
   },
   {
     "id": "mahi-mahi-us",
@@ -3263,7 +3386,8 @@
     "packageCount": null,
     "productName": "Simple Truth\u00ae Wild Caught Mahi Mahi Fillets",
     "sizeText": "12 oz (340 g)",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "missCount": 1
   },
   {
     "id": "oysters-us",
@@ -3274,7 +3398,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798477904,
+    "updatedAt": 1797988523659,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 18.3,
     "confidence": "high",
@@ -3282,7 +3406,8 @@
     "packageCount": null,
     "productName": "Napoleon\u00ae Garlic Butter Smoked Oysters",
     "sizeText": "3.75 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0004125300311"
   },
   {
     "id": "mussels-us",
@@ -3312,7 +3437,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798479973,
+    "updatedAt": 1797988525975,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 9.08,
     "confidence": "high",
@@ -3320,7 +3445,8 @@
     "packageCount": null,
     "productName": "Snow's\u00ae MSC Chopped Clams",
     "sizeText": "6.5 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0079852516100"
   },
   {
     "id": "catfish-us",
@@ -3331,7 +3457,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798481082,
+    "updatedAt": 1797988527302,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 5.0,
     "confidence": "high",
@@ -3339,7 +3465,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Catfish Nuggets",
     "sizeText": "16 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111068910"
   },
   {
     "id": "sea-bass-us",
@@ -3362,7 +3489,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798483472,
+    "updatedAt": 1797988529909,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 15.98,
     "confidence": "low",
@@ -3370,7 +3497,8 @@
     "packageCount": null,
     "productName": "Boar\u2019s Head Smoked Gouda Cheese",
     "sizeText": "8 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0004242115062"
   },
   {
     "id": "swiss-cheese-us",
@@ -3381,7 +3509,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798484501,
+    "updatedAt": 1797988531246,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 6.67,
     "confidence": "high",
@@ -3389,7 +3517,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Swiss Sliced Cheese",
     "sizeText": "8 slices / 6 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111058719"
   },
   {
     "id": "blue-cheese-us",
@@ -3400,7 +3529,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798485522,
+    "updatedAt": 1797988532478,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 15.97,
     "confidence": "high",
@@ -3408,7 +3537,8 @@
     "packageCount": null,
     "productName": "BelGioioso Crumbled Blue Cheese 5 oz",
     "sizeText": "5 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0003114286468"
   },
   {
     "id": "american-cheese-us",
@@ -3419,7 +3549,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798486566,
+    "updatedAt": 1797988533781,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 3.69,
     "confidence": "high",
@@ -3427,26 +3557,28 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Singles American Sliced Cheese",
     "sizeText": "24 slices / 16 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111009435"
   },
   {
     "id": "evaporated-milk-us",
     "name": "evaporated milk",
     "category": "dairy",
-    "priceUsd": 2.69,
+    "priceUsd": 1.99,
     "priceUnit": "each",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798487598,
+    "updatedAt": 1797988535009,
     "densityGPerCup": null,
-    "lastGoodPriceUsd": 2.69,
+    "lastGoodPriceUsd": 1.99,
     "confidence": "medium",
     "packageGrams": 355,
     "packageCount": null,
-    "productName": "Nestl\u00e9 Carnation Evaporated Milk Vitamin D Added Shelf Milk Evaporated Milk Canned",
+    "productName": "Kroger\u00ae Evaporated Milk",
     "sizeText": "12 fl oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111088301"
   },
   {
     "id": "greek-yogurt-us",
@@ -3533,7 +3665,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798489746,
+    "updatedAt": 1797988537798,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 1.79,
     "confidence": "high",
@@ -3541,7 +3673,8 @@
     "packageCount": null,
     "productName": "Butternut Squash",
     "sizeText": "1 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0000000004759"
   },
   {
     "id": "acorn-squash-us",
@@ -3552,7 +3685,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798490749,
+    "updatedAt": 1797988538983,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 1.79,
     "confidence": "high",
@@ -3560,7 +3693,8 @@
     "packageCount": null,
     "productName": "Green Acorn Squash",
     "sizeText": "1 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0000000004750"
   },
   {
     "id": "cauliflower-us",
@@ -3571,7 +3705,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798491931,
+    "updatedAt": 1797988540753,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 2.49,
     "confidence": "high",
@@ -3579,7 +3713,8 @@
     "packageCount": null,
     "productName": "Cauliflower",
     "sizeText": "1 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0000000004079"
   },
   {
     "id": "brussels-sprouts-us",
@@ -3590,7 +3725,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798492948,
+    "updatedAt": 1797988542486,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 4.0,
     "confidence": "high",
@@ -3598,7 +3733,8 @@
     "packageCount": null,
     "productName": "Brussels Sprouts Tray",
     "sizeText": "1 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0085007650303"
   },
   {
     "id": "artichoke-us",
@@ -3609,7 +3745,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798493886,
+    "updatedAt": 1797988543994,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 3.99,
     "confidence": "high",
@@ -3617,26 +3753,28 @@
     "packageCount": 1,
     "productName": "Artichoke",
     "sizeText": "1 ct",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0000000004762"
   },
   {
     "id": "arugula-us",
     "name": "arugula",
     "category": "produce",
-    "priceUsd": 11.17,
+    "priceUsd": 12.13,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798494857,
+    "updatedAt": 1797988545007,
     "densityGPerCup": null,
-    "lastGoodPriceUsd": 11.17,
+    "lastGoodPriceUsd": 12.13,
     "confidence": "low",
     "packageGrams": 142,
     "packageCount": null,
-    "productName": "Simple Truth Organic\u00ae Baby Arugula",
+    "productName": "Kroger\u00ae Baby Arugula",
     "sizeText": "5 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111060639"
   },
   {
     "id": "collard-greens-us",
@@ -3647,7 +3785,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798495800,
+    "updatedAt": 1797988546130,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 2.99,
     "confidence": "high",
@@ -3655,7 +3793,8 @@
     "packageCount": null,
     "productName": "Collard Greens Bag",
     "sizeText": "16 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111018171"
   },
   {
     "id": "swiss-chard-us",
@@ -3685,15 +3824,16 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798497891,
+    "updatedAt": 1797988549320,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 1.99,
     "confidence": "high",
-    "packageGrams": 14,
-    "packageCount": null,
-    "productName": "Simple Truth Organic\u00ae Mint",
-    "sizeText": "0.5 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "packageGrams": null,
+    "packageCount": 1,
+    "productName": "Mint",
+    "sizeText": "1 ct",
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0000000004896"
   },
   {
     "id": "dill-us",
@@ -3704,15 +3844,16 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798498913,
+    "updatedAt": 1797988550624,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 1.99,
     "confidence": "high",
-    "packageGrams": 14,
+    "packageGrams": 28,
     "packageCount": null,
-    "productName": "Simple Truth Organic\u00ae Baby Dill",
-    "sizeText": "0.5 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "productName": "Baby Dill Bunch",
+    "sizeText": "1 oz",
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0003338380101"
   },
   {
     "id": "chives-us",
@@ -3780,7 +3921,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798503062,
+    "updatedAt": 1797988555332,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 6.99,
     "confidence": "high",
@@ -3788,7 +3929,8 @@
     "packageCount": null,
     "productName": "Fresh Red Cherries in Bag",
     "sizeText": "1 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0000000004045"
   },
   {
     "id": "peach-us",
@@ -3799,7 +3941,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798504230,
+    "updatedAt": 1797988556618,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 2.99,
     "confidence": "high",
@@ -3807,7 +3949,8 @@
     "packageCount": null,
     "productName": "Fresh California Yellow Peach \u2013 Each",
     "sizeText": "1 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0000000004038"
   },
   {
     "id": "pear-us",
@@ -3818,7 +3961,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798505329,
+    "updatedAt": 1797988558082,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 2.69,
     "confidence": "high",
@@ -3826,7 +3969,8 @@
     "packageCount": null,
     "productName": "Fresh Large Bartlett Pear",
     "sizeText": "1 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0000000004409"
   },
   {
     "id": "plum-us",
@@ -3837,7 +3981,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798506321,
+    "updatedAt": 1797988559268,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 2.99,
     "confidence": "high",
@@ -3845,7 +3989,8 @@
     "packageCount": null,
     "productName": "Fresh Red Plum - Each",
     "sizeText": "1 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0000000004042"
   },
   {
     "id": "watermelon-us",
@@ -3856,7 +4001,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798507568,
+    "updatedAt": 1797988560773,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 1.09,
     "confidence": "low",
@@ -3864,7 +4009,8 @@
     "packageCount": null,
     "productName": "Simply\u00ae Watermelon Juice Drink Bottle",
     "sizeText": "52 fl oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0002500010211"
   },
   {
     "id": "cantaloupe-us",
@@ -3875,7 +4021,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798508546,
+    "updatedAt": 1797988561907,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 1.49,
     "confidence": "high",
@@ -3883,7 +4029,8 @@
     "packageCount": null,
     "productName": "Cantaloupe - Half",
     "sizeText": "1 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0020436800000"
   },
   {
     "id": "raspberry-us",
@@ -3894,7 +4041,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798509592,
+    "updatedAt": 1797988563262,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 13.31,
     "confidence": "low",
@@ -3902,7 +4049,8 @@
     "packageCount": null,
     "productName": "Fresh Red Raspberries - 6 OZ Clamshell",
     "sizeText": "6 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0003338321000"
   },
   {
     "id": "blackberry-us",
@@ -3913,7 +4061,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798510564,
+    "updatedAt": 1797988564565,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 10.64,
     "confidence": "low",
@@ -3921,7 +4069,8 @@
     "packageCount": null,
     "productName": "Fresh Blackberries - 6 OZ Clamshell",
     "sizeText": "6 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0003338324000"
   },
   {
     "id": "dried-cranberry-us",
@@ -3932,7 +4081,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798511577,
+    "updatedAt": 1797988566168,
     "densityGPerCup": 130.0,
     "lastGoodPriceUsd": 10.64,
     "confidence": "low",
@@ -3940,7 +4089,8 @@
     "packageCount": null,
     "productName": "Ocean Spray\u00ae Craisins\u00ae Original Dried Cranberries - Dried Fruit",
     "sizeText": "6.000 ounces",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0003120000159"
   },
   {
     "id": "raisin-us",
@@ -3951,7 +4101,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798512710,
+    "updatedAt": 1797988567556,
     "densityGPerCup": 165.0,
     "lastGoodPriceUsd": 3.85,
     "confidence": "high",
@@ -3959,7 +4109,8 @@
     "packageCount": null,
     "productName": "Smart Way Seedless Raisins",
     "sizeText": "12 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111015853"
   },
   {
     "id": "date-us",
@@ -3989,7 +4140,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798514635,
+    "updatedAt": 1797988569961,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 3.0,
     "confidence": "high",
@@ -3997,7 +4148,8 @@
     "packageCount": null,
     "productName": "Mighties Green Fresh Kiwi Fruit",
     "sizeText": "2 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0005410740200"
   },
   {
     "id": "pomegranate-us",
@@ -4008,7 +4160,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798515732,
+    "updatedAt": 1797988572489,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 3.99,
     "confidence": "high",
@@ -4016,7 +4168,8 @@
     "packageCount": 1,
     "productName": "California Pomegranate",
     "sizeText": "1 ct",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0000000003127"
   },
   {
     "id": "edamame-us",
@@ -4027,7 +4180,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798516766,
+    "updatedAt": 1797988573650,
     "densityGPerCup": 155.0,
     "lastGoodPriceUsd": 7.18,
     "confidence": "low",
@@ -4035,7 +4188,8 @@
     "packageCount": null,
     "productName": "Birds Eye Steamfresh Shelled Edamame, Frozen Vegetables",
     "sizeText": "10 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001450026453"
   },
   {
     "id": "sun-dried-tomato-us",
@@ -4046,7 +4200,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798517792,
+    "updatedAt": 1797988574898,
     "densityGPerCup": 54.0,
     "lastGoodPriceUsd": 10.98,
     "confidence": "high",
@@ -4054,7 +4208,8 @@
     "packageCount": null,
     "productName": "California Sun Dry\u00ae Sun-Dried Julienne Tomatoes in Oil with Herbs",
     "sizeText": "8 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0073820310280"
   },
   {
     "id": "whole-wheat-flour-us",
@@ -4065,7 +4220,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798518766,
+    "updatedAt": 1797988576724,
     "densityGPerCup": 120.0,
     "lastGoodPriceUsd": 2.0,
     "confidence": "low",
@@ -4073,7 +4228,8 @@
     "packageCount": null,
     "productName": "King Arthur\u2122 Flour White Whole Wheat Flour",
     "sizeText": "5 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0007101205555"
   },
   {
     "id": "almond-flour-us",
@@ -4103,7 +4259,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798519799,
+    "updatedAt": 1797988578502,
     "densityGPerCup": 138.0,
     "lastGoodPriceUsd": 1.66,
     "confidence": "low",
@@ -4111,7 +4267,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Yellow Cornmeal",
     "sizeText": "24 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111071419"
   },
   {
     "id": "couscous-us",
@@ -4153,7 +4310,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798522791,
+    "updatedAt": 1797988581851,
     "densityGPerCup": 200.0,
     "lastGoodPriceUsd": 6.99,
     "confidence": "low",
@@ -4161,7 +4318,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Low Fat Ancient Grains Farro",
     "sizeText": "16 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111086720"
   },
   {
     "id": "egg-noodles-us",
@@ -4172,7 +4330,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798523812,
+    "updatedAt": 1797988583141,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 2.49,
     "confidence": "high",
@@ -4180,7 +4338,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Extra Wide Egg Noodles",
     "sizeText": "16 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111085126"
   },
   {
     "id": "rice-noodles-us",
@@ -4191,7 +4350,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798524805,
+    "updatedAt": 1797988584327,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 8.16,
     "confidence": "low",
@@ -4199,7 +4358,8 @@
     "packageCount": null,
     "productName": "A Taste of Thai\u00ae Vermicelli Rice Noodles",
     "sizeText": "8.8 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0007065080084"
   },
   {
     "id": "pita-bread-us",
@@ -4210,7 +4370,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798525837,
+    "updatedAt": 1797988585799,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 4.59,
     "confidence": "high",
@@ -4218,7 +4378,8 @@
     "packageCount": null,
     "productName": "Papa Pita 100% Whole Wheat Bread",
     "sizeText": "6 ct / 16.8 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0003921711802"
   },
   {
     "id": "naan-us",
@@ -4229,15 +4390,16 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798526801,
+    "updatedAt": 1797988586816,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 6.99,
     "confidence": "high",
-    "packageGrams": 400,
+    "packageGrams": 748,
     "packageCount": null,
-    "productName": "Stonefire Naan-STERS Snackable Bites Original 40ct",
-    "sizeText": "14.1 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "productName": "Stonefire\u00ae Original Naan Family Pack",
+    "sizeText": "26.4 oz",
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0087668101325"
   },
   {
     "id": "corn-tortilla-us",
@@ -4248,7 +4410,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798527815,
+    "updatedAt": 1797988588245,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 2.99,
     "confidence": "high",
@@ -4256,7 +4418,8 @@
     "packageCount": 30,
     "productName": "Mission Super Soft Yellow Corn Tortillas, 30 Count",
     "sizeText": "30 count",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0007373106300"
   },
   {
     "id": "coconut-flakes-us",
@@ -4267,7 +4430,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798528810,
+    "updatedAt": 1797988589374,
     "densityGPerCup": 93.0,
     "lastGoodPriceUsd": 6.27,
     "confidence": "high",
@@ -4275,7 +4438,8 @@
     "packageCount": null,
     "productName": "Baker\u2019s Sweetened Angel Flake Coconut, Bag",
     "sizeText": "14 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0004300027678"
   },
   {
     "id": "almond-milk-us",
@@ -4286,7 +4450,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798529898,
+    "updatedAt": 1797988591006,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 4.49,
     "confidence": "medium",
@@ -4294,7 +4458,8 @@
     "packageCount": null,
     "productName": "Silk Unsweet Dairy Free Vegan Almond Milk Half Gallon",
     "sizeText": "64 fl oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0002529300149"
   },
   {
     "id": "oat-milk-us",
@@ -4305,7 +4470,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798530976,
+    "updatedAt": 1797988592585,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 4.49,
     "confidence": "medium",
@@ -4313,7 +4478,8 @@
     "packageCount": null,
     "productName": "Planet Oat Dairy Free Original Oat Milk 52 fl oz",
     "sizeText": "52 fl oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0004410015618"
   },
   {
     "id": "cream-of-tartar-us",
@@ -4324,7 +4490,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798531994,
+    "updatedAt": 1797988593711,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 22.4,
     "confidence": "low",
@@ -4332,7 +4498,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Cream of Tartar Shaker",
     "sizeText": "2.85 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111001056"
   },
   {
     "id": "gelatin-us",
@@ -4362,7 +4529,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798533448,
+    "updatedAt": 1797988594980,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 26.26,
     "confidence": "low",
@@ -4370,7 +4537,8 @@
     "packageCount": null,
     "productName": "NESCAFE CLASSIC Instant Dark Roast Coffee 7oz (200g) Jar",
     "sizeText": "7 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0002800046631"
   },
   {
     "id": "dark-chocolate-us",
@@ -4400,7 +4568,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798535466,
+    "updatedAt": 1797988597274,
     "densityGPerCup": 328.0,
     "lastGoodPriceUsd": 7.66,
     "confidence": "low",
@@ -4408,26 +4576,28 @@
     "packageCount": null,
     "productName": "Grandma's\u00ae Original Molasses 12 Fluid Ounce Bottle",
     "sizeText": "12 fl oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0007240071124"
   },
   {
     "id": "corn-syrup-us",
     "name": "corn syrup",
     "category": "pantry",
-    "priceUsd": 4.78,
+    "priceUsd": 2.15,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798536852,
+    "updatedAt": 1797988598368,
     "densityGPerCup": 328.0,
-    "lastGoodPriceUsd": 4.78,
-    "confidence": "low",
-    "packageGrams": 473,
+    "lastGoodPriceUsd": 2.15,
+    "confidence": "medium",
+    "packageGrams": 946,
     "packageCount": null,
-    "productName": "Karo\u00ae Light Corn Syrup with Real Vanilla",
-    "sizeText": "16 fl oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "productName": "Kroger\u00ae Light Corn Syrup",
+    "sizeText": "32 fl oz",
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111073863"
   },
   {
     "id": "avocado-oil-us",
@@ -4438,7 +4608,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798537807,
+    "updatedAt": 1797988599634,
     "densityGPerCup": 218.0,
     "lastGoodPriceUsd": 13.6,
     "confidence": "medium",
@@ -4446,7 +4616,8 @@
     "packageCount": null,
     "productName": "Chosen Foods 100% Pure Avocado Oil",
     "sizeText": "16.9 fl oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0073621170108"
   },
   {
     "id": "canola-oil-us",
@@ -4457,7 +4628,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798538928,
+    "updatedAt": 1797988600733,
     "densityGPerCup": 218.0,
     "lastGoodPriceUsd": 1.69,
     "confidence": "medium",
@@ -4465,7 +4636,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae 100% Pure Canola Oil",
     "sizeText": "48 fl oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111085634"
   },
   {
     "id": "peanut-oil-us",
@@ -4476,7 +4648,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798539970,
+    "updatedAt": 1797988602061,
     "densityGPerCup": 218.0,
     "lastGoodPriceUsd": 2.52,
     "confidence": "medium",
@@ -4484,7 +4656,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae 100% Pure Peanut Oil",
     "sizeText": "1 gal",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111085471"
   },
   {
     "id": "cooking-wine-white-us",
@@ -4495,7 +4668,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798541114,
+    "updatedAt": 1797988603268,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 6.49,
     "confidence": "medium",
@@ -4503,7 +4676,8 @@
     "packageCount": null,
     "productName": "Holland House\u2122 White Cooking Wine",
     "sizeText": "16 fl oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0007241201004"
   },
   {
     "id": "cooking-wine-red-us",
@@ -4514,7 +4688,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798542326,
+    "updatedAt": 1797988604882,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 6.49,
     "confidence": "medium",
@@ -4522,26 +4696,28 @@
     "packageCount": null,
     "productName": "Holland House\u00ae Red Cooking Wine",
     "sizeText": "16 fl oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0007241201003"
   },
   {
     "id": "apple-cider-vinegar-us",
     "name": "apple cider vinegar",
     "category": "pantry",
-    "priceUsd": 5.49,
+    "priceUsd": 7.79,
     "priceUnit": "each",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798543710,
+    "updatedAt": 1797988606038,
     "densityGPerCup": null,
-    "lastGoodPriceUsd": 5.49,
-    "confidence": "medium",
-    "packageGrams": 473,
+    "lastGoodPriceUsd": 7.79,
+    "confidence": "low",
+    "packageGrams": 3785,
     "packageCount": null,
-    "productName": "Bragg\u00ae Organic Apple Cider Vinegar with the Mother",
-    "sizeText": "16 fl oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "productName": "Kroger\u00ae Apple Cider Vinegar",
+    "sizeText": "1 gal",
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111086203"
   },
   {
     "id": "balsamic-vinegar-us",
@@ -4552,7 +4728,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798544729,
+    "updatedAt": 1797988607206,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 5.99,
     "confidence": "high",
@@ -4560,7 +4736,8 @@
     "packageCount": null,
     "productName": "Pompeian Balsamic Vinegar",
     "sizeText": "16 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0007040400103"
   },
   {
     "id": "rice-vinegar-us",
@@ -4571,7 +4748,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798545798,
+    "updatedAt": 1797988609457,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 4.29,
     "confidence": "medium",
@@ -4579,7 +4756,8 @@
     "packageCount": null,
     "productName": "Nakano\u00ae Natural Rice Vinegar",
     "sizeText": "12 fl oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0007357527334"
   },
   {
     "id": "mirin-us",
@@ -4590,7 +4768,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798546863,
+    "updatedAt": 1797988610445,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 5.49,
     "confidence": "medium",
@@ -4598,7 +4776,8 @@
     "packageCount": null,
     "productName": "Kikkoman Manjo Aji Mirin Cooking Rice Wine",
     "sizeText": "10 fl oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001115202140"
   },
   {
     "id": "canned-pumpkin-us",
@@ -4609,7 +4788,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798547969,
+    "updatedAt": 1797988611675,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 2.29,
     "confidence": "high",
@@ -4617,7 +4796,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae 100% Pure Pumpkin",
     "sizeText": "15 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111008915"
   },
   {
     "id": "capers-us",
@@ -4666,7 +4846,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798550042,
+    "updatedAt": 1797988614182,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 4.99,
     "confidence": "high",
@@ -4674,7 +4854,8 @@
     "packageCount": 1,
     "productName": "Mezzetta Roasted Red Bell Peppers",
     "sizeText": "1 ct",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0007321400856"
   },
   {
     "id": "water-chestnuts-us",
@@ -4685,7 +4866,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798551153,
+    "updatedAt": 1797988615364,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 1.69,
     "confidence": "high",
@@ -4693,7 +4874,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Sliced Water Chestnuts",
     "sizeText": "8 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111085482"
   },
   {
     "id": "bean-sprouts-us",
@@ -4704,7 +4886,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798552292,
+    "updatedAt": 1797988616468,
     "densityGPerCup": 104.0,
     "lastGoodPriceUsd": 3.42,
     "confidence": "high",
@@ -4712,7 +4894,8 @@
     "packageCount": null,
     "productName": "La Choy Bean Sprouts",
     "sizeText": "14 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0004430012330"
   },
   {
     "id": "pasta-sauce-us",
@@ -4723,7 +4906,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798553840,
+    "updatedAt": 1797988618079,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 2.39,
     "confidence": "high",
@@ -4731,7 +4914,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Tomato Basil Pasta Sauce",
     "sizeText": "24 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111013414"
   },
   {
     "id": "enchilada-sauce-us",
@@ -4742,7 +4926,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798554859,
+    "updatedAt": 1797988619398,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 3.29,
     "confidence": "high",
@@ -4750,7 +4934,8 @@
     "packageCount": null,
     "productName": "Las Palmas\u00ae Mild Enchilada Sauce",
     "sizeText": "28 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0004150111028"
   },
   {
     "id": "teriyaki-sauce-us",
@@ -4761,7 +4946,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798555821,
+    "updatedAt": 1797988620746,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 5.99,
     "confidence": "high",
@@ -4769,7 +4954,8 @@
     "packageCount": null,
     "productName": "Panda Express\u00ae Mandarin Teriyaki Sauce",
     "sizeText": "20.5 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0069863908004"
   },
   {
     "id": "miso-paste-us",
@@ -4811,7 +4997,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798559179,
+    "updatedAt": 1797988625100,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 4.49,
     "confidence": "high",
@@ -4819,7 +5005,8 @@
     "packageCount": null,
     "productName": "Napoleon\u00ae Anchovy Paste",
     "sizeText": "2 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0004125300290"
   },
   {
     "id": "salsa-us",
@@ -4830,7 +5017,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798560384,
+    "updatedAt": 1797988626572,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 3.99,
     "confidence": "high",
@@ -4838,7 +5025,8 @@
     "packageCount": null,
     "productName": "Pace Chunky Medium Salsa",
     "sizeText": "16 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0004156514116"
   },
   {
     "id": "pesto-jar-us",
@@ -4849,7 +5037,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798561389,
+    "updatedAt": 1797988627650,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 6.49,
     "confidence": "high",
@@ -4857,7 +5045,8 @@
     "packageCount": null,
     "productName": "Giovanni Rana\u2122\ufe0fPesto Sauce",
     "sizeText": "7 oz.",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0087744800162"
   },
   {
     "id": "almond-butter-us",
@@ -4933,7 +5122,8 @@
     "packageCount": null,
     "productName": "Rice Paper (22cm) 12 OZ (340 G)",
     "sizeText": "Rice Paper (22cm) 12 OZ (340 G)",
-    "store": "H Mart (default store)"
+    "store": "H Mart (default store)",
+    "missCount": 1
   },
   {
     "id": "allspice-us",
@@ -4944,7 +5134,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798565397,
+    "updatedAt": 1797988632193,
     "densityGPerCup": 96.0,
     "lastGoodPriceUsd": 39.41,
     "confidence": "high",
@@ -4952,7 +5142,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Ground Allspice Shaker",
     "sizeText": "1.62 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111068437"
   },
   {
     "id": "cardamom-us",
@@ -5039,7 +5230,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798569382,
+    "updatedAt": 1797988636527,
     "densityGPerCup": 96.0,
     "lastGoodPriceUsd": 76.67,
     "confidence": "high",
@@ -5047,7 +5238,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Whole Cloves Shaker",
     "sizeText": "1.25 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111001057"
   },
   {
     "id": "garam-masala-us",
@@ -5085,7 +5277,8 @@
     "packageCount": null,
     "productName": "Five Spices Powder 2 Oz (56g)",
     "sizeText": "Five Spices Powder 2 Oz (56g)",
-    "store": "H Mart (default store)"
+    "store": "H Mart (default store)",
+    "missCount": 1
   },
   {
     "id": "old-bay-us",
@@ -5096,7 +5289,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798572482,
+    "updatedAt": 1797988640997,
     "densityGPerCup": 76.0,
     "lastGoodPriceUsd": 23.15,
     "confidence": "high",
@@ -5104,7 +5297,8 @@
     "packageCount": null,
     "productName": "OLD BAY Shaker Bottle Seafood Seasoning",
     "sizeText": "2.62 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0007032882053"
   },
   {
     "id": "caraway-seeds-us",
@@ -5127,7 +5321,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798574723,
+    "updatedAt": 1797988643469,
     "densityGPerCup": 128.0,
     "lastGoodPriceUsd": 17.04,
     "confidence": "high",
@@ -5135,7 +5329,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Mustard Seed Shaker",
     "sizeText": "2.62 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111068288"
   },
   {
     "id": "celery-salt-us",
@@ -5146,7 +5341,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798575623,
+    "updatedAt": 1797988644537,
     "densityGPerCup": 120.0,
     "lastGoodPriceUsd": 12.76,
     "confidence": "high",
@@ -5154,7 +5349,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Celery Salt Shaker",
     "sizeText": "3.75 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111000297"
   },
   {
     "id": "poultry-seasoning-us",
@@ -5165,7 +5361,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798576733,
+    "updatedAt": 1797988645665,
     "densityGPerCup": 40.0,
     "lastGoodPriceUsd": 45.13,
     "confidence": "high",
@@ -5173,7 +5369,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Poultry Seasoning Shaker",
     "sizeText": "1.06 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111068336"
   },
   {
     "id": "herbes-de-provence-us",
@@ -5217,58 +5414,61 @@
     "id": "cashews-us",
     "name": "cashews",
     "category": "nut",
-    "priceUsd": 9.49,
+    "priceUsd": 7.0,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798579643,
+    "updatedAt": 1797988649433,
     "densityGPerCup": 130.0,
-    "lastGoodPriceUsd": 9.49,
+    "lastGoodPriceUsd": 7.0,
     "confidence": "high",
-    "packageGrams": 454,
+    "packageGrams": 907,
     "packageCount": null,
-    "productName": "Simple Truth\u00ae Sea Salt Roasted Cashews",
-    "sizeText": "16 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "productName": "Kroger\u00ae Halves & Pieces Salted Cashews",
+    "sizeText": "32 oz",
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111014322"
   },
   {
     "id": "pecans-us",
     "name": "pecans",
     "category": "nut",
-    "priceUsd": 11.99,
+    "priceUsd": 17.79,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798580651,
+    "updatedAt": 1797988650596,
     "densityGPerCup": 109.0,
-    "lastGoodPriceUsd": 11.99,
+    "lastGoodPriceUsd": 17.79,
     "confidence": "high",
-    "packageGrams": 340,
+    "packageGrams": 454,
     "packageCount": null,
-    "productName": "Simple Truth\u00ae Pieces Pecans",
-    "sizeText": "12 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "productName": "Kroger\u00ae Halves Pecans",
+    "sizeText": "16 oz",
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111010702"
   },
   {
     "id": "pine-nuts-us",
     "name": "pine nuts",
     "category": "nut",
-    "priceUsd": 35.52,
+    "priceUsd": 43.96,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798581626,
+    "updatedAt": 1797988651695,
     "densityGPerCup": 136.0,
-    "lastGoodPriceUsd": 35.52,
-    "confidence": "high",
-    "packageGrams": 128,
+    "lastGoodPriceUsd": 43.96,
+    "confidence": "low",
+    "packageGrams": 113,
     "packageCount": null,
-    "productName": "Simple Truth\u00ae Pine Nuts",
-    "sizeText": "4.5 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "productName": "Kroger\u00ae Whole Pine Nuts",
+    "sizeText": "4 oz",
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111010685"
   },
   {
     "id": "pistachios-us",
@@ -5279,7 +5479,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798582631,
+    "updatedAt": 1797988653056,
     "densityGPerCup": 123.0,
     "lastGoodPriceUsd": 19.97,
     "confidence": "high",
@@ -5287,7 +5487,8 @@
     "packageCount": null,
     "productName": "Wonderful Pistachios No Shells Roasted Salted Pistachios, 6oz Pouch",
     "sizeText": "6 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001411373406"
   },
   {
     "id": "macadamia-us",
@@ -5355,7 +5556,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798586814,
+    "updatedAt": 1797988658959,
     "densityGPerCup": 128.0,
     "lastGoodPriceUsd": 6.98,
     "confidence": "low",
@@ -5363,26 +5564,28 @@
     "packageCount": null,
     "productName": "DAVID Jumbo Sunflower Seeds Ranch Flavor",
     "sizeText": "5.25 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0002620046772"
   },
   {
     "id": "pumpkin-seeds-us",
     "name": "pumpkin seeds",
     "category": "nut",
-    "priceUsd": 14.38,
+    "priceUsd": 13.41,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798587846,
+    "updatedAt": 1797988660347,
     "densityGPerCup": 129.0,
-    "lastGoodPriceUsd": 14.38,
+    "lastGoodPriceUsd": 13.41,
     "confidence": "low",
-    "packageGrams": 283,
+    "packageGrams": 142,
     "packageCount": null,
-    "productName": "Go Raw\u00ae Organic Sprouted Pumpkin Seeds",
-    "sizeText": "10 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "productName": "Kroger\u00ae Salted Pumpkin Seeds",
+    "sizeText": "5 oz",
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111073957"
   },
   {
     "id": "hemp-seeds-us",
@@ -5412,7 +5615,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798589846,
+    "updatedAt": 1797988662917,
     "densityGPerCup": 193.0,
     "lastGoodPriceUsd": 1.03,
     "confidence": "high",
@@ -5420,7 +5623,8 @@
     "packageCount": null,
     "productName": "Kroger Pinto Beans Each",
     "sizeText": "15.5oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111012113"
   },
   {
     "id": "cannellini-us",
@@ -5431,7 +5635,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798590791,
+    "updatedAt": 1797988664158,
     "densityGPerCup": 185.0,
     "lastGoodPriceUsd": 2.36,
     "confidence": "high",
@@ -5439,7 +5643,8 @@
     "packageCount": null,
     "productName": "Bush's Cannellini Beans 15.5 oz",
     "sizeText": "15.5 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0003940001870"
   },
   {
     "id": "navy-beans-us",
@@ -5458,7 +5663,8 @@
     "packageCount": null,
     "productName": "Goya Organics Low Sodium Dark Navy Beans",
     "sizeText": "15.5 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "missCount": 1
   },
   {
     "id": "split-peas-us",
@@ -5469,7 +5675,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798592938,
+    "updatedAt": 1797988666838,
     "densityGPerCup": 196.0,
     "lastGoodPriceUsd": 1.99,
     "confidence": "high",
@@ -5477,26 +5683,28 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Green Split Peas",
     "sizeText": "16 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111089617"
   },
   {
     "id": "red-lentils-us",
     "name": "red lentils",
     "category": "legume",
-    "priceUsd": 4.79,
+    "priceUsd": 3.69,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798594051,
+    "updatedAt": 1797988668184,
     "densityGPerCup": 192.0,
-    "lastGoodPriceUsd": 4.79,
+    "lastGoodPriceUsd": 3.69,
     "confidence": "low",
     "packageGrams": 454,
     "packageCount": null,
-    "productName": "Simple Truth Organic\u00ae Red Lentils",
+    "productName": "Kroger\u00ae Red Lentils",
     "sizeText": "16 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111089816"
   },
   {
     "id": "tempeh-us",
@@ -5526,7 +5734,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798595875,
+    "updatedAt": 1797988670941,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 12.98,
     "confidence": "low",
@@ -5534,7 +5742,8 @@
     "packageCount": null,
     "productName": "Franklin Farms Plant-Based Chik'n Seitan",
     "sizeText": "8 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0004432515051"
   },
   {
     "id": "pork-loin-us",
@@ -5545,7 +5754,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798596923,
+    "updatedAt": 1797988672192,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 8.66,
     "confidence": "low",
@@ -5553,7 +5762,8 @@
     "packageCount": null,
     "productName": "Hormel\u00ae Herb Dry Seasoned Pork Loin Filet",
     "sizeText": "net wt 24 oz (1.5 lb)",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0003760021753"
   },
   {
     "id": "pork-tenderloin-us",
@@ -5564,7 +5774,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798597887,
+    "updatedAt": 1797988673906,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 7.99,
     "confidence": "high",
@@ -5572,7 +5782,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Fresh Natural Pork Tenderloin",
     "sizeText": "1 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0020335800000"
   },
   {
     "id": "pork-shoulder-us",
@@ -5602,7 +5813,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798598915,
+    "updatedAt": 1797988675145,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 9.99,
     "confidence": "low",
@@ -5610,7 +5821,8 @@
     "packageCount": null,
     "productName": "Butcher Counter Beef Choice Bone-In Short Ribs (4 per Pack)",
     "sizeText": "1 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0020241400000"
   },
   {
     "id": "beef-shank-us",
@@ -5704,7 +5916,8 @@
     "packageCount": null,
     "productName": "Spring Roll Wrapper 12 Oz (340g)",
     "sizeText": "Spring Roll Wrapper 12 Oz (340g)",
-    "store": "H Mart (default store)"
+    "store": "H Mart (default store)",
+    "missCount": 1
   },
   {
     "id": "coconut-cream-us",
@@ -5731,7 +5944,7 @@
     "priceUsd": 5.49,
     "priceUnit": "each",
     "source": "kroger",
-    "updatedAt": 1797798604339,
+    "updatedAt": 1797988682217,
     "densityGPerCup": null,
     "category": "pantry",
     "lastGoodPriceUsd": 5.49,
@@ -5740,7 +5953,8 @@
     "packageCount": null,
     "productName": "Thomas' Original English Muffins",
     "sizeText": "6 ct / 13 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0004812110208"
   },
   {
     "id": "hot-dog-us",
@@ -5749,7 +5963,7 @@
     "priceUsd": 5.79,
     "priceUnit": "each",
     "source": "kroger",
-    "updatedAt": 1797798605465,
+    "updatedAt": 1797988684042,
     "densityGPerCup": null,
     "category": "meat",
     "lastGoodPriceUsd": 5.79,
@@ -5758,7 +5972,8 @@
     "packageCount": null,
     "productName": "Ball Park Frank Hot Dogs",
     "sizeText": "15 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0005450019352"
   },
   {
     "id": "spaghetti-us",
@@ -5767,7 +5982,7 @@
     "priceUsd": 1.99,
     "priceUnit": "lb",
     "source": "kroger",
-    "updatedAt": 1797798606665,
+    "updatedAt": 1797988685626,
     "densityGPerCup": null,
     "category": "pantry",
     "lastGoodPriceUsd": 1.99,
@@ -5776,7 +5991,8 @@
     "packageCount": null,
     "productName": "Barilla Spaghetti Pasta, Quality Non-GMO and Kosher Certified Pasta",
     "sizeText": "16 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0007680828008"
   },
   {
     "id": "chili-paste-us",
@@ -5785,7 +6001,7 @@
     "priceUsd": 3.49,
     "priceUnit": "each",
     "source": "kroger",
-    "updatedAt": 1797798607803,
+    "updatedAt": 1797988686817,
     "densityGPerCup": null,
     "category": "sauce",
     "lastGoodPriceUsd": 3.49,
@@ -5794,7 +6010,8 @@
     "packageCount": null,
     "productName": "Huy Fong Sambal Oelek Chili Paste",
     "sizeText": "8 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0002446306107"
   },
   {
     "id": "nutella-us",
@@ -5803,7 +6020,7 @@
     "priceUsd": 6.49,
     "priceUnit": "each",
     "source": "kroger",
-    "updatedAt": 1797798608901,
+    "updatedAt": 1797988688776,
     "densityGPerCup": null,
     "category": "pantry",
     "lastGoodPriceUsd": 6.49,
@@ -5812,7 +6029,8 @@
     "packageCount": null,
     "productName": "Nutella\u00ae Hazelnut Spread with Cocoa",
     "sizeText": "13 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0000980089500"
   },
   {
     "id": "lumpia-wrappers-us",
@@ -5832,7 +6050,7 @@
     "priceUsd": 4.8,
     "priceUnit": "lb",
     "source": "kroger",
-    "updatedAt": 1797798611000,
+    "updatedAt": 1797988691443,
     "densityGPerCup": null,
     "category": "produce",
     "lastGoodPriceUsd": 4.8,
@@ -5841,7 +6059,8 @@
     "packageCount": null,
     "productName": "Okra Tray",
     "sizeText": "10 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0085006320800"
   },
   {
     "id": "pork-rinds-us",
@@ -5850,7 +6069,7 @@
     "priceUsd": 2.59,
     "priceUnit": "each",
     "source": "kroger",
-    "updatedAt": 1797798612128,
+    "updatedAt": 1797988692693,
     "densityGPerCup": null,
     "category": "pantry",
     "lastGoodPriceUsd": 2.59,
@@ -5859,7 +6078,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Original Chicharrones Pork Rinds",
     "sizeText": "5 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111009566"
   },
   {
     "id": "chili-oil-us",
@@ -5868,7 +6088,7 @@
     "priceUsd": 6.49,
     "priceUnit": "each",
     "source": "kroger",
-    "updatedAt": 1797798613170,
+    "updatedAt": 1797988693873,
     "densityGPerCup": null,
     "category": "sauce",
     "lastGoodPriceUsd": 6.49,
@@ -5877,7 +6097,8 @@
     "packageCount": null,
     "productName": "Lao Gan Ma\u00ae Fried Chili in Oil",
     "sizeText": "7.41 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0088941700003"
   },
   {
     "id": "shortening-us",
@@ -5886,7 +6107,7 @@
     "priceUsd": 7.79,
     "priceUnit": "each",
     "source": "kroger",
-    "updatedAt": 1797798614351,
+    "updatedAt": 1797988694996,
     "densityGPerCup": 218.0,
     "category": "pantry",
     "lastGoodPriceUsd": 7.79,
@@ -5895,7 +6116,8 @@
     "packageCount": null,
     "productName": "Crisco All-Vegetable Shortening Sticks",
     "sizeText": "20 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0019600525188"
   },
   {
     "id": "lard-us",
@@ -5904,7 +6126,7 @@
     "priceUsd": 3.29,
     "priceUnit": "each",
     "source": "kroger",
-    "updatedAt": 1797798615329,
+    "updatedAt": 1797988696121,
     "densityGPerCup": 218.0,
     "category": "pantry",
     "lastGoodPriceUsd": 3.29,
@@ -5913,7 +6135,8 @@
     "packageCount": null,
     "productName": "Farmer John\u00ae Lard",
     "sizeText": "16 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0005050081359"
   },
   {
     "id": "canned-jackfruit-us",
@@ -5931,7 +6154,8 @@
     "packageCount": null,
     "productName": "Young Green Jackfruit In Brine 20 Oz (566g)",
     "sizeText": "Young Green Jackfruit In Brine 20 Oz (566g)",
-    "store": "H Mart (default store)"
+    "store": "H Mart (default store)",
+    "missCount": 1
   },
   {
     "id": "cereal-us",
@@ -5958,7 +6182,7 @@
     "priceUsd": 1.49,
     "priceUnit": "lb",
     "source": "kroger",
-    "updatedAt": 1797798618628,
+    "updatedAt": 1797988700750,
     "densityGPerCup": null,
     "category": "produce",
     "lastGoodPriceUsd": 1.49,
@@ -5967,7 +6191,8 @@
     "packageCount": null,
     "productName": "Fresh Jalapeno Peppers",
     "sizeText": "1 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0000000004693"
   },
   {
     "id": "chili-pepper-us",
@@ -5987,7 +6212,7 @@
     "priceUsd": 2.29,
     "priceUnit": "each",
     "source": "kroger",
-    "updatedAt": 1797798620921,
+    "updatedAt": 1797988703893,
     "densityGPerCup": null,
     "category": "pantry",
     "lastGoodPriceUsd": 2.29,
@@ -5996,7 +6221,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae 100% Lime Juice",
     "sizeText": "15 fl oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111072822"
   },
   {
     "id": "lemon-juice-us",
@@ -6005,7 +6231,7 @@
     "priceUsd": 2.29,
     "priceUnit": "each",
     "source": "kroger",
-    "updatedAt": 1797798622080,
+    "updatedAt": 1797988705545,
     "densityGPerCup": null,
     "category": "pantry",
     "lastGoodPriceUsd": 2.29,
@@ -6014,7 +6240,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae 100% Lemon Juice",
     "sizeText": "15 fl oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111070205"
   },
   {
     "id": "tapioca-pearls-us",
@@ -6032,7 +6259,8 @@
     "packageCount": null,
     "productName": "Black Tapioca Pearl 8.8oz(250g)",
     "sizeText": "Black Tapioca Pearl 8.8oz(250g)",
-    "store": "H Mart (default store)"
+    "store": "H Mart (default store)",
+    "missCount": 1
   },
   {
     "id": "porcini-mushroom-us",
@@ -6054,7 +6282,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798624959,
+    "updatedAt": 1797988708943,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 6.99,
     "confidence": "high",
@@ -6062,7 +6290,8 @@
     "packageCount": null,
     "productName": "Bibigo Gochujang Korean Hot Pepper Paste",
     "sizeText": "17.63 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0080717654142"
   },
   {
     "id": "doenjang-us",
@@ -6081,7 +6310,8 @@
     "packageCount": null,
     "productName": "SunChang Soybean Paste Shellfish Anchovy Flavor 15.9oz(450g)",
     "sizeText": "SunChang Soybean Paste Shellfish Anchovy Flavor 15.9oz(450g)",
-    "store": "H Mart (default store)"
+    "store": "H Mart (default store)",
+    "missCount": 1
   },
   {
     "id": "gochugaru-us",
@@ -6100,7 +6330,8 @@
     "packageCount": null,
     "productName": "Red Pepper Powder 7.05oz(200g)",
     "sizeText": "Red Pepper Powder 7.05oz(200g)",
-    "store": "H Mart (default store)"
+    "store": "H Mart (default store)",
+    "missCount": 1
   },
   {
     "id": "ssamjang-us",
@@ -6111,7 +6342,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798628110,
+    "updatedAt": 1797988712758,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 9.99,
     "confidence": "high",
@@ -6119,7 +6350,8 @@
     "packageCount": null,
     "productName": "Sempio Ssamjang, Korean Soybean Paste, Vegan 17.63 oz",
     "sizeText": "17.63 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0880100522345"
   },
   {
     "id": "kimchi-us",
@@ -6130,7 +6362,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798629094,
+    "updatedAt": 1797988713836,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 5.99,
     "confidence": "high",
@@ -6138,7 +6370,8 @@
     "packageCount": null,
     "productName": "Cleveland Kitchen Classic Kimchi 16 oz",
     "sizeText": "16 ounces",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0085977400727"
   },
   {
     "id": "korean-fish-sauce-us",
@@ -6193,7 +6426,8 @@
     "packageCount": null,
     "productName": "Sweet Potato Glass Noodle 1.98lb(900g)",
     "sizeText": "Sweet Potato Glass Noodle 1.98lb(900g)",
-    "store": "H Mart (default store)"
+    "store": "H Mart (default store)",
+    "missCount": 1
   },
   {
     "id": "rice-cake-us",
@@ -6223,7 +6457,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798635387,
+    "updatedAt": 1797988722500,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 9.49,
     "confidence": "high",
@@ -6231,7 +6465,8 @@
     "packageCount": null,
     "productName": "Bibigo Korean Style Crunchy Chicken with Soy Garlic Sauce",
     "sizeText": "18 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0080717671397"
   },
   {
     "id": "buldak-sauce-us",
@@ -6242,7 +6477,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798636354,
+    "updatedAt": 1797988723630,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 5.99,
     "confidence": "high",
@@ -6250,7 +6485,8 @@
     "packageCount": null,
     "productName": "Buldak Carbo Sauce",
     "sizeText": "7.04 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0880107341143"
   },
   {
     "id": "tteokbokki-sauce-us",
@@ -6299,7 +6535,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798639233,
+    "updatedAt": 1797988726739,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 5.49,
     "confidence": "medium",
@@ -6307,7 +6543,8 @@
     "packageCount": null,
     "productName": "Red Shell Foods Miso Dressing",
     "sizeText": "12 fl oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001852910005"
   },
   {
     "id": "dashi-powder-us",
@@ -6345,7 +6582,8 @@
     "packageCount": null,
     "productName": "Dried Bonito Flakes 3.52 OZ (99 G)",
     "sizeText": "Dried Bonito Flakes 3.52 OZ (99 G)",
-    "store": "H Mart (default store)"
+    "store": "H Mart (default store)",
+    "missCount": 1
   },
   {
     "id": "kombu-us",
@@ -6364,7 +6602,8 @@
     "packageCount": null,
     "productName": "Dried Kelp 7oz(198g)",
     "sizeText": "Dried Kelp 7oz(198g)",
-    "store": "H Mart (default store)"
+    "store": "H Mart (default store)",
+    "missCount": 1
   },
   {
     "id": "sake-us",
@@ -6375,7 +6614,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798642184,
+    "updatedAt": 1797988730803,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 9.99,
     "confidence": "medium",
@@ -6383,7 +6622,8 @@
     "packageCount": null,
     "productName": "Gekkeikan Junmai Sake",
     "sizeText": "750 ml",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0072881719912"
   },
   {
     "id": "ponzu-us",
@@ -6394,7 +6634,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798643128,
+    "updatedAt": 1797988732014,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 5.99,
     "confidence": "medium",
@@ -6402,7 +6642,8 @@
     "packageCount": null,
     "productName": "Kikkoman\u00ae Ponzu Citrus Seasoned Dressing and Sauce",
     "sizeText": "10 fl oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0004139002081"
   },
   {
     "id": "tonkatsu-sauce-us",
@@ -6421,7 +6662,8 @@
     "packageCount": null,
     "productName": "Tonkatsu Sauce 16.9 FL OZ (500 ML)",
     "sizeText": "Tonkatsu Sauce 16.9 FL OZ (500 ML)",
-    "store": "H Mart (default store)"
+    "store": "H Mart (default store)",
+    "missCount": 1
   },
   {
     "id": "mentsuyu-us",
@@ -6444,7 +6686,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798646070,
+    "updatedAt": 1797988736487,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 5.99,
     "confidence": "high",
@@ -6452,7 +6694,8 @@
     "packageCount": null,
     "productName": "Yatta Sushi Nori Full Sheet Roasted Seaweed",
     "sizeText": ".88 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001823381000"
   },
   {
     "id": "furikake-us",
@@ -6463,7 +6706,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798647177,
+    "updatedAt": 1797988738306,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 5.99,
     "confidence": "high",
@@ -6471,7 +6714,8 @@
     "packageCount": null,
     "productName": "JFC Nori Kopmi Furikake Rice Seasoning",
     "sizeText": "1.7 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001115227641"
   },
   {
     "id": "wasabi-paste-us",
@@ -6490,7 +6734,8 @@
     "packageCount": null,
     "productName": "Fresh Wasabi Paste for Meat 4.23oz(120g)",
     "sizeText": "Fresh Wasabi Paste for Meat 4.23oz(120g)",
-    "store": "H Mart (default store)"
+    "store": "H Mart (default store)",
+    "missCount": 1
   },
   {
     "id": "togarashi-us",
@@ -6509,7 +6754,8 @@
     "packageCount": null,
     "productName": "Ichimi Togarashi Chili Pepper 0.52 Oz (15g)",
     "sizeText": "Ichimi Togarashi Chili Pepper 0.52 Oz (15g)",
-    "store": "H Mart (default store)"
+    "store": "H Mart (default store)",
+    "missCount": 1
   },
   {
     "id": "yuzu-juice-us",
@@ -6559,7 +6805,8 @@
     "packageCount": null,
     "productName": "Japanese Style Buckwheat Noodles (Soba) 3lb(1.4kg)",
     "sizeText": "Japanese Style Buckwheat Noodles (Soba) 3lb(1.4kg)",
-    "store": "H Mart (default store)"
+    "store": "H Mart (default store)",
+    "missCount": 1
   },
   {
     "id": "ramen-noodles-us",
@@ -6589,7 +6836,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798654086,
+    "updatedAt": 1797988748079,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 9.49,
     "confidence": "medium",
@@ -6597,7 +6844,8 @@
     "packageCount": null,
     "productName": "Kewpie Mayonnaise",
     "sizeText": "15.72 fl oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0003335707101"
   },
   {
     "id": "japanese-curry-roux-us",
@@ -6616,7 +6864,8 @@
     "packageCount": null,
     "productName": "Golden Curry Sauce Mix Medium Hot 7.8oz(220g)",
     "sizeText": "Golden Curry Sauce Mix Medium Hot 7.8oz(220g)",
-    "store": "H Mart (default store)"
+    "store": "H Mart (default store)",
+    "missCount": 1
   },
   {
     "id": "mochi-us",
@@ -6666,7 +6915,8 @@
     "packageCount": null,
     "productName": "Stem Wakame Ume & Shiso Flavor 0.88 Oz (25g)",
     "sizeText": "Stem Wakame Ume & Shiso Flavor 0.88 Oz (25g)",
-    "store": "H Mart (default store)"
+    "store": "H Mart (default store)",
+    "missCount": 1
   },
   {
     "id": "sushi-rice-us",
@@ -6716,7 +6966,8 @@
     "packageCount": null,
     "productName": "Premium Dark Soy Sauce 16.9 fl.oz(500ml)",
     "sizeText": "Premium Dark Soy Sauce 16.9 fl.oz(500ml)",
-    "store": "H Mart (default store)"
+    "store": "H Mart (default store)",
+    "missCount": 1
   },
   {
     "id": "sichuan-peppercorn-us",
@@ -6747,7 +6998,8 @@
     "packageCount": null,
     "productName": "Shaoxing Jiafan Cooking Wine 25.3fl oz(748.2ml)",
     "sizeText": "Shaoxing Jiafan Cooking Wine 25.3fl oz(748.2ml)",
-    "store": "H Mart (default store)"
+    "store": "H Mart (default store)",
+    "missCount": 1
   },
   {
     "id": "plum-sauce-us",
@@ -6816,7 +7068,8 @@
     "packageCount": null,
     "productName": "Char Siu Sauce (Chinese Barbeque Sauce) 14oz(397g)",
     "sizeText": "Char Siu Sauce (Chinese Barbeque Sauce) 14oz(397g)",
-    "store": "H Mart (default store)"
+    "store": "H Mart (default store)",
+    "missCount": 1
   },
   {
     "id": "wood-ear-mushroom-us",
@@ -6835,7 +7088,8 @@
     "packageCount": 1,
     "productName": "Wood Ear Mushroom 1 Pack",
     "sizeText": "Wood Ear Mushroom 1 Pack",
-    "store": "H Mart (default store)"
+    "store": "H Mart (default store)",
+    "missCount": 1
   },
   {
     "id": "lotus-root-us",
@@ -6901,7 +7155,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798671866,
+    "updatedAt": 1797988773347,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 1.99,
     "confidence": "high",
@@ -6909,7 +7163,8 @@
     "packageCount": null,
     "productName": "Daikon",
     "sizeText": "1 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0000000004598"
   },
   {
     "id": "king-oyster-mushroom-us",
@@ -6920,7 +7175,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798672927,
+    "updatedAt": 1797988774724,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 3.99,
     "confidence": "high",
@@ -6928,7 +7183,8 @@
     "packageCount": null,
     "productName": "Guan's\u00ae Mushrooom Sliced King Oyster Mushroom",
     "sizeText": "4 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0085926700762"
   },
   {
     "id": "cane-vinegar-us",
@@ -6994,7 +7250,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798677525,
+    "updatedAt": 1797988781152,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 9.99,
     "confidence": "high",
@@ -7002,7 +7258,8 @@
     "packageCount": null,
     "productName": "Lypid Kitchen Purple Yam Ube Bao",
     "sizeText": "4 pc / 7.76 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0086001449673"
   },
   {
     "id": "longanisa-us",
@@ -7021,7 +7278,8 @@
     "packageCount": null,
     "productName": "Ihawan Sweet Pork Longanisa (Sausage) 12oz(340g)",
     "sizeText": "Ihawan Sweet Pork Longanisa (Sausage) 12oz(340g)",
-    "store": "H Mart (default store)"
+    "store": "H Mart (default store)",
+    "missCount": 1
   },
   {
     "id": "bitter-melon-us",
@@ -7099,7 +7357,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798684656,
+    "updatedAt": 1797988790565,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 11.99,
     "confidence": "high",
@@ -7107,7 +7365,8 @@
     "packageCount": 15,
     "productName": "Kroger\u00ae Thai Basil Chicken Spring Rolls Family Size",
     "sizeText": "15 ct",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111016959"
   },
   {
     "id": "galangal-us",
@@ -7207,7 +7466,8 @@
     "packageCount": null,
     "productName": "Curry Paste (Masaman) 4oz",
     "sizeText": "Curry Paste (Masaman) 4oz",
-    "store": "H Mart (default store)"
+    "store": "H Mart (default store)",
+    "missCount": 1
   },
   {
     "id": "roasted-chili-paste-us",
@@ -7287,7 +7547,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798695683,
+    "updatedAt": 1797988802880,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 3.49,
     "confidence": "medium",
@@ -7295,7 +7555,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Thai Inspirations Pad Thai Sauce",
     "sizeText": "8 fl oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111086842"
   },
   {
     "id": "jasmine-rice-us",
@@ -7325,7 +7586,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798696751,
+    "updatedAt": 1797988804021,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 3.99,
     "confidence": "high",
@@ -7333,7 +7594,8 @@
     "packageCount": null,
     "productName": "Mahatma Sticky Rice, Short Grain White Rice, Uncooked, 32 oz (907g)",
     "sizeText": "2 lbr",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001740022450"
   },
   {
     "id": "wide-rice-noodles-us",
@@ -7418,7 +7680,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798702889,
+    "updatedAt": 1797988809682,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 4.49,
     "confidence": "high",
@@ -7426,7 +7688,8 @@
     "packageCount": null,
     "productName": "A Taste of Thai\u00ae Vermicelli Rice Noodles",
     "sizeText": "8.8 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0007065080084"
   },
   {
     "id": "kecap-manis-us",
@@ -7456,7 +7719,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798703824,
+    "updatedAt": 1797988810640,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 3.49,
     "confidence": "high",
@@ -7464,7 +7727,8 @@
     "packageCount": null,
     "productName": "Huy Fong Sambal Oelek Chili Paste",
     "sizeText": "8 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0002446306107"
   },
   {
     "id": "shrimp-paste-us",
@@ -7540,7 +7804,8 @@
     "packageCount": null,
     "productName": "Private Selection\u00ae Vegetable Fried Rice with Tofu Frozen Meal",
     "sizeText": "16 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "missCount": 1
   },
   {
     "id": "enoki-mushrooms-us",
@@ -7559,7 +7824,8 @@
     "packageCount": null,
     "productName": "Enoki Mushroom 200g",
     "sizeText": "Enoki Mushroom 200g",
-    "store": "H Mart (default store)"
+    "store": "H Mart (default store)",
+    "missCount": 1
   },
   {
     "id": "dried-shiitake-us",
@@ -7597,7 +7863,8 @@
     "packageCount": null,
     "productName": "Dried Anchovy(Jiri) 1lb(454g)",
     "sizeText": "Dried Anchovy(Jiri) 1lb(454g)",
-    "store": "H Mart (default store)"
+    "store": "H Mart (default store)",
+    "missCount": 1
   },
   {
     "id": "dried-shrimp-us",
@@ -7616,7 +7883,8 @@
     "packageCount": null,
     "productName": "Dried Bori Shrimp 4oz(113g)",
     "sizeText": "Dried Bori Shrimp 4oz(113g)",
-    "store": "H Mart (default store)"
+    "store": "H Mart (default store)",
+    "missCount": 1
   },
   {
     "id": "glutinous-rice-flour-us",
@@ -7635,7 +7903,8 @@
     "packageCount": null,
     "productName": "Glutinous Rice Flour (Green) 16oz",
     "sizeText": "Glutinous Rice Flour (Green) 16oz",
-    "store": "H Mart (default store)"
+    "store": "H Mart (default store)",
+    "missCount": 1
   },
   {
     "id": "tapioca-starch-us",
@@ -7673,7 +7942,8 @@
     "packageCount": null,
     "productName": "Potato Starch 2lb(32oz)",
     "sizeText": "Potato Starch 2lb(32oz)",
-    "store": "H Mart (default store)"
+    "store": "H Mart (default store)",
+    "missCount": 1
   },
   {
     "id": "korean-rice-us",
@@ -7684,7 +7954,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798716488,
+    "updatedAt": 1797988822563,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 9.49,
     "confidence": "high",
@@ -7692,7 +7962,8 @@
     "packageCount": null,
     "productName": "Bibigo Frozen Korean Style Bulgogi Beef & Vegetable Fried Rice",
     "sizeText": "18.0 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0080717654033"
   },
   {
     "id": "rice-flour-us",
@@ -7703,7 +7974,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798717581,
+    "updatedAt": 1797988823652,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 3.49,
     "confidence": "high",
@@ -7711,7 +7982,8 @@
     "packageCount": null,
     "productName": "Goya\u00ae Rice Flour",
     "sizeText": "24 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0004133105106"
   },
   {
     "id": "mung-beans-us",
@@ -7730,7 +8002,8 @@
     "packageCount": null,
     "productName": "Whole Mung Bean 2lb(900g)",
     "sizeText": "Whole Mung Bean 2lb(900g)",
-    "store": "H Mart (default store)"
+    "store": "H Mart (default store)",
+    "missCount": 1
   },
   {
     "id": "black-sesame-seeds-us",
@@ -7741,7 +8014,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798719914,
+    "updatedAt": 1797988825586,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 9.99,
     "confidence": "high",
@@ -7749,7 +8022,8 @@
     "packageCount": null,
     "productName": "Spicely Organics\u00ae Black Sesame Seeds",
     "sizeText": "2 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0082699804093"
   },
   {
     "id": "perilla-oil-us",
@@ -7768,7 +8042,8 @@
     "packageCount": null,
     "productName": "Cold Pressed Perilla Oil 6.76 Fl Oz (200ml)",
     "sizeText": "Cold Pressed Perilla Oil 6.76 Fl Oz (200ml)",
-    "store": "H Mart (default store)"
+    "store": "H Mart (default store)",
+    "missCount": 1
   },
   {
     "id": "asian-pear-us",
@@ -7779,7 +8054,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798722360,
+    "updatedAt": 1797988828123,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 3.79,
     "confidence": "high",
@@ -7787,7 +8062,8 @@
     "packageCount": 1,
     "productName": "Large Asian Pear",
     "sizeText": "1 ct",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0000000004408"
   },
   {
     "id": "chrysanthemum-greens-us",
@@ -7810,7 +8086,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798724291,
+    "updatedAt": 1797988830192,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 7.49,
     "confidence": "high",
@@ -7818,7 +8094,8 @@
     "packageCount": null,
     "productName": "Laura Chenel Garlic & Chive Fresh Goat Block Cheese",
     "sizeText": "4 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0002795814372"
   },
   {
     "id": "shishito-peppers-us",
@@ -7829,7 +8106,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798725220,
+    "updatedAt": 1797988831109,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 3.99,
     "confidence": "high",
@@ -7837,7 +8114,8 @@
     "packageCount": null,
     "productName": "Frieda's Quick Fires\u2122 Shishito Peppers",
     "sizeText": "8 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0003784205475"
   },
   {
     "id": "tteokbokki-rice-cakes-us",
@@ -7848,7 +8126,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798726185,
+    "updatedAt": 1797988832117,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 5.79,
     "confidence": "high",
@@ -7856,7 +8134,8 @@
     "packageCount": null,
     "productName": "Bibigo Tteokbokki Rice Cake Cup with Sweet & Spicy Sauce",
     "sizeText": "4.4 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0880139203707"
   },
   {
     "id": "white-miso-us",
@@ -7886,7 +8165,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798728122,
+    "updatedAt": 1797988833951,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 1.99,
     "confidence": "high",
@@ -7894,7 +8173,8 @@
     "packageCount": null,
     "productName": "Daikon",
     "sizeText": "1 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0000000004598"
   },
   {
     "id": "shiitake-mushrooms-us",
@@ -7924,7 +8204,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798730178,
+    "updatedAt": 1797988836219,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 5.99,
     "confidence": "medium",
@@ -7932,7 +8212,8 @@
     "packageCount": null,
     "productName": "Best Foods \u00ae Japanese Inspired Mayo",
     "sizeText": "11.5 fl oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0004800101791"
   },
   {
     "id": "paneer-us",
@@ -7951,7 +8232,8 @@
     "packageCount": null,
     "productName": "Tasty Bite Spinach & Paneer 10oz Spinach and paneer curry",
     "sizeText": "10 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "missCount": 1
   },
   {
     "id": "basmati-rice-us",
@@ -7962,7 +8244,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798732271,
+    "updatedAt": 1797988838782,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 2.5,
     "confidence": "high",
@@ -7970,7 +8252,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Basmati Rice",
     "sizeText": "2 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111015342"
   },
   {
     "id": "chorizo-us",
@@ -7981,7 +8264,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798733283,
+    "updatedAt": 1797988839793,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 4.07,
     "confidence": "high",
@@ -7989,7 +8272,8 @@
     "packageCount": null,
     "productName": "Cacique\u00ae Beef Chorizo",
     "sizeText": "9 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0007456200508"
   },
   {
     "id": "jamon-serrano-us",
@@ -8000,7 +8284,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798734277,
+    "updatedAt": 1797988840787,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 58.61,
     "confidence": "high",
@@ -8008,7 +8292,8 @@
     "packageCount": null,
     "productName": "Maestri Ditalia Jamon Serrano Slow Cured Ham",
     "sizeText": "3 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0085672600704"
   },
   {
     "id": "manchego-us",
@@ -8038,7 +8323,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798735433,
+    "updatedAt": 1797988841884,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 20.99,
     "confidence": "high",
@@ -8046,7 +8331,8 @@
     "packageCount": null,
     "productName": "Spicely Organics Saffron",
     "sizeText": "0.021 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0082699804077"
   },
   {
     "id": "gruyere-us",
@@ -8076,7 +8362,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798737581,
+    "updatedAt": 1797988843916,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 12.99,
     "confidence": "high",
@@ -8084,7 +8370,8 @@
     "packageCount": null,
     "productName": "Murray's Brie Cheese Wedge",
     "sizeText": "1 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0029647680000"
   },
   {
     "id": "dijon-mustard-us",
@@ -8095,7 +8382,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798738566,
+    "updatedAt": 1797988845176,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 2.49,
     "confidence": "high",
@@ -8103,7 +8390,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Dijon Mustard",
     "sizeText": "12 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111081088"
   },
   {
     "id": "shallots-us",
@@ -8114,7 +8402,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798739573,
+    "updatedAt": 1797988846145,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 2.99,
     "confidence": "high",
@@ -8122,7 +8410,8 @@
     "packageCount": null,
     "productName": "Shallots",
     "sizeText": "1 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0000000004662"
   },
   {
     "id": "tarragon-us",
@@ -8152,7 +8441,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798741646,
+    "updatedAt": 1797988848182,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 8.99,
     "confidence": "high",
@@ -8160,7 +8449,8 @@
     "packageCount": null,
     "productName": "Trois Petits Cochons\u2122 Original Cornichons",
     "sizeText": "12.35 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0004588525100"
   },
   {
     "id": "puff-pastry-us",
@@ -8190,7 +8480,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798742835,
+    "updatedAt": 1797988849251,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 4.99,
     "confidence": "high",
@@ -8198,7 +8488,8 @@
     "packageCount": null,
     "productName": "Boar's Head Sauerkraut",
     "sizeText": "16 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0007044640000"
   },
   {
     "id": "bratwurst-us",
@@ -8209,7 +8500,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798743781,
+    "updatedAt": 1797988850242,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 6.31,
     "confidence": "high",
@@ -8217,7 +8508,8 @@
     "packageCount": null,
     "productName": "Johnsonville Original Bratwurst",
     "sizeText": "19 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0007778267788"
   },
   {
     "id": "rye-bread-us",
@@ -8228,7 +8520,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798744749,
+    "updatedAt": 1797988851408,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 5.99,
     "confidence": "high",
@@ -8236,7 +8528,8 @@
     "packageCount": null,
     "productName": "Oroweat Jewish Rye Bread",
     "sizeText": "16 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0007313002539"
   },
   {
     "id": "horseradish-us",
@@ -8247,7 +8540,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798745744,
+    "updatedAt": 1797988852493,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 2.99,
     "confidence": "high",
@@ -8255,7 +8548,8 @@
     "packageCount": null,
     "productName": "Morehouse Prepared Horseradish",
     "sizeText": "4 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001120900104"
   },
   {
     "id": "speck-us",
@@ -8266,7 +8560,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798746759,
+    "updatedAt": 1797988853400,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 29.31,
     "confidence": "high",
@@ -8274,7 +8568,8 @@
     "packageCount": null,
     "productName": "Boar's Head Charcuterie Trio Uncured Milano Salame, Uncured Napoli Salame, & Speck Italiano",
     "sizeText": "6 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0004242116350"
   },
   {
     "id": "harissa-us",
@@ -8304,7 +8599,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798748714,
+    "updatedAt": 1797988855356,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 8.99,
     "confidence": "high",
@@ -8312,7 +8607,8 @@
     "packageCount": null,
     "productName": "Spicely\u00ae Organics Ground Sumac",
     "sizeText": "2 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0082699800733"
   },
   {
     "id": "labneh-us",
@@ -8323,7 +8619,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798749703,
+    "updatedAt": 1797988856294,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 6.99,
     "confidence": "high",
@@ -8331,7 +8627,8 @@
     "packageCount": null,
     "productName": "Odyssey Labneh Mediterranean Style Spread",
     "sizeText": "16 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0008458705702"
   },
   {
     "id": "halloumi-us",
@@ -8342,7 +8639,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798750616,
+    "updatedAt": 1797988857271,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 14.16,
     "confidence": "high",
@@ -8350,7 +8647,8 @@
     "packageCount": null,
     "productName": "Dodoni\u00ae Cypriot Halloumi Cheese",
     "sizeText": "7.9 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0085290800705"
   },
   {
     "id": "phyllo-dough-us",
@@ -8361,7 +8659,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798751585,
+    "updatedAt": 1797988858296,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 8.49,
     "confidence": "high",
@@ -8369,7 +8667,8 @@
     "packageCount": null,
     "productName": "Athens\u00ae Phyllo Dough Pastry Sheets",
     "sizeText": "16 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0007219600107"
   },
   {
     "id": "plantain-us",
@@ -8380,7 +8679,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798752653,
+    "updatedAt": 1797988859329,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 7.26,
     "confidence": "high",
@@ -8388,7 +8687,8 @@
     "packageCount": null,
     "productName": "Goya\u00ae Ripe Plantains",
     "sizeText": "11 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0004133109046"
   },
   {
     "id": "yuca-us",
@@ -8399,7 +8699,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798753577,
+    "updatedAt": 1797988860844,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 2.66,
     "confidence": "high",
@@ -8407,7 +8707,8 @@
     "packageCount": null,
     "productName": "Goya\u00ae Yuca",
     "sizeText": "18 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0004133109048"
   },
   {
     "id": "tomatillo-us",
@@ -8418,7 +8719,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798755068,
+    "updatedAt": 1797988862651,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 1.25,
     "confidence": "high",
@@ -8426,7 +8727,8 @@
     "packageCount": null,
     "productName": "Tomatillos",
     "sizeText": "2 lbs",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0081425701556"
   },
   {
     "id": "poblano-us",
@@ -8437,7 +8739,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798755987,
+    "updatedAt": 1797988863691,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 3.66,
     "confidence": "high",
@@ -8445,7 +8747,8 @@
     "packageCount": null,
     "productName": "Del Monte Southwest Whole Kernel Corn Canned Vegetables with Poblano and Red Peppers",
     "sizeText": "15.25 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0002400052541"
   },
   {
     "id": "chipotle-in-adobo-us",
@@ -8456,7 +8759,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798756915,
+    "updatedAt": 1797988864729,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 2.19,
     "confidence": "high",
@@ -8464,7 +8767,8 @@
     "packageCount": null,
     "productName": "La Coste\u00f1a\u00ae Chipotle Peppers in Adobo Sauce",
     "sizeText": "7 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0007639700407"
   },
   {
     "id": "queso-fresco-us",
@@ -8475,7 +8779,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798758275,
+    "updatedAt": 1797988865765,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 4.49,
     "confidence": "high",
@@ -8483,7 +8787,8 @@
     "packageCount": null,
     "productName": "Cacique\u00ae Ranchero\u00ae Part Skim Milk Queso Fresco Cheese",
     "sizeText": "10 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0007456200100"
   },
   {
     "id": "cotija-us",
@@ -8494,7 +8799,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798759221,
+    "updatedAt": 1797988866827,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 7.18,
     "confidence": "high",
@@ -8502,7 +8807,8 @@
     "packageCount": null,
     "productName": "El Mexicano\u00ae Cotija Cheese",
     "sizeText": "10 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0004274301310"
   },
   {
     "id": "cassava-us",
@@ -8513,7 +8819,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798760183,
+    "updatedAt": 1797988867783,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 2.85,
     "confidence": "high",
@@ -8521,7 +8827,8 @@
     "packageCount": null,
     "productName": "Siete Cassava Flour Tortillas",
     "sizeText": "8 ct / 7 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0086533600001"
   },
   {
     "id": "scotch-bonnet-us",
@@ -8551,7 +8858,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798762237,
+    "updatedAt": 1797988870013,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 7.49,
     "confidence": "high",
@@ -8559,7 +8866,8 @@
     "packageCount": null,
     "productName": "Lawry's Jerk Seasoning",
     "sizeText": "4.93 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0002150001485"
   },
   {
     "id": "black-garlic-us",
@@ -8570,7 +8878,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798763352,
+    "updatedAt": 1797988871089,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 3.79,
     "confidence": "high",
@@ -8578,7 +8886,8 @@
     "packageCount": null,
     "productName": "Nongshim\u00ae Tonkotsu Ramen With Kuromayu Black Garlic Oil",
     "sizeText": "3.56 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0003114605810"
   },
   {
     "id": "sambal-us",
@@ -8589,7 +8898,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798764303,
+    "updatedAt": 1797988872024,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 3.49,
     "confidence": "high",
@@ -8597,7 +8906,8 @@
     "packageCount": null,
     "productName": "Huy Fong Sambal Oelek Chili Paste",
     "sizeText": "8 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0002446306107"
   },
   {
     "id": "coconut-sugar-us",
@@ -8627,7 +8937,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798766483,
+    "updatedAt": 1797988874476,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 14.37,
     "confidence": "high",
@@ -8635,7 +8945,8 @@
     "packageCount": null,
     "productName": "Ellsworth Cooperative Creamery White Cheddar Cheese Curds, Natural, 5 oz",
     "sizeText": "5 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0002561162071"
   },
   {
     "id": "mascarpone-us",
@@ -8646,7 +8957,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798767436,
+    "updatedAt": 1797988875461,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 6.99,
     "confidence": "high",
@@ -8654,7 +8965,8 @@
     "packageCount": null,
     "productName": "BelGioioso\u00ae Mascarpone Cheese",
     "sizeText": "8 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0003114200011"
   },
   {
     "id": "pancetta-us",
@@ -8684,7 +8996,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798769418,
+    "updatedAt": 1797988877433,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 19.17,
     "confidence": "high",
@@ -8692,7 +9004,8 @@
     "packageCount": null,
     "productName": "Murray's\u00ae Grated Pecorino Romano",
     "sizeText": "5 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0081794401132"
   },
   {
     "id": "burrata-us",
@@ -8703,7 +9016,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798770464,
+    "updatedAt": 1797988878504,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 9.99,
     "confidence": "high",
@@ -8711,7 +9024,8 @@
     "packageCount": null,
     "productName": "BelGioioso\u00ae Burrata Mini Mozzarella Cheese Balls",
     "sizeText": "4 ct / 2 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0003114200126"
   },
   {
     "id": "konbu-us",
@@ -8730,7 +9044,8 @@
     "packageCount": null,
     "productName": "Dried Kelp 7oz(198g)",
     "sizeText": "Dried Kelp 7oz(198g)",
-    "store": "H Mart (default store)"
+    "store": "H Mart (default store)",
+    "missCount": 1
   },
   {
     "id": "pickled-ginger-us",
@@ -8749,7 +9064,8 @@
     "packageCount": null,
     "productName": "Sweet Pickled Ginger Amasu Shoga 12 Oz (340g)",
     "sizeText": "Sweet Pickled Ginger Amasu Shoga 12 Oz (340g)",
-    "store": "H Mart (default store)"
+    "store": "H Mart (default store)",
+    "missCount": 1
   },
   {
     "id": "rice-paper-hmart-us",
@@ -8768,7 +9084,8 @@
     "packageCount": null,
     "productName": "Rice Paper (22cm) 12 OZ (340 G)",
     "sizeText": "Rice Paper (22cm) 12 OZ (340 G)",
-    "store": "H Mart (default store)"
+    "store": "H Mart (default store)",
+    "missCount": 1
   },
   {
     "id": "green-chilies-us",
@@ -12465,7 +12782,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798775182,
+    "updatedAt": 1797988883007,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 10.99,
     "confidence": "medium",
@@ -12473,7 +12790,8 @@
     "packageCount": null,
     "productName": "Taylor New York Port Dessert Wine",
     "sizeText": "750 ml",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0008894000001"
   },
   {
     "id": "stevia-us",
@@ -12484,7 +12802,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798776212,
+    "updatedAt": 1797988884167,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 7.49,
     "confidence": "medium",
@@ -12492,7 +12810,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Stevia Zero Calorie Liquid Sweetener",
     "sizeText": "3.38 fl oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111000702"
   },
   {
     "id": "cheez-whiz-us",
@@ -12503,7 +12822,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798777319,
+    "updatedAt": 1797988885181,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 6.49,
     "confidence": "high",
@@ -12511,7 +12830,8 @@
     "packageCount": null,
     "productName": "Cheez Whiz Cheese Dip, 1 Jar, Original Flavor, Easy Dip",
     "sizeText": "15 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0002100062679"
   },
   {
     "id": "candy-melts-us",
@@ -12522,7 +12842,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798778652,
+    "updatedAt": 1797988886313,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 5.99,
     "confidence": "high",
@@ -12530,7 +12850,8 @@
     "packageCount": null,
     "productName": "Wilton\u2122 Red Candy Melts\u00ae",
     "sizeText": "12 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0007089606075"
   },
   {
     "id": "mirepoix-us",
@@ -12560,7 +12881,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798779650,
+    "updatedAt": 1797988887511,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 5.79,
     "confidence": "high",
@@ -12568,7 +12889,8 @@
     "packageCount": null,
     "productName": "Doritos\u00ae Nacho Cheese Tortilla Chips",
     "sizeText": "9 1/4 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0002840051646"
   },
   {
     "id": "instant-espresso-us",
@@ -12579,7 +12901,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798780833,
+    "updatedAt": 1797988888842,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 5.49,
     "confidence": "high",
@@ -12587,7 +12909,8 @@
     "packageCount": null,
     "productName": "Medaglia D'oro\u00ae Espresso Instant Coffee",
     "sizeText": "2 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0007447100091"
   },
   {
     "id": "herring-us",
@@ -12598,7 +12921,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798781770,
+    "updatedAt": 1797988889924,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 6.99,
     "confidence": "high",
@@ -12606,7 +12929,8 @@
     "packageCount": null,
     "productName": "Vita\u00ae Herring in Wine Sauce",
     "sizeText": "12 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0002263540003"
   },
   {
     "id": "chili-crisp-us",
@@ -12617,7 +12941,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798782814,
+    "updatedAt": 1797988890960,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 6.49,
     "confidence": "high",
@@ -12625,7 +12949,8 @@
     "packageCount": null,
     "productName": "Lao Gan Ma Spicy Chili Crisp",
     "sizeText": "7.4 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0088941700004"
   },
   {
     "id": "rice-krispies-cereal-us",
@@ -12636,7 +12961,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798783803,
+    "updatedAt": 1797988892135,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 7.49,
     "confidence": "high",
@@ -12644,7 +12969,8 @@
     "packageCount": null,
     "productName": "Kellogg's\u00ae Rice Krispies Giant Size Cereal",
     "sizeText": "24 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0003800023153"
   },
   {
     "id": "reese-s-pieces-us",
@@ -12693,7 +13019,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798785843,
+    "updatedAt": 1797988894194,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 2.39,
     "confidence": "high",
@@ -12701,7 +13027,8 @@
     "packageCount": null,
     "productName": "Broccoli Crown",
     "sizeText": "1 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0000000003082"
   },
   {
     "id": "lamb-shank-us",
@@ -12788,7 +13115,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798790228,
+    "updatedAt": 1797988897265,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 9.99,
     "confidence": "high",
@@ -12796,7 +13123,8 @@
     "packageCount": null,
     "productName": "Ground Venison",
     "sizeText": "16oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0018360880082"
   },
   {
     "id": "anchovy-fillets-us",
@@ -12807,7 +13135,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798791224,
+    "updatedAt": 1797988898342,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 5.49,
     "confidence": "high",
@@ -12815,7 +13143,8 @@
     "packageCount": null,
     "productName": "Seasons\u00ae Flat Fillet Anchovies in Olive Oil",
     "sizeText": "4.2 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0007030302260"
   },
   {
     "id": "napa-cabbage-us",
@@ -12826,7 +13155,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798792216,
+    "updatedAt": 1797988899493,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 1.99,
     "confidence": "high",
@@ -12834,7 +13163,8 @@
     "packageCount": null,
     "productName": "Napa Cabbage",
     "sizeText": "1 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0000000004552"
   },
   {
     "id": "tomatillos-us",
@@ -12845,7 +13175,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798794223,
+    "updatedAt": 1797988901271,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 1.99,
     "confidence": "high",
@@ -12853,7 +13183,8 @@
     "packageCount": null,
     "productName": "Fresh Tomatillo",
     "sizeText": "1 lb",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0000000004801"
   },
   {
     "id": "plantains-us",
@@ -12883,7 +13214,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798795338,
+    "updatedAt": 1797988902758,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 6.99,
     "confidence": "high",
@@ -12891,7 +13222,8 @@
     "packageCount": 1,
     "productName": "Yellow Dragon Fruit",
     "sizeText": "1 ct",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0000000003319"
   },
   {
     "id": "guava-us",
@@ -12902,7 +13234,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798796369,
+    "updatedAt": 1797988903945,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 3.99,
     "confidence": "high",
@@ -12910,7 +13242,8 @@
     "packageCount": null,
     "productName": "Frieda's\u00ae Guava",
     "sizeText": "16 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0003784206095"
   },
   {
     "id": "coconut-water-us",
@@ -12921,7 +13254,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798797534,
+    "updatedAt": 1797988905140,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 5.29,
     "confidence": "high",
@@ -12929,7 +13262,8 @@
     "packageCount": null,
     "productName": "Vita Coco\u00ae The Original Coconut Bottled Water",
     "sizeText": "1 liter",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0089899900050"
   },
   {
     "id": "sparkling-water-us",
@@ -12940,15 +13274,16 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798799148,
+    "updatedAt": 1797988906570,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 5.99,
     "confidence": "medium",
     "packageGrams": 2839,
     "packageCount": null,
-    "productName": "LaCroix Sparkling Water, Strawberry Peach, 12 Fl Oz (Pack of 8)",
+    "productName": "LaCroix\u00ae Pure Sparkling Water Cans",
     "sizeText": "8 pk / 12 fl oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001299322133"
   },
   {
     "id": "ginger-ale-us",
@@ -12959,7 +13294,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798800289,
+    "updatedAt": 1797988907742,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 3.49,
     "confidence": "high",
@@ -12967,7 +13302,8 @@
     "packageCount": null,
     "productName": "Canada Dry Ginger Ale Caffeine Free Soda Bottle",
     "sizeText": "2 liter",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0007800015246"
   },
   {
     "id": "tonic-water-us",
@@ -12978,7 +13314,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798801429,
+    "updatedAt": 1797988908972,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 2.59,
     "confidence": "medium",
@@ -12986,7 +13322,8 @@
     "packageCount": null,
     "productName": "Canada Dry Tonic Water, 1 L bottle",
     "sizeText": "1 l",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0007800015345"
   },
   {
     "id": "frozen-peas-us",
@@ -12997,7 +13334,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798802695,
+    "updatedAt": 1797988910259,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 1.59,
     "confidence": "high",
@@ -13005,7 +13342,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Frozen Sweet Green Peas",
     "sizeText": "12 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111089736"
   },
   {
     "id": "frozen-spinach-us",
@@ -13016,7 +13354,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798803845,
+    "updatedAt": 1797988911401,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 2.19,
     "confidence": "high",
@@ -13024,7 +13362,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Frozen Spinach Chopped",
     "sizeText": "12 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111089785"
   },
   {
     "id": "frozen-corn-us",
@@ -13035,7 +13374,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798805038,
+    "updatedAt": 1797988912604,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 1.59,
     "confidence": "high",
@@ -13043,7 +13382,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Frozen Super Sweet Corn",
     "sizeText": "12 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111084961"
   },
   {
     "id": "frozen-berries-us",
@@ -13092,7 +13432,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798808710,
+    "updatedAt": 1797988916853,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 0.69,
     "confidence": "high",
@@ -13100,7 +13440,8 @@
     "packageCount": null,
     "productName": "Corn Muffin Mix",
     "sizeText": "8.5 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0007248600220"
   },
   {
     "id": "yellow-cake-mix-us",
@@ -13111,7 +13452,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798809764,
+    "updatedAt": 1797988918083,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 2.79,
     "confidence": "high",
@@ -13119,7 +13460,8 @@
     "packageCount": null,
     "productName": "Betty Crocker\u2122 Super Moist\u2122 Yellow Cake Mix",
     "sizeText": "13.25 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001600020711"
   },
   {
     "id": "condensed-cream-of-chicken-soup-us",
@@ -13149,7 +13491,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798810781,
+    "updatedAt": 1797988919267,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 3.19,
     "confidence": "high",
@@ -13157,7 +13499,8 @@
     "packageCount": null,
     "productName": "Lipton \u00ae Onion Recipe Secrets Soup And Dip Mix",
     "sizeText": "2 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0004100000362"
   },
   {
     "id": "au-jus-mix-us",
@@ -13168,7 +13511,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798811859,
+    "updatedAt": 1797988920303,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 2.49,
     "confidence": "high",
@@ -13176,7 +13519,8 @@
     "packageCount": null,
     "productName": "McCormick Au Jus Gravy Seasoning Mix",
     "sizeText": "1 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0005210009690"
   },
   {
     "id": "gravy-us",
@@ -13187,7 +13531,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798812906,
+    "updatedAt": 1797988921480,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 1.49,
     "confidence": "high",
@@ -13195,7 +13539,8 @@
     "packageCount": null,
     "productName": "McCormick Brown Gravy Mix",
     "sizeText": "0.87 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0005210009860"
   },
   {
     "id": "stuffing-mix-us",
@@ -13206,7 +13551,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798813976,
+    "updatedAt": 1797988922818,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 3.79,
     "confidence": "high",
@@ -13214,7 +13559,8 @@
     "packageCount": null,
     "productName": "Stove Top Stuffing Mix for Turkey Dressing",
     "sizeText": "6 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0004300028555"
   },
   {
     "id": "bagels-us",
@@ -13225,7 +13571,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798815214,
+    "updatedAt": 1797988923968,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 2.79,
     "confidence": "high",
@@ -13233,7 +13579,8 @@
     "packageCount": null,
     "productName": "Kroger\u00ae Plain Bagels",
     "sizeText": "6 ct / 18 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0001111008416"
   },
   {
     "id": "english-muffins-us",
@@ -13244,7 +13591,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798816253,
+    "updatedAt": 1797988925352,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 5.49,
     "confidence": "high",
@@ -13252,7 +13599,8 @@
     "packageCount": null,
     "productName": "Thomas' Original English Muffins",
     "sizeText": "6 ct / 13 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0004812110208"
   },
   {
     "id": "flour-tortillas-us",
@@ -13263,7 +13611,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798817417,
+    "updatedAt": 1797988926813,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 3.69,
     "confidence": "high",
@@ -13271,7 +13619,8 @@
     "packageCount": 10,
     "productName": "Guerrero Riquisimas Soft Taco Size Flour Tortillas",
     "sizeText": "10 count",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0004856407101"
   },
   {
     "id": "tostadas-us",
@@ -13282,7 +13631,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798818443,
+    "updatedAt": 1797988927937,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 2.99,
     "confidence": "high",
@@ -13290,7 +13639,8 @@
     "packageCount": null,
     "productName": "Guerrero Tostadas Caseras Amarillas, 22 Count",
     "sizeText": "12.8 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0004856406700"
   },
   {
     "id": "taco-shells-us",
@@ -13301,7 +13651,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798819727,
+    "updatedAt": 1797988929096,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 3.19,
     "confidence": "high",
@@ -13309,26 +13659,28 @@
     "packageCount": null,
     "productName": "Ortega\u2122 Yellow Corn Taco Shells",
     "sizeText": "4.9 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0004150151945"
   },
   {
     "id": "salsa-verde-us",
     "name": "salsa verde",
     "category": "pantry",
-    "priceUsd": 3.59,
+    "priceUsd": 4.79,
     "priceUnit": "each",
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798820972,
+    "updatedAt": 1797988930922,
     "densityGPerCup": null,
-    "lastGoodPriceUsd": 3.59,
+    "lastGoodPriceUsd": 4.79,
     "confidence": "high",
-    "packageGrams": 454,
+    "packageGrams": 680,
     "packageCount": null,
     "productName": "Herdez\u00ae Salsa Verde Mild",
-    "sizeText": "net wt 16 oz (1 lb) 454g",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "sizeText": "net wt 24 oz (1 lb 8 oz)",
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0007287827572"
   },
   {
     "id": "adobo-seasoning-us",
@@ -13339,7 +13691,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798821934,
+    "updatedAt": 1797988932050,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 2.99,
     "confidence": "high",
@@ -13347,7 +13699,8 @@
     "packageCount": null,
     "productName": "Goya\u00ae Adobo All Purpose Seasoning",
     "sizeText": "8 oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0004133103828"
   },
   {
     "id": "liquid-smoke-us",
@@ -13358,7 +13711,7 @@
     "countryCode": "US",
     "city": null,
     "source": "kroger",
-    "updatedAt": 1797798823119,
+    "updatedAt": 1797988933421,
     "densityGPerCup": null,
     "lastGoodPriceUsd": 2.99,
     "confidence": "medium",
@@ -13366,7 +13719,8 @@
     "packageCount": null,
     "productName": "Wright's\u00ae Hickory Liquid Smoke Concentrated Seasoning",
     "sizeText": "3.5 fl oz",
-    "store": "Ralphs Fresh Fare - 9th Flower"
+    "store": "Ralphs Fresh Fare - 9th Flower",
+    "productId": "0004142117745"
   },
   {
     "id": "sliced-beef-us",
@@ -14887,5 +15241,45 @@
     "productName": "eel sauce",
     "sizeText": "11.8 oz",
     "store": "Ralphs (Kikkoman Unagi Sushi Sauce)"
+  },
+  {
+    "id": "dinner-rolls-us",
+    "name": "dinner rolls",
+    "category": "bakery",
+    "priceUsd": 2.89,
+    "priceUnit": "each",
+    "countryCode": "US",
+    "city": null,
+    "source": "kroger",
+    "updatedAt": 1797989026500,
+    "densityGPerCup": null,
+    "lastGoodPriceUsd": 2.89,
+    "confidence": "medium",
+    "packageGrams": 5443,
+    "packageCount": null,
+    "productName": "Kroger\u00ae White Dinner Rolls",
+    "productId": "0001111011425",
+    "sizeText": "12 ct / 16 oz",
+    "store": "Ralphs Fresh Fare - 9th Flower"
+  },
+  {
+    "id": "sourdough-bread-us",
+    "name": "sourdough bread",
+    "category": "bakery",
+    "priceUsd": 3.99,
+    "priceUnit": "each",
+    "countryCode": "US",
+    "city": null,
+    "source": "kroger",
+    "updatedAt": 1797989028362,
+    "densityGPerCup": null,
+    "lastGoodPriceUsd": 3.99,
+    "confidence": "medium",
+    "packageGrams": 680,
+    "packageCount": null,
+    "productName": "Kroger\u00ae Sourdough Bread",
+    "productId": "0001111088464",
+    "sizeText": "24 oz",
+    "store": "Ralphs Fresh Fare - 9th Flower"
   }
 ]
