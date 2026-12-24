@@ -4243,6 +4243,114 @@
       "store": "H Mart",
       "date": "2026-12-23",
       "note": "CJ Red Pepper Paste for Tteokbokki Sauce; replaces removed rice cake cup match"
+    },
+    {
+      "name": "earl grey tea",
+      "category": "pantry",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 3.99,
+      "sizeText": "1.18 oz",
+      "store": "Ralphs",
+      "date": "2026-12-24",
+      "note": "Bigelow Earl Grey Black Tea Bags 20 ct, everyday low price; Private Selection and Twinings cost more"
+    },
+    {
+      "name": "sloppy joe sauce",
+      "category": "condiment",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 1.89,
+      "sizeText": "15 oz",
+      "store": "Ralphs",
+      "date": "2026-12-24",
+      "note": "Manwich Original Sloppy Joe Sauce, everyday low price"
+    },
+    {
+      "name": "fennel seed",
+      "category": "spice",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 4.49,
+      "sizeText": "1.6 oz",
+      "store": "Ralphs",
+      "date": "2026-12-24",
+      "note": "Private Selection Fennel Seed shaker, everyday low price; only non-organic seen (Simple Truth is organic 4.19/1.48 oz)"
+    },
+    {
+      "name": "burger sauce",
+      "category": "condiment",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 2.99,
+      "sizeText": "11 fl oz",
+      "store": "Ralphs",
+      "date": "2026-12-24",
+      "note": "Kroger Burger Special Sauce (store brand)"
+    },
+    {
+      "name": "liver spread",
+      "category": "pantry",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 2.79,
+      "sizeText": "4.25 oz",
+      "store": "user-reported (J.A. Reyes)",
+      "date": "2026-12-24",
+      "note": "canned liver spread, 4.25 oz can, price given by J.A. Reyes; online only shows marketplace 6-packs"
+    },
+    {
+      "name": "banana leaves",
+      "category": "produce",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 3.0,
+      "sizeText": "16 oz",
+      "store": "99 Ranch / H Mart (user-reported)",
+      "date": "2026-12-24",
+      "note": "frozen banana leaves, about 3.00 a pack per J.A. Reyes; 16 oz pack size confirmed by user"
+    },
+    {
+      "name": "annatto",
+      "category": "spice",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 5.97,
+      "sizeText": "4 oz",
+      "store": "Walmart (3rd-party seller)",
+      "date": "2026-12-24",
+      "note": "1400s Spices annatto seeds (achiote); only annatto seen, Ralphs has just the Goya Sazon blend"
+    },
+    {
+      "name": "agar agar",
+      "category": "pantry",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 14.85,
+      "sizeText": "9 oz",
+      "store": "Walmart (3rd-party seller)",
+      "date": "2026-12-24",
+      "note": "SPQR Seasonings Agar Agar Powder 9 oz; cheapest small pack seen (8 oz was 14.99)"
+    },
+    {
+      "name": "fennel",
+      "category": "produce",
+      "priceUnit": "lb",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 2.99,
+      "sizeText": "1 lb",
+      "store": "user-reported (J.A. Reyes)",
+      "date": "2026-12-24",
+      "note": "fresh fennel bulb; user range 2.49-4.29 per bulb or 2.99-4.99 per lb; low end per lb used (cheapest standard)"
     }
   ]
 }

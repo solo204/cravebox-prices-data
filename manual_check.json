@@ -158,7 +158,7 @@
       "scanUnit": "lb",
       "scanSize": "4 ct / 12.95 oz",
       "scanProduct": "Field Roast Italian Garlic & Fennel Plant-Based Sausage",
-      "status": "pending - removed from live file until a real price is found",
+      "status": "done - fennel seed 4.49 / 1.6 oz Ralphs Private Selection (non-organic)",
       "research": "Ralphs shows no price"
     },
     {
@@ -334,13 +334,14 @@
       "name": "aji amarillo paste",
       "kind": "wave 5 research",
       "reason": "Goya 7.5 oz 9.99-11.95 Walmart snippets, maybe marketplace",
-      "status": "pending"
+      "status": "open - not at Ralphs"
     },
     {
       "name": "achiote",
       "kind": "wave 5 research",
       "reason": "Goya paste 3.5 oz 6.58 Walmart snippet, maybe marketplace",
-      "status": "pending"
+      "status": "done - priced as 'annatto': 5.97 / 4 oz seeds, Walmart 3rd-party (only source)",
+      "research": "Ralphs 2026-12-24: Goya Sazon Coriander & Annatto 2.19 / 1.41 oz (a blend, not annatto)"
     },
     {
       "name": "dried kelp / kombu",
@@ -394,7 +395,7 @@
       "name": "cacao nibs",
       "kind": "wave 5 research",
       "reason": "only organic 8 oz 13.99-16.97",
-      "status": "pending"
+      "status": "open - not at Ralphs (only baking bars and chips)"
     },
     {
       "name": "yuzu kosho",
@@ -436,7 +437,7 @@
       "name": "sourdough starter",
       "kind": "wave 5 research",
       "reason": "dried 5-10 g 9.99-14.99 marketplace",
-      "status": "pending"
+      "status": "wontfix - a starter is flour and water; estimator fallback"
     },
     {
       "name": "zante currants",
@@ -448,7 +449,8 @@
       "name": "liver spread",
       "kind": "wave 6 research",
       "reason": "only 6-packs of Reno 85 g cans ~35.95; no single-can price",
-      "status": "pending"
+      "status": "done - 2.79 / 4.25 oz can, price given by J.A. Reyes",
+      "research": "not at Ralphs or H Mart"
     },
     {
       "name": "chicken carcass",
@@ -556,43 +558,91 @@
       "name": "wasabi powder",
       "kind": "not found",
       "reason": "Ralphs shows S&B Wasabi 1.52 oz 4.29 and House Wasabi 1.5 oz 4.49, but the pages do not say powder or paste",
-      "status": "open"
+      "status": "wontfix - use synonym to wasabi paste (H Mart S&B tube 2.99 reg / 1.52 oz); no powder at Ralphs or H Mart"
     },
     {
       "name": "gochujang",
       "kind": "not found",
       "reason": "Ralphs search returns no gochujang paste; wait for H Mart scan or check an Asian market",
-      "status": "open"
+      "status": "done - priced earlier"
     },
     {
       "name": "hemp seeds",
       "kind": "removed from prices",
       "reason": "scan matched Epsom soak; not at Ralphs",
-      "status": "open - needs H Mart or other Asian/Indian grocer price"
+      "status": "done - 8.89 / 8 oz Walmart (2026-12-23)"
     },
     {
       "name": "mochi",
       "kind": "removed from prices",
       "reason": "scan matched mochi ice cream",
-      "status": "open - needs H Mart or other Asian/Indian grocer price"
+      "status": "done - 3.49 / 16 oz H Mart (2026-12-23)"
     },
     {
       "name": "paneer",
       "kind": "removed from prices",
       "reason": "scan matched a frozen curry meal; no paneer at Ralphs",
-      "status": "open - needs H Mart or other Asian/Indian grocer price"
+      "status": "open - not at Ralphs or H Mart; no recipe in 3,779 uses it, low priority"
     },
     {
       "name": "tapioca starch",
       "kind": "removed from prices",
       "reason": "scan matched pudding cups; Ralphs has only Minute Tapioca pearls",
-      "status": "open - needs H Mart or other Asian/Indian grocer price"
+      "status": "done - 1.49 / 16 oz H Mart (2026-12-23)"
     },
     {
       "name": "tteokbokki sauce",
       "kind": "removed from prices",
       "reason": "scan matched a rice cake cup",
-      "status": "open - needs H Mart or other Asian/Indian grocer price"
+      "status": "done - 2.99 / 5.29 oz H Mart (2026-12-23)"
+    },
+    {
+      "name": "earl grey tea",
+      "kind": "wave 11 research",
+      "reason": "unpriced in recipes",
+      "status": "done - Bigelow Earl Grey 20 ct 3.99 Ralphs (2026-12-24)"
+    },
+    {
+      "name": "sloppy joe sauce",
+      "kind": "wave 11 research",
+      "reason": "unpriced in recipes",
+      "status": "done - Manwich Original 15 oz 1.89 Ralphs (2026-12-24)"
+    },
+    {
+      "name": "burger sauce",
+      "kind": "wave 11 research",
+      "reason": "unpriced in recipes",
+      "status": "done - Kroger Burger Special Sauce 11 fl oz 2.99 Ralphs (2026-12-24)"
+    },
+    {
+      "name": "agar agar",
+      "kind": "wave 11 research",
+      "reason": "unpriced in recipes",
+      "status": "done - 14.85 / 9 oz Walmart 3rd-party (only source)"
+    },
+    {
+      "name": "banana leaves",
+      "kind": "wave 11 research",
+      "reason": "unpriced in recipes",
+      "status": "done - 3.00 a pack at 99 Ranch / H Mart per J.A. Reyes (pack size 16 oz assumed)"
+    },
+    {
+      "name": "ube powder",
+      "kind": "wave 11 research",
+      "reason": "unpriced in recipes",
+      "status": "open - not at Ralphs; H Mart search showed ube milk only"
+    },
+    {
+      "name": "cheese powder",
+      "kind": "wave 11 research",
+      "reason": "unpriced in recipes",
+      "status": "wontfix - no standalone cheese powder at Ralphs"
+    },
+    {
+      "name": "chipotle sauce",
+      "kind": "wave 11 research",
+      "reason": "unpriced in recipes",
+      "status": "synonym - map to chipotle in adobo (2.19 each) in next app build"
     }
   ]
 }
