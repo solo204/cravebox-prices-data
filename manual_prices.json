@@ -4195,6 +4195,54 @@
       "store": "Ralphs",
       "date": "2026-12-23",
       "note": "Thai Kitchen Premium Fish Sauce, product page; replaces Red Boat Premium 8.99"
+    },
+    {
+      "name": "hemp seeds",
+      "category": "pantry",
+      "priceUnit": "lb",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 8.89,
+      "sizeText": "8 oz",
+      "store": "Walmart",
+      "date": "2026-12-23",
+      "note": "Manitoba Harvest Hemp Hearts (shelled hemp seeds); Ralphs online shows none; replaces removed Epsom salt match"
+    },
+    {
+      "name": "tapioca starch",
+      "category": "pantry",
+      "priceUnit": "lb",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 1.49,
+      "sizeText": "16 oz",
+      "store": "H Mart",
+      "date": "2026-12-23",
+      "note": "Erawan Tapioca Starch (=tapioca flour); replaces removed pudding match"
+    },
+    {
+      "name": "mochi",
+      "category": "pantry",
+      "priceUnit": "lb",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 3.49,
+      "sizeText": "16 oz",
+      "store": "H Mart",
+      "date": "2026-12-23",
+      "note": "Koda Farms Mochiko Sweet Rice Flour; replaces removed ice cream match"
+    },
+    {
+      "name": "tteokbokki sauce",
+      "category": "condiment",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 2.99,
+      "sizeText": "5.29 oz",
+      "store": "H Mart",
+      "date": "2026-12-23",
+      "note": "CJ Red Pepper Paste for Tteokbokki Sauce; replaces removed rice cake cup match"
     }
   ]
 }
