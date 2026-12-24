@@ -4171,6 +4171,30 @@
       "store": "Ralphs (Simple Truth Organic Whole Ground Flaxseed Meal)",
       "date": "2026-12-22",
       "note": "only flax product at Ralphs (organic line); ground meal, not whole seed; replaces Irish Spring soap match"
+    },
+    {
+      "name": "miso paste",
+      "category": "pantry",
+      "priceUnit": "lb",
+      "recipeCount": null,
+      "currentInFile": "kroger",
+      "priceUsd": 7.49,
+      "sizeText": "13.02 oz",
+      "store": "Ralphs",
+      "date": "2026-12-23",
+      "note": "Marukome Miso Paste, product page; replaces Miso Master Organic Mellow White 15.49/lb"
+    },
+    {
+      "name": "fish sauce",
+      "category": "pantry",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "kroger",
+      "priceUsd": 6.99,
+      "sizeText": "6.76 fl oz",
+      "store": "Ralphs",
+      "date": "2026-12-23",
+      "note": "Thai Kitchen Premium Fish Sauce, product page; replaces Red Boat Premium 8.99"
     }
   ]
 }
