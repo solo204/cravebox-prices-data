@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 12,
+ "version": 13,
  "min_app_version": "0",
  "synonyms": {
   "aceite": "vegetable oil",
@@ -1924,7 +1924,11 @@
   "stuck": "piece",
   "stueck": "piece",
   "pieza": "piece",
-  "piezas": "piece"
+  "piezas": "piece",
+  "fillet": "piece",
+  "fillets": "piece",
+  "filet": "piece",
+  "filets": "piece"
  },
  "each_units": [
   "each",
