@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 8,
+ "version": 9,
  "min_app_version": "0",
  "synonyms": {
   "aceite": "vegetable oil",
@@ -1097,8 +1097,8 @@
   "pineapple tidbits": "canned pineapple",
   "canned pineapple chunks": "canned pineapple",
   "hashbrowns": "hash browns",
-  "hash brown patties": "hash browns",
-  "hash brown patty": "hash browns",
+  "hash brown patties": "hash browns 10ct",
+  "hash brown patty": "hash browns 10ct",
   "rectangular hash brown patties": "hash browns",
   "gherkins": "dill pickles",
   "poppyseeds": "poppy seeds",
@@ -1497,7 +1497,26 @@
   "pieces belt fish": "tilapia",
   "pimentón dulce": "paprika",
   "pimenton dulce": "paprika",
-  "paprika dulce": "paprika"
+  "paprika dulce": "paprika",
+  "hash brown patties frozen": "hash browns 10ct",
+  "frozen hash brown patty": "hash browns 10ct",
+  "frozen rectangular hash brown patties": "hash browns 10ct",
+  "potato hash brown patties": "hash browns 10ct",
+  "shredded hash brown patties": "hash browns 10ct",
+  "laughing cow cheese": "laughing cow",
+  "laughing cow wedges": "laughing cow",
+  "laughing cow cheese wedges": "laughing cow",
+  "light laughing cow cheese wedges": "laughing cow",
+  "laughing cow cheese wedge": "laughing cow",
+  "laughing cow cheese (wedges)": "laughing cow",
+  "mini sweet pepper": "mini sweet peppers",
+  "mini peppers": "mini sweet peppers",
+  "mini pepper": "mini sweet peppers",
+  "sweet mini peppers": "mini sweet peppers",
+  "mini bell peppers": "mini sweet peppers",
+  "soft caramels": "caramel candies",
+  "kraft caramels": "caramel candies",
+  "hash brown": "hash browns 10ct"
  },
  "front_modifiers": [
   "extra-virgin",
@@ -2474,7 +2493,15 @@
   "lasagna noodles": 18,
   "refrigerated biscuits": 8,
   "canned pineapple": 8,
-  "oven ready lasagna noodles": 15
+  "oven ready lasagna noodles": 15,
+  "biscoff cookies": 32,
+  "chipotle in adobo": 14,
+  "vanilla wafers": 80,
+  "caramel candies": 36,
+  "chinese sausage": 7,
+  "mini sweet peppers": 18,
+  "hash browns 10ct": 10,
+  "laughing cow": 8
  },
  "whole_pack_skip_keys": [
   "graham crackers",
@@ -2553,7 +2580,15 @@
   "lasagna noodles",
   "refrigerated biscuits",
   "canned pineapple",
-  "oven ready lasagna noodles"
+  "oven ready lasagna noodles",
+  "biscoff cookies",
+  "chipotle in adobo",
+  "vanilla wafers",
+  "caramel candies",
+  "chinese sausage",
+  "mini sweet peppers",
+  "hash browns 10ct",
+  "laughing cow"
  ],
  "herb_coriander_units": [
   "tsp",

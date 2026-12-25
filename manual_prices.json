@@ -4435,6 +4435,42 @@
       "store": "Target",
       "date": "2026-12-25",
       "note": "Jans Natural Ube Purple Yam Powder, 5 oz (Walmart 9.98). Powder only; separate from the 'ube' bao entry"
+    },
+    {
+      "name": "hash browns 10ct",
+      "category": "frozen",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 3.42,
+      "sizeText": "22.5 oz",
+      "store": "Walmart",
+      "date": "2026-12-25",
+      "note": "Great Value Seasoned Shredded Hash Brown Patties, 22.5 oz, 10 count (Kroger brand 3.99). 10 patties per bag; separate from the shredded 'hash browns' entry"
+    },
+    {
+      "name": "laughing cow",
+      "category": "dairy",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 4.79,
+      "sizeText": "5.4 oz",
+      "store": "Kroger (kroger.com)",
+      "date": "2026-12-25",
+      "note": "The Laughing Cow Creamy Original Spreadable Cheese Wedges, 8 ct / 5.4 oz, kroger.com listing 4.79 (page also showed a Buy 1 Get 1 Free promo, so regular price not confirmed; Ralphs 5.49, H-E-B 3.97)"
+    },
+    {
+      "name": "mini sweet peppers",
+      "category": "produce",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 3.99,
+      "sizeText": "16 oz",
+      "store": "Kroger (kroger.com)",
+      "date": "2026-12-25",
+      "note": "Kroger Mini Sweet Peppers, 16 oz bag, regular price (Smith's sale 2.99 from 3.99). 16-20 peppers per bag per user; 18 used"
     }
   ]
 }
