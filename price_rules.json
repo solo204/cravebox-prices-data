@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 4,
+ "version": 5,
  "min_app_version": "0",
  "synonyms": {
   "aceite": "vegetable oil",
@@ -179,7 +179,7 @@
   "pimienta": "black pepper",
   "pimienta negra": "black pepper",
   "pimiento": "bell pepper",
-  "pollo": "whole chicken",
+  "pollo": "chicken thigh",
   "pork neck boneless": "pork shoulder",
   "powdered tamarind soup base": "sinigang mix",
   "puderzucker": "powdered sugar",
@@ -1390,7 +1390,17 @@
   "italian herb mix": "italian seasoning",
   "italian herb paste": "italian seasoning",
   "cream of celery soup": "cream of mushroom soup",
-  "frozen stir fry veggies": "mixed vegetables"
+  "frozen stir fry veggies": "mixed vegetables",
+  "pollo entero": "whole chicken",
+  "un pollo entero": "whole chicken",
+  "pechuga de pollo": "chicken breast",
+  "pechugas de pollo": "chicken breast",
+  "suprema de pollo": "chicken breast",
+  "supremas de pollo": "chicken breast",
+  "caldo de pollo": "chicken broth",
+  "fajitas de pollo": "chicken breast",
+  "pollo cocido": "chicken breast",
+  "alitas de pollo": "chicken wings"
  },
  "front_modifiers": [
   "extra-virgin",
