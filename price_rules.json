@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 11,
+ "version": 12,
  "min_app_version": "0",
  "synonyms": {
   "aceite": "vegetable oil",
@@ -1576,7 +1576,15 @@
   "ají": "chili pepper",
   "aji": "chili pepper",
   "recipe ají": "chili pepper",
-  "recipe aji": "chili pepper"
+  "recipe aji": "chili pepper",
+  "white fish fillets": "tilapia",
+  "white fleshed fish fillets": "tilapia",
+  "yellowtail fillets": "tilapia",
+  "firm white fish fillets": "tilapia",
+  "skinless white fish fillets": "tilapia",
+  "white fish filets": "tilapia",
+  "tilapia fillets": "tilapia",
+  "tilapia filets": "tilapia"
  },
  "front_modifiers": [
   "extra-virgin",
@@ -2670,5 +2678,16 @@
   "unpriced_line_usd": 1.0,
   "generic_density_g_per_cup": 140.0,
   "slices_per_loaf": 20.0
+ },
+ "fillet_lb_per_each": {
+  "tilapia": 0.3,
+  "catfish": 0.33,
+  "cod": 0.35,
+  "flounder": 0.25,
+  "halibut": 0.35,
+  "mahi mahi": 0.3,
+  "trout": 0.375,
+  "sea bass": 0.33,
+  "salmon": 0.4
  }
 }

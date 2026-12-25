@@ -34,6 +34,11 @@ class MutationTests(unittest.TestCase):
     def test_empty_synonyms(self):
         self.assertTrue(broken(lambda r: r.update(synonyms={})))
 
+    def test_fillet_weights_optional_but_checked(self):
+        self.assertEqual(broken(lambda r: r.pop("fillet_lb_per_each", None)), [])
+        self.assertTrue(broken(lambda r: r.update(fillet_lb_per_each={"cod": 0})))
+        self.assertTrue(broken(lambda r: r.update(fillet_lb_per_each={})))
+
     def test_zero_and_negative_numbers(self):
         self.assertTrue(broken(lambda r: r["weight_units_to_g"].update(g=0)))
         self.assertTrue(broken(lambda r: r["cups_per_container"].update(can=-1)))

@@ -89,6 +89,14 @@ def validate(rules, prices):
         bad = [a for a, v in m.items() if not _num_ok(v)]
         if bad:
             errs.append(f"{k}: non-positive or non-numeric values for {bad[:5]}")
+    fw = rules.get("fillet_lb_per_each")   # optional: weight of one fillet, used for lines that say fillet/portion
+    if fw is not None:
+        if not isinstance(fw, dict) or not fw:
+            errs.append("fillet_lb_per_each: must be a non-empty object when present")
+        else:
+            bad = [a for a, v in fw.items() if not _num_ok(v)]
+            if bad:
+                errs.append(f"fillet_lb_per_each: non-positive or non-numeric values for {bad[:5]}")
     upp = rules.get("units_per_package")
     if isinstance(upp, dict):
         bad = [a for a, v in upp.items() if _num_ok(v) and v != int(v)]
