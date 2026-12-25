@@ -15432,5 +15432,24 @@
     "productName": "fennel",
     "sizeText": "1 lb",
     "store": "user-reported (J.A. Reyes)"
+  },
+  {
+    "id": "fish-cake-us",
+    "name": "fish cake",
+    "category": "seafood",
+    "countryCode": "US",
+    "city": null,
+    "densityGPerCup": null,
+    "priceUsd": 3.99,
+    "priceUnit": "each",
+    "source": "manual",
+    "updatedAt": 1798156800000,
+    "lastGoodPriceUsd": 3.99,
+    "confidence": "medium",
+    "packageGrams": 420,
+    "packageCount": null,
+    "productName": "fish cake",
+    "sizeText": "14.8 oz (420g)",
+    "store": "H Mart"
   }
 ]

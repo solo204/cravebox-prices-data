@@ -4351,6 +4351,18 @@
       "store": "user-reported (J.A. Reyes)",
       "date": "2026-12-24",
       "note": "fresh fennel bulb; user range 2.49-4.29 per bulb or 2.99-4.99 per lb; low end per lb used (cheapest standard)"
+    },
+    {
+      "name": "fish cake",
+      "category": "seafood",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 3.99,
+      "sizeText": "14.8 oz (420g)",
+      "store": "H Mart",
+      "date": "2026-12-25",
+      "note": "Choripdong Busan Fish Cake, refrigerated, regular price (weekly sale was 3.49); smallest standard Korean fish cake pack that matches Busan-style recipes"
     }
   ]
 }
