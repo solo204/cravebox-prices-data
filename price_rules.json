@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 7,
+ "version": 8,
  "min_app_version": "0",
  "synonyms": {
   "aceite": "vegetable oil",
@@ -1470,7 +1470,34 @@
   "chicken stock/broth": "chicken broth",
   "chicken broth/stock": "chicken broth",
   "chicken stock or broth": "chicken broth",
-  "chicken broth or stock": "chicken broth"
+  "chicken broth or stock": "chicken broth",
+  "chipotle peppers": "chipotle in adobo",
+  "chipotle pepper": "chipotle in adobo",
+  "chipotle chiles": "chipotle in adobo",
+  "chipotle chilies": "chipotle in adobo",
+  "chipotle chile": "chipotle in adobo",
+  "chipotle chili": "chipotle in adobo",
+  "chipotles": "chipotle in adobo",
+  "chipotle chili peppers": "chipotle in adobo",
+  "dried chipotle peppers": "chipotle in adobo",
+  "chicken legs": "chicken drumstick",
+  "chicken leg": "chicken drumstick",
+  "whole chicken legs": "chicken drumstick",
+  "chicken legs skin on": "chicken drumstick",
+  "chicken legs, skin on": "chicken drumstick",
+  "lamb loin chops": "lamb chop",
+  "lamb loin chop": "lamb chop",
+  "lamb chops": "lamb chop",
+  "lamb rib chops": "lamb chop",
+  "lamb loin chops lamb loin chops": "lamb chop",
+  "belt fish": "tilapia",
+  "fish steaks": "tilapia",
+  "fish steak": "tilapia",
+  "white fish steaks": "tilapia",
+  "pieces belt fish": "tilapia",
+  "pimentón dulce": "paprika",
+  "pimenton dulce": "paprika",
+  "paprika dulce": "paprika"
  },
  "front_modifiers": [
   "extra-virgin",
@@ -1787,7 +1814,15 @@
   "bowl": 1.5,
   "bowls": 1.5,
   "glass": 1.0,
-  "glasses": 1.0
+  "glasses": 1.0,
+  "cda": 0.0625,
+  "cdas": 0.0625,
+  "cdita": 0.020833333333333332,
+  "cditas": 0.020833333333333332,
+  "cdta": 0.020833333333333332,
+  "cdtas": 0.020833333333333332,
+  "spoon": 0.0625,
+  "spoons": 0.0625
  },
  "unit_aliases": {
   "diente": "clove",
@@ -1952,7 +1987,8 @@
   "grapefruit": 0.6,
   "cream cheese": 0.5,
   "cauliflower": 2.0,
-  "sausage": 0.25
+  "sausage": 0.25,
+  "lamb chop": 0.25
  },
  "typical_each_grams": {
   "avocado": 170.0,
