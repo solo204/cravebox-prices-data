@@ -15451,5 +15451,24 @@
     "productName": "fish cake",
     "sizeText": "14.8 oz (420g)",
     "store": "H Mart"
+  },
+  {
+    "id": "coin-broth-tablet-us",
+    "name": "coin broth tablet",
+    "category": "pantry",
+    "countryCode": "US",
+    "city": null,
+    "densityGPerCup": null,
+    "priceUsd": 9.99,
+    "priceUnit": "each",
+    "source": "manual",
+    "updatedAt": 1798156800000,
+    "lastGoodPriceUsd": 9.99,
+    "confidence": "medium",
+    "packageGrams": 100,
+    "packageCount": null,
+    "productName": "coin broth tablet",
+    "sizeText": "3.52 oz (100g)",
+    "store": "H Mart"
   }
 ]

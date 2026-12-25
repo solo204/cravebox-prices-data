@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 1,
+ "version": 2,
  "min_app_version": "0",
  "synonyms": {
   "aceite": "vegetable oil",
@@ -1290,7 +1290,54 @@
   "korean fish cakes": "fish cake",
   "korean fish cake": "fish cake",
   "eomuk": "fish cake",
-  "odeng": "fish cake"
+  "odeng": "fish cake",
+  "anchovy broth tablet": "coin broth tablet",
+  "anchovy broth tablets": "coin broth tablet",
+  "tablet anchovy broth tablet": "coin broth tablet",
+  "anchovy stock tablet": "coin broth tablet",
+  "anchovy stock tablets": "coin broth tablet",
+  "anchovy stock coins": "coin broth tablet",
+  "anchovy stock coin": "coin broth tablet",
+  "coin broth": "coin broth tablet",
+  "coin broth tablets": "coin broth tablet",
+  "tomatoes": "tomato",
+  "mushrooms": "mushroom",
+  "ladyfinger biscuits": "ladyfingers",
+  "medium tomatoes": "tomato",
+  "small tomatoes": "tomato",
+  "large tomatoes": "tomato",
+  "plum tomatoes": "tomato",
+  "ripe tomatoes": "tomato",
+  "ripe medium tomatoes": "tomato",
+  "firm tomatoes": "tomato",
+  "vine tomatoes": "tomato",
+  "baby bella mushrooms": "mushroom",
+  "baby bella mushroom": "mushroom",
+  "fresh mushrooms": "mushroom",
+  "brown mushrooms": "mushroom",
+  "large mushrooms": "mushroom",
+  "mixed mushrooms": "mushroom",
+  "fresh white or brown mushrooms": "mushroom",
+  "white button mushrooms": "mushroom",
+  "orange bell peppers": "bell pepper",
+  "sweet red bell peppers": "bell pepper",
+  "red and green bell peppers": "bell pepper",
+  "mixed bell peppers": "bell pepper",
+  "yellow bell peppers": "bell pepper",
+  "green bell peppers": "bell pepper",
+  "red bell peppers": "bell pepper",
+  "orange bell pepper": "bell pepper",
+  "yellow bell pepper": "bell pepper",
+  "habanero peppers": "chili pepper",
+  "habanero red peppers": "chili pepper",
+  "fresno peppers": "chili pepper",
+  "red fresno peppers": "chili pepper",
+  "hot long green peppers": "chili pepper",
+  "hot peppers": "chili pepper",
+  "lasagna sheet": "lasagna noodles",
+  "lasagne sheets": "lasagna noodles",
+  "uncooked lasagna noodles": "lasagna noodles",
+  "uncooked dry lasagna noodles": "lasagna noodles"
  },
  "front_modifiers": [
   "extra-virgin",
@@ -1476,7 +1523,11 @@
   "filling",
   "fillings",
   "cake",
-  "cakes"
+  "cakes",
+  "tablet",
+  "tablets",
+  "coin",
+  "coins"
  ],
  "meat_part_words": [
   "thigh",
@@ -1658,7 +1709,11 @@
   "rack",
   "racks",
   "ear",
-  "ears"
+  "ears",
+  "tablet",
+  "tablets",
+  "coin",
+  "coins"
  ],
  "default_weight_lb_per_each": {
   "whole chicken": 4.0,
@@ -2244,7 +2299,9 @@
   "thai chili": 20,
   "tofu skin": 10,
   "earl grey tea": 20,
-  "fish cake": 5
+  "fish cake": 5,
+  "coin broth tablet": 25,
+  "lasagna noodles": 18
  },
  "whole_pack_skip_keys": [
   "graham crackers",
@@ -2256,7 +2313,8 @@
   "thai chili",
   "tofu skin",
   "earl grey tea",
-  "fish cake"
+  "fish cake",
+  "coin broth tablet"
  ],
  "herb_coriander_units": [
   "tsp",

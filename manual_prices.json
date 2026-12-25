@@ -4363,6 +4363,18 @@
       "store": "H Mart",
       "date": "2026-12-25",
       "note": "Choripdong Busan Fish Cake, refrigerated, regular price (weekly sale was 3.49); smallest standard Korean fish cake pack that matches Busan-style recipes"
+    },
+    {
+      "name": "coin broth tablet",
+      "category": "pantry",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 9.99,
+      "sizeText": "3.52 oz (100g)",
+      "store": "H Mart",
+      "date": "2026-12-25",
+      "note": "Chung Jung One Ofood Coin Broth (Anchovy), 25 coins x 0.14 oz per pack (label), shelf price 9.99. Name avoids the words 'anchovy broth' so liquid anchovy broth keeps pricing as chicken broth; recipes saying 'anchovy broth tablet' map here via a synonym"
     }
   ]
 }
