@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 10,
+ "version": 11,
  "min_app_version": "0",
  "synonyms": {
   "aceite": "vegetable oil",
@@ -1901,7 +1901,8 @@
   "cdta": 0.020833333333333332,
   "cdtas": 0.020833333333333332,
   "spoon": 0.0625,
-  "spoons": 0.0625
+  "spoons": 0.0625,
+  "teaglass": 0.45
  },
  "unit_aliases": {
   "diente": "clove",
