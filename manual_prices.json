@@ -4387,6 +4387,54 @@
       "store": "Kroger (kroger.com)",
       "date": "2026-12-25",
       "note": "Kroger Sweet Iced Tea, 1 gallon, regular price per kroger.com product page (Marianos listing $2.79; Walmart Great Value gallon $3.27). Store-brand ready-to-drink; 1 gallon = 16 cups. Used for brewed-tea lines (sweet tea brine, black/jasmine/butterfly pea tea by the cup)"
+    },
+    {
+      "name": "oven ready lasagna noodles",
+      "category": "pantry",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 2.47,
+      "sizeText": "9 oz",
+      "store": "Walmart",
+      "date": "2026-12-25",
+      "note": "Barilla Oven-Ready Lasagne, 9 oz box, regular shelf price (H-E-B $2.47, Target $2.69, Kroger $3.59 via Shipt). About 15 sheets per box"
+    },
+    {
+      "name": "cranberry sauce",
+      "category": "pantry",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 2.29,
+      "sizeText": "14 oz",
+      "store": "Kroger (kroger.com)",
+      "date": "2026-12-25",
+      "note": "Kroger Canned Jellied Cranberry Sauce, 14 oz, regular price (kroger.com showed 1.99 on sale, was 2.29; Ralphs search listing 2.49)"
+    },
+    {
+      "name": "steak sauce",
+      "category": "pantry",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 3.98,
+      "sizeText": "5 oz",
+      "store": "Walmart",
+      "date": "2026-12-25",
+      "note": "A.1. Original Steak Sauce, 5 oz (H-E-B 3.98, Brookshire's 4.29). No store-brand 5 oz found; used for A1 / steak sauce lines"
+    },
+    {
+      "name": "ube powder",
+      "category": "pantry",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 9.95,
+      "sizeText": "5 oz",
+      "store": "Target",
+      "date": "2026-12-25",
+      "note": "Jans Natural Ube Purple Yam Powder, 5 oz (Walmart 9.98). Powder only; separate from the 'ube' bao entry"
     }
   ]
 }
