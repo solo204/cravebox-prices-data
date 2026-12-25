@@ -4471,6 +4471,126 @@
       "store": "Kroger (kroger.com)",
       "date": "2026-12-25",
       "note": "Kroger Mini Sweet Peppers, 16 oz bag, regular price (Smith's sale 2.99 from 3.99). 16-20 peppers per bag per user; 18 used"
+    },
+    {
+      "name": "string cheese",
+      "category": "dairy",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 3.39,
+      "sizeText": "12 oz",
+      "store": "Kroger (kroger.com)",
+      "date": "2026-12-25",
+      "note": "Kroger Mozzarella String Cheese, 12 ct x 1 oz, kroger.com (food4less 3.49). 12 sticks per pack"
+    },
+    {
+      "name": "dried mango",
+      "category": "pantry",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 13.99,
+      "sizeText": "16 oz",
+      "store": "Kroger (kroger.com)",
+      "date": "2026-12-25",
+      "note": "Kroger Dried Mango, 16 oz, regular price (12.99 on sale); smallest non-organic size found"
+    },
+    {
+      "name": "ground coffee",
+      "category": "beverages",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 4.79,
+      "sizeText": "11.5 oz",
+      "store": "Kroger (kroger.com)",
+      "date": "2026-12-25",
+      "note": "Kroger Breakfast Blend Mild Roast Ground Coffee, 11.5 oz canister"
+    },
+    {
+      "name": "sofrito",
+      "category": "pantry",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 10.58,
+      "sizeText": "12 oz",
+      "store": "Walmart",
+      "date": "2026-12-25",
+      "note": "Goya Sofrito Tomato Cooking Base, 12 oz jar, Walmart category page (listings 8.85-14.00; no Kroger price found)"
+    },
+    {
+      "name": "aji amarillo paste",
+      "category": "pantry",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 9.88,
+      "sizeText": "8 oz",
+      "store": "Walmart",
+      "date": "2026-12-25",
+      "note": "Goya Yellow Hot Pepper Paste (aji amarillo), 8 oz jar, Walmart"
+    },
+    {
+      "name": "gingersnap cookies",
+      "category": "pantry",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 2.47,
+      "sizeText": "16 oz",
+      "store": "Walmart",
+      "date": "2026-12-25",
+      "note": "Great Value Ginger Snaps, 16 oz, Walmart (Kroger brand 12 oz 2.99; Nabisco 16 oz ~7). Count 64 per box is label arithmetic from Nabisco Ginger Snaps (16 servings x 4 cookies); no printed count found"
+    },
+    {
+      "name": "peanut butter chips",
+      "category": "pantry",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 4.67,
+      "sizeText": "10 oz",
+      "store": "Walmart",
+      "date": "2026-12-25",
+      "note": "Reese's Peanut Butter Baking Chips, 10 oz bag, Walmart (Kroger 4.99); no store brand found"
+    },
+    {
+      "name": "spring mix",
+      "category": "produce",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 2.99,
+      "sizeText": "5 oz",
+      "store": "Kroger (kroger.com)",
+      "date": "2026-12-25",
+      "note": "Kroger Baby Spring Mix, 5 oz clamshell (10 oz is 4.99)"
+    },
+    {
+      "name": "nacho cheese sauce",
+      "category": "pantry",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 3.38,
+      "sizeText": "15 oz",
+      "store": "Walmart",
+      "date": "2026-12-25",
+      "note": "Ricos Gourmet Nacho Cheddar Cheese Sauce, 15 oz can, Walmart; Kroger listing showed no price"
+    },
+    {
+      "name": "pickled jalapenos",
+      "category": "pantry",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 2.39,
+      "sizeText": "12 oz",
+      "store": "Kroger (kroger.com)",
+      "date": "2026-12-25",
+      "note": "Kroger Sliced Jalapeno Peppers, 12 oz jar (Fry's 2.19). About 8-10 peppers per jar per user"
     }
   ]
 }
