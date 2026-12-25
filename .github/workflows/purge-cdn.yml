@@ -3,7 +3,7 @@ name: Purge jsDelivr cache
 on:
   push:
     branches: [main]
-    paths: [prices_us.json]
+    paths: [prices_us.json, price_rules.json]
 
 jobs:
   purge:
@@ -11,3 +11,5 @@ jobs:
     steps:
       - name: Purge jsDelivr cache for prices_us.json
         run: curl -fsS "https://purge.jsdelivr.net/gh/solo204/cravebox-prices-data@main/prices_us.json"
+      - name: Purge jsDelivr cache for price_rules.json
+        run: curl -fsS "https://purge.jsdelivr.net/gh/solo204/cravebox-prices-data@main/price_rules.json"
