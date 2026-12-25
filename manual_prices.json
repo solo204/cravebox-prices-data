@@ -4375,6 +4375,18 @@
       "store": "H Mart",
       "date": "2026-12-25",
       "note": "Chung Jung One Ofood Coin Broth (Anchovy), 25 coins x 0.14 oz per pack (label), shelf price 9.99. Name avoids the words 'anchovy broth' so liquid anchovy broth keeps pricing as chicken broth; recipes saying 'anchovy broth tablet' map here via a synonym"
+    },
+    {
+      "name": "sweet tea",
+      "category": "beverages",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 3.29,
+      "sizeText": "1 gal (128 fl oz)",
+      "store": "Kroger (kroger.com)",
+      "date": "2026-12-25",
+      "note": "Kroger Sweet Iced Tea, 1 gallon, regular price per kroger.com product page (Marianos listing $2.79; Walmart Great Value gallon $3.27). Store-brand ready-to-drink; 1 gallon = 16 cups. Used for brewed-tea lines (sweet tea brine, black/jasmine/butterfly pea tea by the cup)"
     }
   ]
 }

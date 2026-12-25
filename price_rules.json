@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 5,
+ "version": 6,
  "min_app_version": "0",
  "synonyms": {
   "aceite": "vegetable oil",
@@ -1400,7 +1400,17 @@
   "caldo de pollo": "chicken broth",
   "fajitas de pollo": "chicken breast",
   "pollo cocido": "chicken breast",
-  "alitas de pollo": "chicken wings"
+  "alitas de pollo": "chicken wings",
+  "store-bought or homemade sweet tea": "sweet tea",
+  "strong black tea": "sweet tea",
+  "brewed tea": "sweet tea",
+  "jasmine tea": "sweet tea",
+  "butterfly pea tea": "sweet tea",
+  "chilled butterfly pea tea": "sweet tea",
+  "brewed black tea": "sweet tea",
+  "chilled sweet tea": "sweet tea",
+  "iced tea": "sweet tea",
+  "sweet tea": "sweet tea"
  },
  "front_modifiers": [
   "extra-virgin",
@@ -2288,7 +2298,8 @@
   "togarashi": 0.25,
   "rotisserie chicken": 6.0,
   "mango": 2.0,
-  "roasted red peppers": 1.5
+  "roasted red peppers": 1.5,
+  "sweet tea": 16
  },
  "units_per_package": {
   "lemongrass": 4,

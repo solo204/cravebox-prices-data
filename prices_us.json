@@ -15470,5 +15470,24 @@
     "productName": "coin broth tablet",
     "sizeText": "3.52 oz (100g)",
     "store": "H Mart"
+  },
+  {
+    "id": "sweet-tea-us",
+    "name": "sweet tea",
+    "category": "beverages",
+    "countryCode": "US",
+    "city": null,
+    "densityGPerCup": null,
+    "priceUsd": 3.29,
+    "priceUnit": "each",
+    "source": "manual",
+    "updatedAt": 1798156800000,
+    "lastGoodPriceUsd": 3.29,
+    "confidence": "medium",
+    "packageGrams": 3785,
+    "packageCount": null,
+    "productName": "sweet tea",
+    "sizeText": "1 gal (128 fl oz)",
+    "store": "Kroger (kroger.com)"
   }
 ]
