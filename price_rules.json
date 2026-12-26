@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 16,
+ "version": 17,
  "min_app_version": "0",
  "synonyms": {
   "aceite": "vegetable oil",
@@ -1599,7 +1599,12 @@
   "spring onion whites": "green onion",
   "scallion whites": "green onion",
   "green onion whites": "green onion",
-  "white of green onions": "green onion"
+  "white of green onions": "green onion",
+  "coarsely ground pepper": "black pepper",
+  "freshly ground pepper": "black pepper",
+  "fresh ground pepper": "black pepper",
+  "freshly cracked pepper": "black pepper",
+  "coarse ground pepper": "black pepper"
  },
  "front_modifiers": [
   "extra-virgin",
