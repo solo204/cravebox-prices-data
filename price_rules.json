@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 14,
+ "version": 15,
  "min_app_version": "0",
  "synonyms": {
   "aceite": "vegetable oil",
@@ -1584,7 +1584,13 @@
   "skinless white fish fillets": "tilapia",
   "white fish filets": "tilapia",
   "tilapia fillets": "tilapia",
-  "tilapia filets": "tilapia"
+  "tilapia filets": "tilapia",
+  "bird's eye chili": "chili pepper",
+  "bird’s eye chili": "chili pepper",
+  "chilies bird's eye chili": "chili pepper",
+  "small dried red chili": "chili pepper",
+  "chile serrano": "jalapeno",
+  "serrano chile": "jalapeno"
  },
  "front_modifiers": [
   "extra-virgin",
@@ -1910,7 +1916,11 @@
   "cdtas": 0.020833333333333332,
   "spoon": 0.0625,
   "spoons": 0.0625,
-  "teaglass": 0.45
+  "teaglass": 0.45,
+  "litre": 4.2268,
+  "litres": 4.2268,
+  "gal": 16.0,
+  "gals": 16.0
  },
  "unit_aliases": {
   "diente": "clove",
@@ -1928,7 +1938,24 @@
   "fillet": "piece",
   "fillets": "piece",
   "filet": "piece",
-  "filets": "piece"
+  "filets": "piece",
+  "ib": "lb",
+  "ibs": "lbs",
+  "ts": "tsp",
+  "cta": "tsp",
+  "xícara": "cup",
+  "xícaras": "cup",
+  "xicara": "cup",
+  "xicaras": "cup",
+  "adet": "piece",
+  "spoonful": "tbsp",
+  "spoonfuls": "tbsp",
+  "shake": "pinch",
+  "shakes": "pinch",
+  "pizca": "pinch",
+  "pizcas": "pinch",
+  "chorrito": "dash",
+  "drizzle": "tsp"
  },
  "each_units": [
   "each",
@@ -2080,7 +2107,29 @@
   "cream cheese": 0.5,
   "cauliflower": 2.0,
   "sausage": 0.25,
-  "lamb chop": 0.25
+  "lamb chop": 0.25,
+  "pear": 0.4,
+  "peach": 0.35,
+  "nectarine": 0.35,
+  "plantain": 0.55,
+  "daikon": 1.0,
+  "tomatillos": 0.1,
+  "guava": 0.25,
+  "cherry": 0.02,
+  "dates": 0.05,
+  "sun-dried tomatoes": 0.01,
+  "lobster": 0.3,
+  "chorizo": 0.35,
+  "broccoli crowns": 0.5,
+  "fennel": 0.75,
+  "pecans": 0.0022,
+  "cashews": 0.0033,
+  "allspice": 0.0004,
+  "cardamom": 0.0007,
+  "rosemary": 0.004,
+  "spaghetti squash": 3.0,
+  "pork loin": 3.0,
+  "duck": 5.0
  },
  "typical_each_grams": {
   "avocado": 170.0,
