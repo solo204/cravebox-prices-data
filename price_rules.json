@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 19,
+ "version": 20,
  "min_app_version": "0",
  "synonyms": {
   "aceite": "vegetable oil",
@@ -1012,7 +1012,7 @@
   "sdm gula halus": "powdered sugar",
   "egg yolk for brushing": "egg yolk",
   "yemas": "egg yolk",
-  "gema": "egg yolk",
+  "gema": "eggs",
   "sage leaves for garnish": "sage",
   "parmesan cheese for garnish": "parmesan cheese",
   "queso parmesano": "parmesan",
@@ -1054,7 +1054,7 @@
   "espimentón": "smoked paprika",
   "pasas": "raisins",
   "pasas de uva": "raisins",
-  "vinagre blanco": "white vinegar",
+  "vinagre blanco": "vinegar",
   "cacao en polvo": "cocoa powder",
   "espaguetis": "spaghetti",
   "albahacas": "basil",
@@ -1236,7 +1236,7 @@
   "soybean paste": "red miso paste",
   "fermented soybean paste": "red miso paste",
   "doenjang": "red miso paste",
-  "chicken breast mince": "chicken mince",
+  "chicken breast mince": "ground chicken",
   "pork chunks": "pork shoulder",
   "lbs pork shoulder or loin": "pork shoulder",
   "dark chocolate chunks": "chocolate chips",
@@ -1366,7 +1366,7 @@
   "lean pork meat": "ground pork",
   "pork back ribs": "pork ribs",
   "pork roast": "pork shoulder",
-  "safflower": "canola oil",
+  "safflower": "vegetable oil",
   "safflower oil": "canola oil",
   "agar-agar powder": "agar agar",
   "pineapple slices": "canned pineapple",
@@ -1627,7 +1627,31 @@
   "cannelloni pasta shells": "cannelloni",
   "pretzel stick": "pretzel sticks",
   "sticks pretzel sticks": "pretzel sticks",
-  "pretzel rods": "pretzel sticks"
+  "pretzel rods": "pretzel sticks",
+  "chinese five-spice": "five spice powder",
+  "five-spice": "five spice powder",
+  "bicarbonato de sodio": "baking soda",
+  "bicarbonato": "baking soda",
+  "ovo": "eggs",
+  "ovos": "eggs",
+  "gemas": "eggs",
+  "yeast powder": "active dry yeast",
+  "fermento biológico": "active dry yeast",
+  "pacote fermento biológico": "active dry yeast",
+  "crackers ritz crackers or similar": "ritz crackers",
+  "tocineta ahumada": "bacon",
+  "beef bone soup": "beef broth",
+  "pita bread wrap": "pita bread",
+  "fresh mango cubes": "mango",
+  "fresh dill or mint leaves": "dill",
+  "few mint leaves": "mint",
+  "cilantro leaves and tender stems": "cilantro",
+  "açúcar": "sugar",
+  "chicken boneless thighs with fat": "chicken thigh",
+  "tanigue": "tilapia",
+  "tanigue or any saltwater fish": "tilapia",
+  "turkey": "whole turkey",
+  "whole turkey": "whole turkey"
  },
  "front_modifiers": [
   "extra-virgin",
@@ -2186,7 +2210,8 @@
   "canned corn": 432,
   "sticky rice": 907,
   "coconut water": 1000,
-  "ginger ale": 2000
+  "ginger ale": 2000,
+  "rotisserie chicken": 454
  },
  "density_by_keyword": [
   [
@@ -2683,7 +2708,8 @@
   "ferrero rocher": 16,
   "jumbo pasta shells": 35,
   "cannelloni": 24,
-  "pretzel sticks": 588
+  "pretzel sticks": 588,
+  "cooking spray": 470
  },
  "whole_pack_skip_keys": [
   "graham crackers",
@@ -2778,7 +2804,8 @@
   "tater tots",
   "ferrero rocher",
   "jumbo pasta shells",
-  "pretzel sticks"
+  "pretzel sticks",
+  "cooking spray"
  ],
  "herb_coriander_units": [
   "tsp",

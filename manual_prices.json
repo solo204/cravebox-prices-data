@@ -4675,6 +4675,18 @@
       "store": "Kroger (kroger.com)",
       "date": "2026-12-25",
       "note": "Kroger Pretzel Sticks 15 oz, regular 2.50 (sale 1.99). About 588 sticks per bag = label arithmetic: 42 pretzels per 30 g serving x 14 servings"
+    },
+    {
+      "name": "whole turkey",
+      "category": "protein",
+      "priceUnit": "lb",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 11.64,
+      "sizeText": "12 lb",
+      "store": "Walmart",
+      "date": "2026-12-25",
+      "note": "Butterball frozen whole turkey 10-16 lb, Walmart 0.97/lb (price here = 12 lb x 0.97) (Shady Brook 0.84/lb; Kroger store brand promo 0.58/lb with coupon; USDA 2026 frozen hen average 1.77/lb). Holiday-season price, likely higher off-season"
     }
   ]
 }

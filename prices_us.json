@@ -15945,5 +15945,24 @@
     "productName": "pretzel sticks",
     "sizeText": "15 oz",
     "store": "Kroger (kroger.com)"
+  },
+  {
+    "id": "whole-turkey-us",
+    "name": "whole turkey",
+    "category": "protein",
+    "countryCode": "US",
+    "city": null,
+    "densityGPerCup": null,
+    "priceUsd": 0.97,
+    "priceUnit": "lb",
+    "source": "manual",
+    "updatedAt": 1798156800000,
+    "lastGoodPriceUsd": 0.97,
+    "confidence": "medium",
+    "packageGrams": 5443,
+    "packageCount": null,
+    "productName": "whole turkey",
+    "sizeText": "12 lb",
+    "store": "Walmart"
   }
 ]
