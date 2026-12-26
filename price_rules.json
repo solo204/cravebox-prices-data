@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 21,
+ "version": 22,
  "min_app_version": "0",
  "synonyms": {
   "aceite": "vegetable oil",
@@ -2740,7 +2740,9 @@
   "jumbo pasta shells": 35,
   "cannelloni": 24,
   "pretzel sticks": 588,
-  "cooking spray": 470
+  "cooking spray": 470,
+  "lager beer": 6,
+  "annatto": 1000
  },
  "whole_pack_skip_keys": [
   "graham crackers",
@@ -2836,7 +2838,8 @@
   "ferrero rocher",
   "jumbo pasta shells",
   "pretzel sticks",
-  "cooking spray"
+  "cooking spray",
+  "annatto"
  ],
  "herb_coriander_units": [
   "tsp",
