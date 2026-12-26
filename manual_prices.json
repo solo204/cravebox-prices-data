@@ -4591,6 +4591,18 @@
       "store": "Kroger (kroger.com)",
       "date": "2026-12-25",
       "note": "Kroger Sliced Jalapeno Peppers, 12 oz jar (Fry's 2.19). About 8-10 peppers per jar per user"
+    },
+    {
+      "name": "liquid egg whites",
+      "category": "dairy",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 4.87,
+      "sizeText": "32 oz",
+      "store": "Walmart",
+      "date": "2026-12-25",
+      "note": "Great Value 100% Liquid Egg Whites, 32 oz carton, Walmart $4.87 (Bob Evans 5.87, Target Good & Gather 6.59)"
     }
   ]
 }

@@ -15812,5 +15812,24 @@
     "productName": "pickled jalapenos",
     "sizeText": "12 oz",
     "store": "Kroger (kroger.com)"
+  },
+  {
+    "id": "liquid-egg-whites-us",
+    "name": "liquid egg whites",
+    "category": "dairy",
+    "countryCode": "US",
+    "city": null,
+    "densityGPerCup": null,
+    "priceUsd": 4.87,
+    "priceUnit": "each",
+    "source": "manual",
+    "updatedAt": 1798156800000,
+    "lastGoodPriceUsd": 4.87,
+    "confidence": "medium",
+    "packageGrams": 907,
+    "packageCount": null,
+    "productName": "liquid egg whites",
+    "sizeText": "32 oz",
+    "store": "Walmart"
   }
 ]

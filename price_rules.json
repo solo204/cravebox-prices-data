@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 15,
+ "version": 16,
  "min_app_version": "0",
  "synonyms": {
   "aceite": "vegetable oil",
@@ -1590,7 +1590,16 @@
   "chilies bird's eye chili": "chili pepper",
   "small dried red chili": "chili pepper",
   "chile serrano": "jalapeno",
-  "serrano chile": "jalapeno"
+  "serrano chile": "jalapeno",
+  "almendras peladas y tostadas": "almonds",
+  "almendras peladas": "almonds",
+  "egg whites liquid": "liquid egg whites",
+  "carton egg whites": "liquid egg whites",
+  "carton liquid egg whites": "liquid egg whites",
+  "spring onion whites": "green onion",
+  "scallion whites": "green onion",
+  "green onion whites": "green onion",
+  "white of green onions": "green onion"
  },
  "front_modifiers": [
   "extra-virgin",
@@ -1955,7 +1964,9 @@
   "pizca": "pinch",
   "pizcas": "pinch",
   "chorrito": "dash",
-  "drizzle": "tsp"
+  "drizzle": "tsp",
+  "gr": "g",
+  "grs": "g"
  },
  "each_units": [
   "each",
@@ -2413,6 +2424,10 @@
   [
    "butter",
    227.0
+  ],
+  [
+   "egg white",
+   243.0
   ]
  ],
  "cups_per_container": {
@@ -2630,7 +2645,9 @@
   "laughing cow": 8,
   "string cheese": 12,
   "pickled jalapenos": 9,
-  "gingersnap cookies": 64
+  "gingersnap cookies": 64,
+  "ritz crackers": 120,
+  "tater tots": 240
  },
  "whole_pack_skip_keys": [
   "graham crackers",
@@ -2720,7 +2737,9 @@
   "laughing cow",
   "string cheese",
   "pickled jalapenos",
-  "gingersnap cookies"
+  "gingersnap cookies",
+  "ritz crackers",
+  "tater tots"
  ],
  "herb_coriander_units": [
   "tsp",
