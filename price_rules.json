@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 18,
+ "version": 19,
  "min_app_version": "0",
  "synonyms": {
   "aceite": "vegetable oil",
@@ -1112,7 +1112,7 @@
   "mixed veggies": "mixed vegetables",
   "ziti": "pasta",
   "cavatappi": "pasta",
-  "cannelloni pasta tubes": "pasta",
+  "cannelloni pasta tubes": "cannelloni",
   "shells manicotti": "pasta",
   "pasta of choice": "pasta",
   "oz pasta of choice": "pasta",
@@ -1620,7 +1620,14 @@
   "psyllium": "psyllium husk",
   "psyllium husk powder": "psyllium husk",
   "cacao nib": "cacao nibs",
-  "raw cacao nibs": "cacao nibs"
+  "raw cacao nibs": "cacao nibs",
+  "cannelloni tubes": "cannelloni",
+  "cannelloni pasta": "cannelloni",
+  "cannelloni shells": "cannelloni",
+  "cannelloni pasta shells": "cannelloni",
+  "pretzel stick": "pretzel sticks",
+  "sticks pretzel sticks": "pretzel sticks",
+  "pretzel rods": "pretzel sticks"
  },
  "front_modifiers": [
   "extra-virgin",
@@ -2674,7 +2681,9 @@
   "ritz crackers": 120,
   "tater tots": 240,
   "ferrero rocher": 16,
-  "jumbo pasta shells": 35
+  "jumbo pasta shells": 35,
+  "cannelloni": 24,
+  "pretzel sticks": 588
  },
  "whole_pack_skip_keys": [
   "graham crackers",
@@ -2768,7 +2777,8 @@
   "ritz crackers",
   "tater tots",
   "ferrero rocher",
-  "jumbo pasta shells"
+  "jumbo pasta shells",
+  "pretzel sticks"
  ],
  "herb_coriander_units": [
   "tsp",
@@ -2782,7 +2792,7 @@
   "max_line_cost_usd": 100.0,
   "unpriced_line_usd": 1.0,
   "generic_density_g_per_cup": 140.0,
-  "slices_per_loaf": 20.0
+  "slices_per_loaf": 22.0
  },
  "fillet_lb_per_each": {
   "tilapia": 0.3,

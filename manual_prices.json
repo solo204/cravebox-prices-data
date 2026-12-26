@@ -4651,6 +4651,30 @@
       "store": "Walmart",
       "date": "2026-12-25",
       "note": "Viva Naturals Organic Cacao Nibs 8 oz, Walmart 13.99 (also seen 9.98); Navitas 16.24, NOW 14.57 at Target. No store-brand option found"
+    },
+    {
+      "name": "cannelloni",
+      "category": "pantry",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 2.48,
+      "sizeText": "8 oz",
+      "store": "Walmart",
+      "date": "2026-12-25",
+      "note": "Price proxy: Barilla Manicotti 8 oz, Walmart 2.48 (no store-brand cannelloni found; DaVinci cannelloni is 5+ per box). Count 24 tubes per 8 oz box from user range 24-30 per standard box"
+    },
+    {
+      "name": "pretzel sticks",
+      "category": "snacks",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 2.5,
+      "sizeText": "15 oz",
+      "store": "Kroger (kroger.com)",
+      "date": "2026-12-25",
+      "note": "Kroger Pretzel Sticks 15 oz, regular 2.50 (sale 1.99). About 588 sticks per bag = label arithmetic: 42 pretzels per 30 g serving x 14 servings"
     }
   ]
 }

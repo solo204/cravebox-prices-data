@@ -15907,5 +15907,43 @@
     "productName": "cacao nibs",
     "sizeText": "8 oz",
     "store": "Walmart"
+  },
+  {
+    "id": "cannelloni-us",
+    "name": "cannelloni",
+    "category": "pantry",
+    "countryCode": "US",
+    "city": null,
+    "densityGPerCup": null,
+    "priceUsd": 2.48,
+    "priceUnit": "each",
+    "source": "manual",
+    "updatedAt": 1798156800000,
+    "lastGoodPriceUsd": 2.48,
+    "confidence": "medium",
+    "packageGrams": 227,
+    "packageCount": null,
+    "productName": "cannelloni",
+    "sizeText": "8 oz",
+    "store": "Walmart"
+  },
+  {
+    "id": "pretzel-sticks-us",
+    "name": "pretzel sticks",
+    "category": "snacks",
+    "countryCode": "US",
+    "city": null,
+    "densityGPerCup": null,
+    "priceUsd": 2.5,
+    "priceUnit": "each",
+    "source": "manual",
+    "updatedAt": 1798156800000,
+    "lastGoodPriceUsd": 2.5,
+    "confidence": "medium",
+    "packageGrams": 425,
+    "packageCount": null,
+    "productName": "pretzel sticks",
+    "sizeText": "15 oz",
+    "store": "Kroger (kroger.com)"
   }
 ]
