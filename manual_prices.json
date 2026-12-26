@@ -4603,6 +4603,54 @@
       "store": "Walmart",
       "date": "2026-12-25",
       "note": "Great Value 100% Liquid Egg Whites, 32 oz carton, Walmart $4.87 (Bob Evans 5.87, Target Good & Gather 6.59)"
+    },
+    {
+      "name": "ferrero rocher",
+      "category": "pantry",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 8.97,
+      "sizeText": "7.2 oz",
+      "store": "H-E-B (heb.com)",
+      "date": "2026-12-25",
+      "note": "Ferrero Rocher Fine Hazelnut Chocolates 16 pc box, 7.2 oz; Target 7 oz 16 ct is 9.99 (holiday boxes). 16 pieces per box printed on the box"
+    },
+    {
+      "name": "jumbo pasta shells",
+      "category": "pantry",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 3.29,
+      "sizeText": "12 oz",
+      "store": "Kroger (kroger.com)",
+      "date": "2026-12-25",
+      "note": "Barilla Jumbo Shells 12 oz, Kroger regular 3.29 (sale 2.99; ShopRite 2.84). About 35 shells per box = label arithmetic: 7 servings x 5 pieces (Stop & Shop listing)"
+    },
+    {
+      "name": "psyllium husk",
+      "category": "pantry",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 10.55,
+      "sizeText": "12 oz",
+      "store": "Walmart",
+      "date": "2026-12-25",
+      "note": "NOW Supplements Psyllium Husk Powder 12 oz, Walmart 10.55 (was 13.42); Swanson organic 11.42. Weakest price in the batch: supplement brands only"
+    },
+    {
+      "name": "cacao nibs",
+      "category": "pantry",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 13.99,
+      "sizeText": "8 oz",
+      "store": "Walmart",
+      "date": "2026-12-25",
+      "note": "Viva Naturals Organic Cacao Nibs 8 oz, Walmart 13.99 (also seen 9.98); Navitas 16.24, NOW 14.57 at Target. No store-brand option found"
     }
   ]
 }

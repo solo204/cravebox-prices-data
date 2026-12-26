@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 17,
+ "version": 18,
  "min_app_version": "0",
  "synonyms": {
   "aceite": "vegetable oil",
@@ -1604,7 +1604,23 @@
   "freshly ground pepper": "black pepper",
   "fresh ground pepper": "black pepper",
   "freshly cracked pepper": "black pepper",
-  "coarse ground pepper": "black pepper"
+  "coarse ground pepper": "black pepper",
+  "ferrero rocher chocolates": "ferrero rocher",
+  "ferrero rocher chocolate": "ferrero rocher",
+  "ferrero rocher candies": "ferrero rocher",
+  "shells jumbo pasta shells": "jumbo pasta shells",
+  "jumbo shells": "jumbo pasta shells",
+  "jumbo shell pasta": "jumbo pasta shells",
+  "jumbo pasta shell": "jumbo pasta shells",
+  "beef topside": "beef top round",
+  "topside beef": "beef top round",
+  "topside": "beef top round",
+  "large sourdough loaf": "sourdough bread",
+  "sourdough loaf": "sourdough bread",
+  "psyllium": "psyllium husk",
+  "psyllium husk powder": "psyllium husk",
+  "cacao nib": "cacao nibs",
+  "raw cacao nibs": "cacao nibs"
  },
  "front_modifiers": [
   "extra-virgin",
@@ -2159,7 +2175,11 @@
   "puff pastry": 490.0,
   "parsley": 60.0,
   "cilantro": 60.0,
-  "wood ear mushroom": 28.0
+  "wood ear mushroom": 28.0,
+  "canned corn": 432,
+  "sticky rice": 907,
+  "coconut water": 1000,
+  "ginger ale": 2000
  },
  "density_by_keyword": [
   [
@@ -2652,7 +2672,9 @@
   "pickled jalapenos": 9,
   "gingersnap cookies": 64,
   "ritz crackers": 120,
-  "tater tots": 240
+  "tater tots": 240,
+  "ferrero rocher": 16,
+  "jumbo pasta shells": 35
  },
  "whole_pack_skip_keys": [
   "graham crackers",
@@ -2744,7 +2766,9 @@
   "pickled jalapenos",
   "gingersnap cookies",
   "ritz crackers",
-  "tater tots"
+  "tater tots",
+  "ferrero rocher",
+  "jumbo pasta shells"
  ],
  "herb_coriander_units": [
   "tsp",
