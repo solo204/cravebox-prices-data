@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 22,
+ "version": 23,
  "min_app_version": "0",
  "synonyms": {
   "aceite": "vegetable oil",
@@ -1264,7 +1264,7 @@
   "chicken stock powder": "chicken bouillon powder",
   "balsamic glaze": "balsamic vinegar",
   "coleslaw mix": "cabbage",
-  "cheese sticks": "mozzarella",
+  "cheese sticks": "string cheese",
   "mozzarella sticks": "mozzarella",
   "caramel squares": "caramel candies",
   "tamarind soup base": "sinigang mix",
@@ -1682,7 +1682,13 @@
   "su": "water",
   "maydanoz": "parsley",
   "dereotu": "dill",
-  "kaşar": "cheddar cheese"
+  "kaşar": "cheddar cheese",
+  "spray oil": "cooking spray",
+  "i can’t believe it’s not butter! spray": "cooking spray",
+  "i can't believe it's not butter! spray": "cooking spray",
+  "tyson country fried steaks": "country fried steak",
+  "tyson country fried steak": "country fried steak",
+  "country fried steaks": "country fried steak"
  },
  "front_modifiers": [
   "extra-virgin",
@@ -2049,7 +2055,11 @@
   "chorrito": "dash",
   "drizzle": "tsp",
   "gr": "g",
-  "grs": "g"
+  "grs": "g",
+  "spray": "dash",
+  "sprays": "dash",
+  "second": "dash",
+  "seconds": "dash"
  },
  "each_units": [
   "each",
@@ -2742,7 +2752,8 @@
   "pretzel sticks": 588,
   "cooking spray": 470,
   "lager beer": 6,
-  "annatto": 1000
+  "annatto": 1000,
+  "country fried steak": 5
  },
  "whole_pack_skip_keys": [
   "graham crackers",

@@ -3321,7 +3321,7 @@
       "note": "Quaker quick grits: mid of 3.17-4.50 (page 3.82)"
     },
     {
-      "name": "safflower",
+      "name": "safflower threads",
       "category": "spices",
       "priceUnit": "each",
       "recipeCount": null,
@@ -4687,6 +4687,18 @@
       "store": "Walmart",
       "date": "2026-12-25",
       "note": "Butterball frozen whole turkey 10-16 lb, Walmart 0.97/lb (price here = 12 lb x 0.97) (Shady Brook 0.84/lb; Kroger store brand promo 0.58/lb with coupon; USDA 2026 frozen hen average 1.77/lb). Holiday-season price, likely higher off-season"
+    },
+    {
+      "name": "country fried steak",
+      "category": "meat",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 10.99,
+      "sizeText": "22.75 oz",
+      "store": "Kroger (kroger.com)",
+      "date": "2026-12-26",
+      "note": "Tyson frozen country fried steaks with gravy mix; 5 pieces per pack (about 5 servings, 1 piece 112 g). Kroger Granbury TX page; H-E-B $8.96"
     }
   ]
 }
