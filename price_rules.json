@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 13,
+ "version": 14,
  "min_app_version": "0",
  "synonyms": {
   "aceite": "vegetable oil",
@@ -2191,6 +2191,10 @@
   ],
   [
    "cabbage",
+   70.0
+  ],
+  [
+   "choy",
    70.0
   ],
   [
