@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 25,
+ "version": 26,
  "min_app_version": "0",
  "synonyms": {
   "aceite": "vegetable oil",
@@ -1733,7 +1733,11 @@
   "pastry cream": "milk",
   "vanilla pastry cream": "milk",
   "chilled vanilla pastry cream": "milk",
-  "sachet vanillina": "sugar"
+  "sachet vanillina": "sugar",
+  "powdered milk": "milk powder",
+  "saltines": "ritz crackers",
+  "saltine crackers": "ritz crackers",
+  "soda crackers": "ritz crackers"
  },
  "front_modifiers": [
   "extra-virgin",
@@ -3407,5 +3411,64 @@
     "per_pack": 6
    }
   }
- ]
+ ],
+ "qtyless": {
+  "max_package_usd": 6.0,
+  "max_words": 5,
+  "exclude_words": [
+   "salt",
+   "pepper",
+   "oil",
+   "spray",
+   "seasoning",
+   "seasonings",
+   "msg",
+   "splash",
+   "pinch",
+   "dash",
+   "handful",
+   "some",
+   "pile",
+   "generous",
+   "squeeze",
+   "dust",
+   "sufficient",
+   "amount",
+   "drizzle"
+  ],
+  "exclude_substrings": [
+   "optional",
+   "garnish",
+   "serving",
+   "to taste",
+   "dusting",
+   "topping",
+   "frying",
+   "greasing",
+   "as needed",
+   "if desired",
+   "if needed",
+   "brushing",
+   "sprinkl",
+   "decorat",
+   "drizzl"
+  ],
+  "exclude_starts": [
+   "~",
+   "for "
+  ],
+  "deny_substrings": [
+   "parchment",
+   "foil",
+   "paper",
+   "flavoring",
+   "lemon juice",
+   "lime juice",
+   "c/n",
+   "ralladura"
+  ],
+  "deny_names": [
+   "syrup"
+  ]
+ }
 }
