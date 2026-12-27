@@ -998,11 +998,11 @@
       "priceUnit": "lb",
       "recipeCount": null,
       "currentInFile": "kroger",
-      "priceUsd": 2.99,
+      "priceUsd": 1.99,
       "sizeText": "1 lb",
-      "store": "Kroger.com proxy",
-      "date": "2026-12-19",
-      "note": ""
+      "store": "Ralphs",
+      "date": "2026-12-27",
+      "note": "Ralphs Bok Choy 1 ct page: $1.99/lb, about $2.99 each (~1.5 lb head). Was 2.99 = the each price misread as per lb"
     },
     {
       "name": "mayonnaise",
@@ -4574,11 +4574,11 @@
       "priceUnit": "each",
       "recipeCount": null,
       "currentInFile": "none",
-      "priceUsd": 4.87,
+      "priceUsd": 6.99,
       "sizeText": "32 oz",
-      "store": "Walmart",
-      "date": "2026-12-25",
-      "note": "Great Value 100% Liquid Egg Whites, 32 oz carton, Walmart $4.87 (Bob Evans 5.87, Target Good & Gather 6.59)"
+      "store": "Ralphs",
+      "date": "2026-12-27",
+      "note": "Kroger Cage Free Liquid Egg Whites 32 oz, ralphs.com product page; 3 tbsp (46 g) serving. Was Walmart Great Value 4.87"
     },
     {
       "name": "ferrero rocher",
@@ -4747,6 +4747,18 @@
       "store": "Kroger (Heritage Farm leg quarters listing; Aldi 1.19, USDA 1.14-1.48)",
       "date": "2026-12-27",
       "note": "not page-verified at a CA store (Ralphs pages show no price); medium confidence"
+    },
+    {
+      "name": "baby bok choy",
+      "category": "produce",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 3.0,
+      "sizeText": "2 ct",
+      "store": "Ralphs",
+      "date": "2026-12-27",
+      "note": "Baby Bok Choy 2 ct pack, ralphs.com search; Cal-Organic 3 ct is 3.99; organic 1 ct price varies"
     }
   ]
 }

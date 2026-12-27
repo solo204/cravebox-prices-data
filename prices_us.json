@@ -2531,20 +2531,20 @@
     "id": "bok-choy-us",
     "name": "bok choy",
     "category": "produce",
-    "priceUsd": 2.99,
+    "priceUsd": 1.99,
     "priceUnit": "lb",
     "countryCode": "US",
     "city": null,
     "source": "manual",
-    "updatedAt": 1797638400000,
+    "updatedAt": 1798329600000,
     "densityGPerCup": null,
-    "lastGoodPriceUsd": 2.99,
+    "lastGoodPriceUsd": 1.99,
     "confidence": "medium",
     "packageGrams": 454,
     "packageCount": null,
     "productName": "bok choy",
     "sizeText": "1 lb",
-    "store": "Kroger.com proxy"
+    "store": "Ralphs"
   },
   {
     "id": "oats-us",
@@ -15801,17 +15801,17 @@
     "countryCode": "US",
     "city": null,
     "densityGPerCup": null,
-    "priceUsd": 4.87,
+    "priceUsd": 6.99,
     "priceUnit": "each",
     "source": "manual",
-    "updatedAt": 1798156800000,
-    "lastGoodPriceUsd": 4.87,
+    "updatedAt": 1798329600000,
+    "lastGoodPriceUsd": 6.99,
     "confidence": "medium",
     "packageGrams": 907,
     "packageCount": null,
     "productName": "liquid egg whites",
     "sizeText": "32 oz",
-    "store": "Walmart"
+    "store": "Ralphs"
   },
   {
     "id": "ferrero-rocher-us",
@@ -16021,5 +16021,24 @@
     "productName": "chicken leg quarter",
     "sizeText": "1 lb",
     "store": "Kroger (Heritage Farm leg quarters listing; Aldi 1.19, USDA 1.14-1.48)"
+  },
+  {
+    "id": "baby-bok-choy-us",
+    "name": "baby bok choy",
+    "category": "produce",
+    "countryCode": "US",
+    "city": null,
+    "densityGPerCup": null,
+    "priceUsd": 3.0,
+    "priceUnit": "each",
+    "source": "manual",
+    "updatedAt": 1798329600000,
+    "lastGoodPriceUsd": 3.0,
+    "confidence": "medium",
+    "packageGrams": null,
+    "packageCount": 2,
+    "productName": "baby bok choy",
+    "sizeText": "2 ct",
+    "store": "Ralphs"
   }
 ]

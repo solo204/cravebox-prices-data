@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 24,
+ "version": 25,
  "min_app_version": "0",
  "synonyms": {
   "aceite": "vegetable oil",
@@ -293,8 +293,8 @@
   "gruyère": "parmesan",
   "grana padano": "parmesan",
   "asiago": "parmesan",
-  "egg white": "eggs",
-  "egg whites": "eggs",
+  "egg white": "liquid egg whites",
+  "egg whites": "liquid egg whites",
   "beef stock": "beef broth",
   "chicken stock": "chicken broth",
   "vegetable stock": "vegetable broth",
@@ -1713,7 +1713,27 @@
   "chicken quarter": "chicken leg quarter",
   "chicken leg quarters": "chicken leg quarter",
   "leg quarters": "chicken leg quarter",
-  "chicken leg quarter": "chicken leg quarter"
+  "chicken leg quarter": "chicken leg quarter",
+  "all purpose cream": "heavy cream",
+  "all-purpose cream": "heavy cream",
+  "table cream": "heavy cream",
+  "large egg whites": "liquid egg whites",
+  "large egg white": "liquid egg whites",
+  "medium egg whites": "liquid egg whites",
+  "extra large egg whites": "liquid egg whites",
+  "baby spinach leaves": "spinach",
+  "spinach leaves": "spinach",
+  "gochujang paste": "gochujang",
+  "dashi soup stock": "dashi stock",
+  "rolled grains": "oats",
+  "dried tagliatelle nests": "pasta",
+  "tagliatelle nests": "pasta",
+  "tagliatelle nest": "pasta",
+  "vanilla powder": "vanilla extract",
+  "pastry cream": "milk",
+  "vanilla pastry cream": "milk",
+  "chilled vanilla pastry cream": "milk",
+  "sachet vanillina": "sugar"
  },
  "front_modifiers": [
   "extra-virgin",
@@ -2086,7 +2106,9 @@
   "sprays": "dash",
   "second": "dash",
   "seconds": "dash",
-  "thumbs": "thumb"
+  "thumbs": "thumb",
+  "prise": "pinch",
+  "prisen": "pinch"
  },
  "each_units": [
   "each",
@@ -2263,7 +2285,8 @@
   "duck": 5.0,
   "galangal": 0.25,
   "bone-in chicken thigh": 0.5,
-  "chicken leg quarter": 0.75
+  "chicken leg quarter": 0.75,
+  "scallops": 0.06
  },
  "typical_each_grams": {
   "avocado": 170.0,
@@ -2286,6 +2309,18 @@
   "galangal": 113
  },
  "density_by_keyword": [
+  [
+   "egg white",
+   243.0
+  ],
+  [
+   "cereal",
+   30.0
+  ],
+  [
+   "krispies",
+   30.0
+  ],
   [
    "cooked",
    158.0
@@ -2784,7 +2819,9 @@
   "cooking spray": 470,
   "lager beer": 6,
   "annatto": 1000,
-  "country fried steak": 5
+  "country fried steak": 5,
+  "liquid egg whites": 27,
+  "baby bok choy": 2
  },
  "whole_pack_skip_keys": [
   "graham crackers",
@@ -3110,6 +3147,14 @@
   [
    "big thumb",
    "thumb"
+  ],
+  [
+   "bustina",
+   "sachet"
+  ],
+  [
+   "paket vanilla",
+   "sachet vanilla"
   ]
  ],
  "pseudo_units": [
