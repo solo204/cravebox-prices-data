@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 23,
+ "version": 24,
  "min_app_version": "0",
  "synonyms": {
   "aceite": "vegetable oil",
@@ -807,7 +807,6 @@
   "lime wedge": "lime",
   "chicken breast halve": "chicken breast",
   "chicken breast halves": "chicken breast",
-  "chicken leg quarter": "chicken drumstick",
   "egg wash": "eggs",
   "yolk": "eggs",
   "buttermilch": "buttermilk",
@@ -1103,7 +1102,6 @@
   "gherkins": "dill pickles",
   "poppyseeds": "poppy seeds",
   "green cardamom pods": "cardamom",
-  "chicken leg quarters": "chicken drumstick",
   "tofu block": "tofu",
   "romaine lettuce heart": "romaine lettuce",
   "pitas or lavash": "pita bread",
@@ -1688,7 +1686,34 @@
   "i can't believe it's not butter! spray": "cooking spray",
   "tyson country fried steaks": "country fried steak",
   "tyson country fried steak": "country fried steak",
-  "country fried steaks": "country fried steak"
+  "country fried steaks": "country fried steak",
+  "boneless chicken thigh": "chicken thigh",
+  "boneless skinless chicken thigh": "chicken thigh",
+  "skinless boneless chicken thigh": "chicken thigh",
+  "skinless chicken thigh": "chicken thigh",
+  "boneless skin-on chicken thigh": "chicken thigh",
+  "chicken boneless thigh": "chicken thigh",
+  "chicken thigh boneless": "chicken thigh",
+  "chicken thigh boneless skinless": "chicken thigh",
+  "chicken thigh skinless boneless": "chicken thigh",
+  "bone-in chicken thigh": "bone-in chicken thigh",
+  "bone-in skin-on chicken thigh": "bone-in chicken thigh",
+  "skin-on bone-in chicken thigh": "bone-in chicken thigh",
+  "skin-on chicken thigh": "bone-in chicken thigh",
+  "bone in chicken thigh": "bone-in chicken thigh",
+  "bone in skin on chicken thigh": "bone-in chicken thigh",
+  "chicken thigh bone-in": "bone-in chicken thigh",
+  "chicken thigh bone in": "bone-in chicken thigh",
+  "chicken thigh skin-on": "bone-in chicken thigh",
+  "chicken thigh bone-in skin-on": "bone-in chicken thigh",
+  "chicken wing": "chicken wings",
+  "whole chicken wing": "chicken wings",
+  "fresh chicken wing": "chicken wings",
+  "leg quarter": "chicken leg quarter",
+  "chicken quarter": "chicken leg quarter",
+  "chicken leg quarters": "chicken leg quarter",
+  "leg quarters": "chicken leg quarter",
+  "chicken leg quarter": "chicken leg quarter"
  },
  "front_modifiers": [
   "extra-virgin",
@@ -1956,7 +1981,8 @@
   "libra": 453.592,
   "libras": 453.592,
   "onza": 28.3495,
-  "onzas": 28.3495
+  "onzas": 28.3495,
+  "thumb": 14
  },
  "volume_units_to_cups": {
   "cup": 1.0,
@@ -2059,7 +2085,8 @@
   "spray": "dash",
   "sprays": "dash",
   "second": "dash",
-  "seconds": "dash"
+  "seconds": "dash",
+  "thumbs": "thumb"
  },
  "each_units": [
   "each",
@@ -2111,7 +2138,7 @@
   "chicken breast": 0.5,
   "chicken thigh": 0.3,
   "chicken drumstick": 0.22,
-  "chicken wings": 0.1,
+  "chicken wings": 0.2,
   "chicken tenders": 0.1,
   "chicken leg": 0.5,
   "chuck roast": 3.0,
@@ -2233,7 +2260,10 @@
   "rosemary": 0.004,
   "spaghetti squash": 3.0,
   "pork loin": 3.0,
-  "duck": 5.0
+  "duck": 5.0,
+  "galangal": 0.25,
+  "bone-in chicken thigh": 0.5,
+  "chicken leg quarter": 0.75
  },
  "typical_each_grams": {
   "avocado": 170.0,
@@ -2252,7 +2282,8 @@
   "sticky rice": 907,
   "coconut water": 1000,
   "ginger ale": 2000,
-  "rotisserie chicken": 454
+  "rotisserie chicken": 454,
+  "galangal": 113
  },
  "density_by_keyword": [
   [
@@ -2864,7 +2895,12 @@
   "max_line_cost_usd": 100.0,
   "unpriced_line_usd": 1.0,
   "generic_density_g_per_cup": 140.0,
-  "slices_per_loaf": 22.0
+  "slices_per_loaf": 22.0,
+  "cloves_per_head": 8.0,
+  "sprigs_per_bunch": 30.0,
+  "oz_per_slice_default": 1.0,
+  "sachet_seasoning_g": 28.0,
+  "sachet_other_g": 10.0
  },
  "fillet_lb_per_each": {
   "tilapia": 0.3,
@@ -2876,5 +2912,455 @@
   "trout": 0.375,
   "sea bass": 0.33,
   "salmon": 0.4
- }
+ },
+ "oz_per_slice": {
+  "pepperoni": 0.18,
+  "salami": 0.25
+ },
+ "free_names": [
+  "ice",
+  "ice cubes",
+  "cubes ice",
+  "hielo",
+  "cubito hielo",
+  "agua",
+  "wasser",
+  "eiswasser",
+  "water with love"
+ ],
+ "free_unit_words": [
+  "cup",
+  "cups",
+  "tablespoon",
+  "tablespoons",
+  "teaspoon",
+  "teaspoons",
+  "tbsp",
+  "tsp"
+ ],
+ "free_suffixes": [
+  "twine",
+  "skewers",
+  "skewer",
+  "toothpicks",
+  "toothpick",
+  "casing",
+  "casings"
+ ],
+ "free_water_exclusions": [
+  "coconut",
+  "rose",
+  "blossom",
+  "lye",
+  "soda",
+  "sparkling",
+  "tonic",
+  "cornstarch"
+ ],
+ "budget_sub_names": [
+  "guanciale",
+  "pancetta"
+ ],
+ "budget_sub_countonly_names": [
+  "lemon juice",
+  "lime juice"
+ ],
+ "paren_container_words": [
+  "can",
+  "cans",
+  "jar",
+  "jars",
+  "package",
+  "packages",
+  "pkg",
+  "bag",
+  "bags",
+  "box",
+  "boxes",
+  "pack",
+  "packs",
+  "packet",
+  "packets",
+  "bottle",
+  "bottles",
+  "carton",
+  "tub",
+  "container",
+  "tin",
+  "tins",
+  "bar",
+  "bars",
+  "block",
+  "blocks"
+ ],
+ "exact_first_skip_words": [
+  "can",
+  "cans"
+ ],
+ "exact_first_skip_substrings": [
+  "canned",
+  "diced",
+  "crushed",
+  "chopped",
+  "stewed",
+  "peeled",
+  "sun-dried",
+  "sundried",
+  "rotel",
+  "fire",
+  "puree",
+  "purée",
+  "paste",
+  "sauce"
+ ],
+ "cut_proteins": [
+  "beef",
+  "pork",
+  "chicken",
+  "lamb",
+  "turkey",
+  "veal"
+ ],
+ "cut_paren_skip_words": [
+  "optional",
+  "cubed",
+  "cut",
+  "sliced",
+  "diced",
+  "thin",
+  "bone",
+  "skin",
+  "trimmed",
+  "fat",
+  "lean",
+  "cooked",
+  "shredded",
+  "minced",
+  "frozen",
+  "fresh",
+  "pieces",
+  "chopped",
+  "divided",
+  "room",
+  "about",
+  "plus",
+  "more"
+ ],
+ "size_words": [
+  "small",
+  "medium",
+  "large",
+  "big",
+  "little",
+  "thick",
+  "thin",
+  "generous",
+  "heaping",
+  "heaped"
+ ],
+ "sachet_meal_words": [
+  "pasta",
+  "noodle",
+  "rice",
+  "potato"
+ ],
+ "sachet_seasoning_words": [
+  "seasoning",
+  "spice",
+  "mix",
+  "rub"
+ ],
+ "text_replacements": [
+  [
+   "thumb-sized",
+   "thumb"
+  ],
+  [
+   "thumb-size",
+   "thumb"
+  ],
+  [
+   "thumb sized",
+   "thumb"
+  ],
+  [
+   "thumb size",
+   "thumb"
+  ],
+  [
+   "thumbsized",
+   "thumb"
+  ],
+  [
+   "thumbsize",
+   "thumb"
+  ],
+  [
+   "small thumb",
+   "thumb"
+  ],
+  [
+   "medium thumb",
+   "thumb"
+  ],
+  [
+   "large thumb",
+   "thumb"
+  ],
+  [
+   "big thumb",
+   "thumb"
+  ]
+ ],
+ "pseudo_units": [
+  {
+   "id": "clove",
+   "match": {
+    "contains": [
+     "clove"
+    ]
+   },
+   "price_unit": "each",
+   "action": {
+    "per_pack": "cloves_per_head"
+   }
+  },
+  {
+   "id": "zest",
+   "match": {
+    "contains": [
+     "zest"
+    ]
+   },
+   "price_unit": "each",
+   "action": {
+    "per_pack": 4
+   }
+  },
+  {
+   "id": "zest_volume",
+   "match": {
+    "contains": [
+     "zest"
+    ]
+   },
+   "unit": "volume",
+   "price_unit": "each",
+   "action": {
+    "cups_per_pack": 0.0625
+   }
+  },
+  {
+   "id": "inch",
+   "match": {
+    "contains": [
+     "inch"
+    ]
+   },
+   "price_unit": "each",
+   "action": {
+    "per_pack": 8
+   }
+  },
+  {
+   "id": "splash_extract",
+   "match": {
+    "start": [
+     "splash "
+    ],
+    "and_contains": [
+     "extract"
+    ]
+   },
+   "action": {
+    "as_unit": {
+     "unit": "tsp",
+     "mult": 1
+    }
+   }
+  },
+  {
+   "id": "splash",
+   "match": {
+    "start": [
+     "splash "
+    ]
+   },
+   "action": {
+    "as_unit": {
+     "unit": "tbsp",
+     "mult": 2
+    }
+   }
+  },
+  {
+   "id": "drops",
+   "match": {
+    "start": [
+     "drops "
+    ],
+    "contains": [
+     " drops "
+    ]
+   },
+   "price_unit": "each",
+   "action": {
+    "fixed_fraction": 0.01
+   }
+  },
+  {
+   "id": "scoop",
+   "match": {
+    "start": [
+     "scoop ",
+     "scoops "
+    ]
+   },
+   "action": {
+    "as_unit": {
+     "unit": "tbsp",
+     "mult": 2
+    }
+   }
+  },
+  {
+   "id": "leaf_each",
+   "match": {
+    "start": [
+     "leaves ",
+     "leaf "
+    ],
+    "end": [
+     " leaves",
+     " leaf"
+    ]
+   },
+   "price_unit": "each",
+   "action": {
+    "per_pack": 15
+   }
+  },
+  {
+   "id": "leaf_lb",
+   "match": {
+    "start": [
+     "leaves ",
+     "leaf "
+    ],
+    "end": [
+     " leaves",
+     " leaf"
+    ]
+   },
+   "price_unit": "lb",
+   "action": {
+    "grams": 2
+   }
+  },
+  {
+   "id": "sheet_cube_each",
+   "match": {
+    "start": [
+     "cube ",
+     "cubes "
+    ],
+    "end": [
+     " sheets",
+     " sheet",
+     " cubes",
+     " cube"
+    ]
+   },
+   "price_unit": "each",
+   "needs": [
+    "no_units_per_pkg"
+   ],
+   "action": {
+    "per_pack": 12
+   }
+  },
+  {
+   "id": "cube_lb",
+   "match": {
+    "end": [
+     " cubes",
+     " cube"
+    ]
+   },
+   "price_unit": "lb",
+   "action": {
+    "grams": 10
+   }
+  },
+  {
+   "id": "sachet_lb",
+   "match": {
+    "start": [
+     "sachet"
+    ]
+   },
+   "price_unit": "lb",
+   "fix": "cb_sachet",
+   "needs": [
+    "sachet_g"
+   ],
+   "action": {
+    "sachet_grams": true
+   }
+  },
+  {
+   "id": "sachet_each",
+   "match": {
+    "start": [
+     "sachet"
+    ]
+   },
+   "price_unit": "each",
+   "needs": [
+    "pack_g_over_100"
+   ],
+   "action": {
+    "grams": 12
+   }
+  },
+  {
+   "id": "serving_each",
+   "match": {
+    "start": [
+     "serving"
+    ]
+   },
+   "price_unit": "each",
+   "needs": [
+    "pack_g"
+   ],
+   "action": {
+    "grams": 56
+   }
+  },
+  {
+   "id": "serving_lb",
+   "match": {
+    "start": [
+     "serving"
+    ]
+   },
+   "price_unit": "lb",
+   "action": {
+    "grams": 56
+   }
+  },
+  {
+   "id": "wedge",
+   "match": {
+    "contains": [
+     "wedge"
+    ]
+   },
+   "price_unit": "each",
+   "action": {
+    "per_pack": 6
+   }
+  }
+ ]
 }

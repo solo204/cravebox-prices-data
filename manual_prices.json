@@ -945,18 +945,6 @@
       "note": ""
     },
     {
-      "name": "whole chicken",
-      "category": "meat",
-      "priceUnit": "lb",
-      "recipeCount": null,
-      "currentInFile": "kroger",
-      "priceUsd": 2.29,
-      "sizeText": "1 lb",
-      "store": "Shipt/Ralphs CA ZIP + Kroger proxies",
-      "date": "2026-12-19",
-      "note": "low-medium confidence"
-    },
-    {
       "name": "pork shoulder",
       "category": "meat",
       "priceUnit": "lb",
@@ -3009,18 +2997,6 @@
       "note": "mid of 0.70-0.77 Great Value"
     },
     {
-      "name": "chicken thigh",
-      "category": "meat",
-      "priceUnit": "lb",
-      "recipeCount": null,
-      "currentInFile": "scan",
-      "priceUsd": 2.51,
-      "sizeText": "1 lb",
-      "store": "Ralphs",
-      "date": "2026-12-19",
-      "note": "bone-in family pack: mid of 1.99 sale and 3.03 regular"
-    },
-    {
       "name": "sushi rice",
       "category": "pantry",
       "priceUnit": "each",
@@ -4699,6 +4675,78 @@
       "store": "Kroger (kroger.com)",
       "date": "2026-12-26",
       "note": "Tyson frozen country fried steaks with gravy mix; 5 pieces per pack (about 5 servings, 1 piece 112 g). Kroger Granbury TX page; H-E-B $8.96"
+    },
+    {
+      "name": "chicken thigh",
+      "category": "meat",
+      "priceUnit": "lb",
+      "recipeCount": null,
+      "currentInFile": "manual",
+      "priceUsd": 3.99,
+      "sizeText": "1 lb",
+      "store": "Kroger (Heritage Farm boneless skinless, kroger.com page)",
+      "date": "2026-12-27",
+      "note": "was bone-in 2.51; boneless regular. Ralphs frozen 3 lb bag $12.29 reg = 4.10/lb"
+    },
+    {
+      "name": "bone-in chicken thigh",
+      "category": "meat",
+      "priceUnit": "lb",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 2.99,
+      "sizeText": "1 lb",
+      "store": "Ralphs (Foster Farms family pack, ralphs.com page)",
+      "date": "2026-12-27",
+      "note": "regular $15.31 for ~5.1 lb (sale 10.19 = 1.99/lb); 1 lb granularity"
+    },
+    {
+      "name": "chicken wings",
+      "category": "meat",
+      "priceUnit": "lb",
+      "recipeCount": null,
+      "currentInFile": "kroger",
+      "priceUsd": 10.0,
+      "sizeText": "3.25 lb",
+      "store": "Ralphs (Smart Way fresh wings, everyday low price, ralphs.com page)",
+      "date": "2026-12-27",
+      "note": "3.08/lb; replaces 2.5 lb frozen 4.40/lb"
+    },
+    {
+      "name": "chicken drumstick",
+      "category": "meat",
+      "priceUnit": "lb",
+      "recipeCount": null,
+      "currentInFile": "kroger",
+      "priceUsd": 1.11,
+      "sizeText": "1 lb",
+      "store": "Ralphs (Smart Way drumsticks 4.5 lb pack $5.00, everyday low price, ralphs.com page)",
+      "date": "2026-12-27",
+      "note": "store brand cheapest standard; 1 lb granularity; was Foster Farms 2.99"
+    },
+    {
+      "name": "whole chicken",
+      "category": "meat",
+      "priceUnit": "lb",
+      "recipeCount": null,
+      "currentInFile": "manual",
+      "priceUsd": 1.82,
+      "sizeText": "1 lb",
+      "store": "Ralphs (Foster Farms whole fresh, regular; sale 0.90)",
+      "date": "2026-12-27",
+      "note": "another listing shows 1.19/lb; regular used"
+    },
+    {
+      "name": "chicken leg quarter",
+      "category": "meat",
+      "priceUnit": "lb",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 1.29,
+      "sizeText": "1 lb",
+      "store": "Kroger (Heritage Farm leg quarters listing; Aldi 1.19, USDA 1.14-1.48)",
+      "date": "2026-12-27",
+      "note": "not page-verified at a CA store (Ralphs pages show no price); medium confidence"
     }
   ]
 }
