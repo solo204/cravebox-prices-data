@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 28,
+ "version": 29,
  "min_app_version": "0",
  "synonyms": {
   "aceite": "vegetable oil",
@@ -1749,7 +1749,16 @@
   "bibigo korean bbq marinade": "korean bbq marinade",
   "bibigo korean bbq sauce": "korean bbq marinade",
   "stew meat": "chuck roast",
-  "stewing meat": "chuck roast"
+  "stewing meat": "chuck roast",
+  "cooked white rice": "cooked rice",
+  "cooked long grain rice": "cooked rice",
+  "cooked long-grain rice": "cooked rice",
+  "steamed rice": "cooked rice",
+  "steamed white rice": "cooked rice",
+  "leftover rice": "cooked rice",
+  "leftover cooked rice": "cooked rice",
+  "day-old rice": "cooked rice",
+  "cold cooked rice": "cooked rice"
  },
  "front_modifiers": [
   "extra-virgin",

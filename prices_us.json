@@ -16059,5 +16059,24 @@
     "productName": "korean bbq marinade",
     "sizeText": "16.9 fl oz",
     "store": "Ralphs"
+  },
+  {
+    "id": "cooked-rice-us",
+    "name": "cooked rice",
+    "category": "pantry",
+    "countryCode": "US",
+    "city": null,
+    "densityGPerCup": null,
+    "priceUsd": 0.39,
+    "priceUnit": "lb",
+    "source": "manual",
+    "updatedAt": 1798329600000,
+    "lastGoodPriceUsd": 0.39,
+    "confidence": "medium",
+    "packageGrams": 2310,
+    "packageCount": null,
+    "productName": "cooked rice",
+    "sizeText": "81.5 oz",
+    "store": "Ralphs"
   }
 ]
