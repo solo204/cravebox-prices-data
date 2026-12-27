@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 26,
+ "version": 28,
  "min_app_version": "0",
  "synonyms": {
   "aceite": "vegetable oil",
@@ -1737,7 +1737,19 @@
   "powdered milk": "milk powder",
   "saltines": "ritz crackers",
   "saltine crackers": "ritz crackers",
-  "soda crackers": "ritz crackers"
+  "soda crackers": "ritz crackers",
+  "korean bbq sauce": "korean bbq marinade",
+  "korean barbecue marinade": "korean bbq marinade",
+  "korean bbq marinade & sauce": "korean bbq marinade",
+  "korean bbq marinade and sauce": "korean bbq marinade",
+  "bulgogi marinade": "korean bbq marinade",
+  "bulgogi sauce": "korean bbq marinade",
+  "galbi marinade": "korean bbq marinade",
+  "galbi sauce": "korean bbq marinade",
+  "bibigo korean bbq marinade": "korean bbq marinade",
+  "bibigo korean bbq sauce": "korean bbq marinade",
+  "stew meat": "chuck roast",
+  "stewing meat": "chuck roast"
  },
  "front_modifiers": [
   "extra-virgin",
@@ -2068,7 +2080,8 @@
   "litre": 4.2268,
   "litres": 4.2268,
   "gal": 16.0,
-  "gals": 16.0
+  "gals": 16.0,
+  "shot": 0.1875
  },
  "unit_aliases": {
   "diente": "clove",
@@ -2112,7 +2125,8 @@
   "seconds": "dash",
   "thumbs": "thumb",
   "prise": "pinch",
-  "prisen": "pinch"
+  "prisen": "pinch",
+  "shots": "shot"
  },
  "each_units": [
   "each",
@@ -2313,6 +2327,14 @@
   "galangal": 113
  },
  "density_by_keyword": [
+  [
+   "cheerios",
+   30.0
+  ],
+  [
+   "chex",
+   30.0
+  ],
   [
    "egg white",
    243.0
@@ -2641,7 +2663,7 @@
   "olives": 0.75,
   "red wine vinegar": 2.0,
   "white wine vinegar": 2.0,
-  "apple cider vinegar": 2.0,
+  "apple cider vinegar": 16.0,
   "balsamic vinegar": 2.0,
   "white vinegar": 2.0,
   "heavy cream": 2.0,
@@ -2723,7 +2745,8 @@
   "rotisserie chicken": 6.0,
   "mango": 2.0,
   "roasted red peppers": 1.5,
-  "sweet tea": 16
+  "sweet tea": 16,
+  "korean bbq marinade": 2.11
  },
  "units_per_package": {
   "lemongrass": 4,
@@ -2825,7 +2848,8 @@
   "annatto": 1000,
   "country fried steak": 5,
   "liquid egg whites": 27,
-  "baby bok choy": 2
+  "baby bok choy": 2,
+  "hash browns": 10
  },
  "whole_pack_skip_keys": [
   "graham crackers",
@@ -2922,7 +2946,8 @@
   "jumbo pasta shells",
   "pretzel sticks",
   "cooking spray",
-  "annatto"
+  "annatto",
+  "hash browns"
  ],
  "herb_coriander_units": [
   "tsp",

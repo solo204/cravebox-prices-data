@@ -764,6 +764,34 @@
       "priceUnit": "lb",
       "existing": false,
       "searchTerm": "guanciale"
+    },
+    {
+      "name": "korean bbq marinade",
+      "category": "pantry",
+      "priceUnit": "each",
+      "existing": true,
+      "searchTerm": "korean bbq marinade"
+    },
+    {
+      "name": "sesame seeds",
+      "category": "pantry",
+      "priceUnit": "lb",
+      "existing": true,
+      "searchTerm": "sesame seeds"
+    },
+    {
+      "name": "bok choy",
+      "category": "produce",
+      "priceUnit": "lb",
+      "existing": true,
+      "searchTerm": "bok choy"
+    },
+    {
+      "name": "baby bok choy",
+      "category": "produce",
+      "priceUnit": "each",
+      "existing": true,
+      "searchTerm": "baby bok choy"
     }
   ]
 }

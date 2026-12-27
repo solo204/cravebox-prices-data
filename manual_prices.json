@@ -2270,11 +2270,11 @@
       "priceUnit": "each",
       "recipeCount": null,
       "currentInFile": "none",
-      "priceUsd": 7.36,
-      "sizeText": "80 oz",
-      "store": "Walmart",
-      "date": "2026-12-19",
-      "note": "Great Value 80 oz bag; only size found"
+      "priceUsd": 6.49,
+      "sizeText": "32 oz",
+      "store": "Ralphs",
+      "date": "2026-12-27",
+      "note": "Ore-Ida Seasoned Crispy Tater Tots 32 oz, ralphs.com (Los Osos); regular $6.49, sale $3.99 shown; other Ralphs pages list $6.99. Replaces Walmart 80 oz ($7.36)."
     },
     {
       "name": "squid",
@@ -4759,6 +4759,18 @@
       "store": "Ralphs",
       "date": "2026-12-27",
       "note": "Baby Bok Choy 2 ct pack, ralphs.com search; Cal-Organic 3 ct is 3.99; organic 1 ct price varies"
+    },
+    {
+      "name": "korean bbq marinade",
+      "category": "pantry",
+      "priceUnit": "each",
+      "recipeCount": null,
+      "currentInFile": "none",
+      "priceUsd": 6.49,
+      "sizeText": "16.9 fl oz",
+      "store": "Ralphs",
+      "date": "2026-12-27",
+      "note": "bibigo Original Korean BBQ Marinade & Sauce 16.9 oz, ralphs.com (Los Osos), $0.38/oz, no sale shown. Kroger lists it 4.00-5.99 depending on page/sale."
     }
   ]
 }

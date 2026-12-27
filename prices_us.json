@@ -11810,17 +11810,17 @@
     "countryCode": "US",
     "city": null,
     "densityGPerCup": null,
-    "priceUsd": 7.36,
+    "priceUsd": 6.49,
     "priceUnit": "each",
     "source": "manual",
-    "updatedAt": 1797638400000,
-    "lastGoodPriceUsd": 7.36,
+    "updatedAt": 1798329600000,
+    "lastGoodPriceUsd": 6.49,
     "confidence": "medium",
-    "packageGrams": 2268,
+    "packageGrams": 907,
     "packageCount": null,
     "productName": "tater tots",
-    "sizeText": "80 oz",
-    "store": "Walmart"
+    "sizeText": "32 oz",
+    "store": "Ralphs"
   },
   {
     "id": "squid-us",
@@ -16039,6 +16039,25 @@
     "packageCount": 2,
     "productName": "baby bok choy",
     "sizeText": "2 ct",
+    "store": "Ralphs"
+  },
+  {
+    "id": "korean-bbq-marinade-us",
+    "name": "korean bbq marinade",
+    "category": "pantry",
+    "countryCode": "US",
+    "city": null,
+    "densityGPerCup": null,
+    "priceUsd": 6.49,
+    "priceUnit": "each",
+    "source": "manual",
+    "updatedAt": 1798329600000,
+    "lastGoodPriceUsd": 6.49,
+    "confidence": "medium",
+    "packageGrams": 500,
+    "packageCount": null,
+    "productName": "korean bbq marinade",
+    "sizeText": "16.9 fl oz",
     "store": "Ralphs"
   }
 ]
