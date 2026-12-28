@@ -16078,5 +16078,24 @@
     "productName": "cooked rice",
     "sizeText": "81.5 oz",
     "store": "Ralphs"
+  },
+  {
+    "id": "pistachio-cream-us",
+    "name": "pistachio cream",
+    "category": "pantry",
+    "countryCode": "US",
+    "city": null,
+    "densityGPerCup": null,
+    "priceUsd": 14.99,
+    "priceUnit": "each",
+    "source": "manual",
+    "updatedAt": 1798329600000,
+    "lastGoodPriceUsd": 14.99,
+    "confidence": "medium",
+    "packageGrams": 198,
+    "packageCount": null,
+    "productName": "pistachio cream",
+    "sizeText": "7 oz",
+    "store": "Ralphs"
   }
 ]

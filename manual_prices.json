@@ -4780,6 +4780,15 @@
       "store": "Ralphs",
       "date": "2026-12-27",
       "note": "Synthetic: cooked-equivalent of Kroger long grain white rice 32 oz $1.98 (907 g dry = ~14.6 cups at 62 g dry/cup = ~2312 g cooked at 158 g/cup). Gives $0.39/lb cooked, about $0.14 per cooked cup. Ready-to-eat pouch (Kroger 90 Second 8.8 oz $1.89) deliberately not used."
+    },
+    {
+      "name": "pistachio cream",
+      "priceUnit": "each",
+      "priceUsd": 14.99,
+      "sizeText": "7 oz",
+      "store": "Ralphs",
+      "date": "2026-12-27",
+      "note": "Aramella 50% Pistachio Cream 7 oz, ralphs.com search listing (Los Osos): $14.99 regular, $13.99 sale. Dubai-style with kadayif ($15.99 regular) not used."
     }
   ]
 }
