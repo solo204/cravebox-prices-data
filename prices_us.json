@@ -16097,5 +16097,24 @@
     "productName": "pistachio cream",
     "sizeText": "7 oz",
     "store": "Ralphs"
+  },
+  {
+    "id": "beef-knuckle-bones-us",
+    "name": "beef knuckle bones",
+    "category": "meat",
+    "countryCode": "US",
+    "city": null,
+    "densityGPerCup": null,
+    "priceUsd": 3.59,
+    "priceUnit": "lb",
+    "source": "manual",
+    "updatedAt": 1798416000000,
+    "lastGoodPriceUsd": 3.59,
+    "confidence": "medium",
+    "packageGrams": 794,
+    "packageCount": null,
+    "productName": "beef knuckle bones",
+    "sizeText": "1.75 lb",
+    "store": "H Mart"
   }
 ]
