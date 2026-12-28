@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 31,
+ "version": 32,
  "min_app_version": "0",
  "synonyms": {
   "aceite": "vegetable oil",
@@ -321,9 +321,9 @@
   "pork butt": "pork shoulder",
   "pork neck": "pork shoulder",
   "picnic shoulder": "pork shoulder",
-  "bone marrow": "beef bones",
-  "beef bone marrow": "beef bones",
-  "marrow bones": "beef bones",
+  "bone marrow": "beef knuckle bones",
+  "beef bone marrow": "beef knuckle bones",
+  "marrow bones": "beef knuckle bones",
   "beef shoulder": "chuck roast",
   "beef shoulder chunk": "chuck roast",
   "beef chuck": "chuck roast",
@@ -1766,7 +1766,10 @@
   "ube flavourade": "ube flavoring",
   "ube color and flavor": "ube flavoring",
   "ube essence": "ube flavoring",
-  "ube halaya filling": "ube halaya"
+  "ube halaya filling": "ube halaya",
+  "marrow bone": "beef knuckle bones",
+  "beef marrow bones": "beef knuckle bones",
+  "beef marrow bone": "beef knuckle bones"
  },
  "front_modifiers": [
   "extra-virgin",
@@ -2321,7 +2324,8 @@
   "galangal": 0.25,
   "bone-in chicken thigh": 0.5,
   "chicken leg quarter": 0.75,
-  "scallops": 0.06
+  "scallops": 0.06,
+  "beef knuckle bones": 0.4
  },
  "typical_each_grams": {
   "avocado": 170.0,

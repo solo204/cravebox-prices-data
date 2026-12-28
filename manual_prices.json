@@ -4799,6 +4799,16 @@
       "store": "H Mart",
       "date": "2026-12-28",
       "note": "H Mart Frozen Beef Cut Knuckle Bone, about 1.75 lb each, $3.59/lb, final cost by weight (price from user, in store). 6.28 = 1.75 lb x 3.59."
+    },
+    {
+      "name": "beef bones",
+      "category": "meat",
+      "priceUnit": "lb",
+      "priceUsd": 6.28,
+      "sizeText": "1.75 lb",
+      "store": "H Mart",
+      "date": "2026-12-28",
+      "note": "Proxy for generic beef/soup bones: H Mart Frozen Beef Cut Knuckle Bone, about 1.75 lb each, $3.59/lb (price from user, in store). Replaces the Kroger scan match, which was Ralphs bone-in short ribs ($9.99/lb)."
     }
   ]
 }
