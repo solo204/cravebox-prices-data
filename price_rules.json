@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 30,
+ "version": 31,
  "min_app_version": "0",
  "synonyms": {
   "aceite": "vegetable oil",
@@ -1759,7 +1759,14 @@
   "leftover cooked rice": "cooked rice",
   "day-old rice": "cooked rice",
   "cold cooked rice": "cooked rice",
-  "pretzel snaps": "pretzels"
+  "pretzel snaps": "pretzels",
+  "ube extract": "ube flavoring",
+  "ube flavor": "ube flavoring",
+  "ube flavorade": "ube flavoring",
+  "ube flavourade": "ube flavoring",
+  "ube color and flavor": "ube flavoring",
+  "ube essence": "ube flavoring",
+  "ube halaya filling": "ube halaya"
  },
  "front_modifiers": [
   "extra-virgin",
