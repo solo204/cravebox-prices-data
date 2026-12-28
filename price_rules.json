@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 29,
+ "version": 30,
  "min_app_version": "0",
  "synonyms": {
   "aceite": "vegetable oil",
@@ -1758,7 +1758,8 @@
   "leftover rice": "cooked rice",
   "leftover cooked rice": "cooked rice",
   "day-old rice": "cooked rice",
-  "cold cooked rice": "cooked rice"
+  "cold cooked rice": "cooked rice",
+  "pretzel snaps": "pretzels"
  },
  "front_modifiers": [
   "extra-virgin",
@@ -2858,7 +2859,8 @@
   "country fried steak": 5,
   "liquid egg whites": 27,
   "baby bok choy": 2,
-  "hash browns": 10
+  "hash browns": 10,
+  "pretzels": 100
  },
  "whole_pack_skip_keys": [
   "graham crackers",
@@ -2956,7 +2958,8 @@
   "pretzel sticks",
   "cooking spray",
   "annatto",
-  "hash browns"
+  "hash browns",
+  "pretzels"
  ],
  "herb_coriander_units": [
   "tsp",
@@ -3193,6 +3196,10 @@
   [
    "paket vanilla",
    "sachet vanilla"
+  ],
+  [
+   "7 pieces cream cheese",
+   "1 block cream cheese"
   ]
  ],
  "pseudo_units": [
