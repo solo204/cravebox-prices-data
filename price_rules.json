@@ -1,8 +1,11 @@
 {
  "schema": 1,
- "version": 32,
+ "version": 33,
  "min_app_version": "0",
  "synonyms": {
+  "asafetida": "asafoetida",
+  "chicken carcasses": "chicken carcass",
+  "hing": "asafoetida",
   "aceite": "vegetable oil",
   "aceite de oliva": "olive oil",
   "achuete": "paprika",
@@ -2194,6 +2197,7 @@
   "coins"
  ],
  "default_weight_lb_per_each": {
+  "lemongrass": 0.083,
   "whole chicken": 4.0,
   "chicken breast": 0.5,
   "chicken thigh": 0.3,

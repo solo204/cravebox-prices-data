@@ -5073,6 +5073,94 @@
       "store": "Ralphs",
       "date": "2027-01-01",
       "note": "Private Selection Ground Cardamom 2.01 oz, ralphs.com product page $8.29 (stored $6.99). Verified Jan 1 2027."
+    },
+    {
+      "name": "lemongrass",
+      "priceUnit": "lb",
+      "priceUsd": 4.79,
+      "sizeText": "1 lb",
+      "store": "H Mart",
+      "date": "2027-01-01",
+      "note": "H Mart same-day delivery listing, fresh lemongrass $4.79/lb (search snippet; page blocked by robots.txt). Stalk weight: 8-16 stalks per lb per the owner (Gemini), midpoint 12, so price_rules v33 sets default_weight_lb_per_each lemongrass 0.083. Replaces Gourmet Garden paste $4.99. Check the Jan 8 H Mart scan."
+    },
+    {
+      "name": "coconut sugar",
+      "priceUnit": "each",
+      "priceUsd": 4.99,
+      "sizeText": "16 oz",
+      "store": "Target",
+      "date": "2027-01-01",
+      "note": "Owner reported Target coconut sugar $4.99 per lb. Replaces Simple Truth Organic 16 oz $5.79 (no Ralphs listing; Kroger banners $4.99-6.99)."
+    },
+    {
+      "name": "asafoetida",
+      "category": "pantry",
+      "priceUnit": "each",
+      "priceUsd": 7.99,
+      "sizeText": "3.5 oz",
+      "store": "Amazon",
+      "date": "2027-01-01",
+      "note": "Spice Magic Asafetida Ground (Hing) 3.5 oz (100 g), Amazon $7.99 ($2.28/oz), owner screenshot Jan 1 2027. Spelling synonyms asafetida and hing added in price_rules v33."
+    },
+    {
+      "name": "bijol",
+      "category": "pantry",
+      "priceUnit": "each",
+      "priceUsd": 6.89,
+      "sizeText": "2 oz",
+      "store": "Amazon",
+      "date": "2027-01-01",
+      "note": "Bijol Coloring & Seasoning Condiment 2 oz, Amazon $6.89 ($3.45/oz), owner screenshot Jan 1 2027. Other sizes: 4 oz $8.90 typical, 10 oz $12.99, 2 oz x2 $9.17. Smallest standard size used."
+    },
+    {
+      "name": "masago",
+      "category": "seafood",
+      "priceUnit": "each",
+      "priceUsd": 9.99,
+      "sizeText": "2.82 oz",
+      "store": "Tomato Japanese Grocery",
+      "date": "2027-01-01",
+      "note": "Mitsutoyo Masago, Tomato Japanese Grocery $9.99, frozen, label reads seasoned herring roe 2.82 oz (80 g), owner screenshot Jan 1 2027. Proxy for capelin masago; roe type differs."
+    },
+    {
+      "name": "chicken carcass",
+      "category": "meat",
+      "priceUnit": "lb",
+      "priceUsd": 20.0,
+      "sizeText": "5 lb",
+      "store": "Range Market (May Hill Farm, WI)",
+      "date": "2027-01-01",
+      "note": "May Hill Farm chicken carcass, 5 lb for $20 ($4/lb), Range Market online, owner screenshot Jan 1 2027. Farm-direct (Wisconsin), delivery $25 extra, so a high proxy; supermarket chicken backs run about $1/lb (H-E-B TX). Replace with a local price when found."
+    },
+    {
+      "name": "candied orange peel",
+      "category": "baking",
+      "priceUnit": "each",
+      "priceUsd": 4.99,
+      "sizeText": "8 oz",
+      "store": "Fry's (Kroger banner)",
+      "date": "2027-01-01",
+      "note": "Kroger Diced Orange Peel 8 oz, Fry's $4.99 (kroger.com $3.99), Jan 1 2027. Low-priority placeholder: no World Recipes line uses it; replace with a Ralphs price."
+    },
+    {
+      "name": "yuzu kosho",
+      "category": "condiment",
+      "priceUnit": "each",
+      "priceUsd": 2.78,
+      "sizeText": "1.52 oz",
+      "store": "H-E-B",
+      "date": "2027-01-01",
+      "note": "S&B Yuzu Kosho Spicy Citrus Paste 1.52 oz (43 g) tube, H-E-B $2.78 ($2.89 on another snapshot), Jan 1 2027. Low-priority placeholder: no World Recipes line uses it; replace with an H Mart price."
+    },
+    {
+      "name": "ouzo",
+      "category": "alcohol",
+      "priceUnit": "each",
+      "priceUsd": 21.99,
+      "sizeText": "750 ml",
+      "store": "Total Wine",
+      "date": "2027-01-01",
+      "note": "Ouzo 12, 750 ml, Total Wine and Walmart $21.99 (Kroger $19.99), Jan 1 2027. Low-priority placeholder: no World Recipes line uses it. Raki is not the same drink; no synonym added."
     }
   ]
 }

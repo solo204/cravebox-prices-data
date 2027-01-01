@@ -20,7 +20,7 @@
       "scanUnit": "lb",
       "scanSize": "10 ct / 4 oz",
       "scanProduct": "Pumpkin Tree™ Peter Rabbit™ Organics Banana Raspberry & Blueberry Puree Baby Food Pouch",
-      "status": "pending - removed from live file until a real price is found",
+      "status": "pending - low priority: no World Recipes line uses it; only specialty $15-24/lb seen; removed from live file",
       "research": "Kroger.com 5.49/lb, Texas store, unavailable"
     },
     {
@@ -31,7 +31,7 @@
       "scanUnit": "each",
       "scanSize": "22 fl oz",
       "scanProduct": "AriZona® Green Tea with Ginseng & Honey Can",
-      "status": "pending - removed from live file until a real price is found",
+      "status": "pending - low priority: no World Recipes line uses it; no standard price; removed from live file",
       "research": "no standard price; fresh root 35.99 per 0.2 oz wild, red 109.99 per 4 oz"
     },
     {
@@ -42,7 +42,7 @@
       "scanUnit": "each",
       "scanSize": "16 ct",
       "scanProduct": "Traditional Medicinals Organic Nettle Leaf Tea",
-      "status": "pending - removed from live file until a real price is found",
+      "status": "pending - low priority: no World Recipes line uses it; only tea-grade dried leaf seen ($6.64 per 4 oz); removed from live file",
       "research": "only tea-grade dried 5.26 per 4 oz online"
     },
     {
@@ -347,7 +347,7 @@
       "name": "dried kelp / kombu",
       "kind": "wave 5 research",
       "reason": "different sizes: Ocean's Halo 1.76 oz 4.98 vs Kurakon 28 g 6.95",
-      "status": "pending"
+      "status": "done - live price is H Mart $9.99 for Susan Cut Dried Kelp 10.58 oz (already in prices_us); Ocean's Halo 1.76 oz $4.98 at Walmart is a higher-per-oz option, not used"
     },
     {
       "name": "urad dal",
@@ -365,7 +365,7 @@
       "name": "raki / ouzo",
       "kind": "wave 5 research",
       "reason": "Hermes ouzo 14.99-23.99 Total Wine; Ouzo 12 19.99-21.99",
-      "status": "pending"
+      "status": "done - 2027-01-01 placeholder $21.99 (750 ml) Ouzo 12, Total Wine/Walmart; no World Recipes line uses it; raki not added"
     },
     {
       "name": "beef top round",
@@ -377,7 +377,7 @@
       "name": "bijol",
       "kind": "wave 5 research",
       "reason": "0.5 oz 5.99, 4 oz 8.99 Walmart snippet",
-      "status": "pending"
+      "status": "done - 2027-01-01 manual $6.89 (2 oz), Amazon (owner screenshot); 4 oz is $8.90 typical"
     },
     {
       "name": "ube flavoring",
@@ -401,7 +401,7 @@
       "name": "yuzu kosho",
       "kind": "wave 5 research",
       "reason": "S&B 43 g 9.99 Walmart snippet only",
-      "status": "pending"
+      "status": "done - 2027-01-01 placeholder $2.78 (1.52 oz) S&B, H-E-B; no World Recipes line uses it; replace with an H Mart price"
     },
     {
       "name": "marjoram",
@@ -419,19 +419,19 @@
       "name": "asafoetida",
       "kind": "wave 5 research",
       "reason": "no US price",
-      "status": "pending"
+      "status": "done - 2027-01-01 manual $7.99 (3.5 oz), Amazon (owner screenshot); spelling synonyms in price_rules v33"
     },
     {
       "name": "masago",
       "kind": "wave 5 research",
       "reason": "no price visible",
-      "status": "pending"
+      "status": "done - 2027-01-01 manual $9.99 (2.82 oz), Tomato Japanese Grocery (owner screenshot); label is seasoned herring roe, a proxy for capelin"
     },
     {
       "name": "candied orange peel",
       "kind": "wave 5 research",
       "reason": "no SoCal listing",
-      "status": "pending"
+      "status": "done - 2027-01-01 placeholder $4.99 (8 oz) Fry's (kroger.com $3.99); no World Recipes line uses it"
     },
     {
       "name": "sourdough starter",
@@ -456,7 +456,7 @@
       "name": "chicken carcass",
       "kind": "wave 6 research",
       "reason": "no SoCal price found",
-      "status": "pending"
+      "status": "done - 2027-01-01 manual $4/lb (5 lb, $20), Range Market farm-direct WI (owner screenshot); high proxy, replace with a local price"
     },
     {
       "name": "katsuobushi",
@@ -895,7 +895,7 @@
       "scanSize": "3 oz",
       "scanProduct": "Coro Salami Lemongrass Uncured Slided",
       "oldProduct": "Gourmet Garden Lemongrass Stir-In Paste (4 oz)",
-      "status": "pending - H Mart delivery lists fresh $4.79/lb, but the estimator has no stalk weight (about 14 g is unverified); not changed; H Mart scan target added"
+      "status": "done - 2027-01-01 manual $4.79/lb (H Mart delivery listing); stalk weight 0.083 lb (12 per lb, owner figure 8-16) in price_rules v33; check the Jan 8 H Mart scan"
     },
     {
       "name": "dates",
@@ -1063,7 +1063,7 @@
       "scanSize": "10 fl oz",
       "scanProduct": "Chobani Zero Added Sugar Toasted Coconut Flavored Greek Yogurt Drink",
       "oldProduct": "Simple Truth Organic® Coconut Sugar (16 oz)",
-      "status": "pending - no Ralphs page; Kroger family $4.99-6.99, stored $5.79 is in range; check the shelf"
+      "status": "done - 2027-01-01 manual $4.99 (16 oz), Target, owner reported"
     },
     {
       "name": "pancetta",
