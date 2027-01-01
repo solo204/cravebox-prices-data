@@ -653,7 +653,7 @@
       "scanUnit": "dozen",
       "scanSize": "12 ct",
       "scanProduct": "Vital Farms Pasture-Raised Large Brown Eggs",
-      "status": "pending - stored 2.49/dozen is Kroger Cage Free Grade AA Large White 12 ct, age of price unknown; check the shelf price"
+      "status": "done - 2027-01-01 manual $2.99/dozen (12 ct), Ralphs"
     },
     {
       "name": "salt",
@@ -664,7 +664,7 @@
       "scanUnit": "lb",
       "scanSize": "26 oz",
       "scanProduct": "Kroger Salt",
-      "status": "pending - check Kroger Salt 26 oz shelf price; baseline looks too low"
+      "status": "done - 2027-01-01 manual $1.25/lb (26 oz), Ralphs"
     },
     {
       "name": "active dry yeast",
@@ -675,7 +675,7 @@
       "scanUnit": "lb",
       "scanSize": "3 pk / 0.25 oz",
       "scanProduct": "Fleischmann's Original Active Dry Yeast Packs",
-      "status": "pending - baseline probably too low; find a jar or the standard package price"
+      "status": "done - 2027-01-01 manual $2.49/lb (0.75 oz), Ralphs"
     },
     {
       "name": "mussels",
@@ -686,7 +686,7 @@
       "scanUnit": "lb",
       "scanSize": "4.2 oz",
       "scanProduct": "Fishwife Tinned Mussels with Sweet Pepper & Garlic",
-      "status": "pending - stored price is for the wrong product; research fresh mussels per lb"
+      "status": "done - 2027-01-01 manual $7.99/lb (1 lb), Ralphs"
     },
     {
       "name": "swiss chard",
@@ -707,7 +707,7 @@
       "scanUnit": "lb",
       "scanSize": "7 oz",
       "scanProduct": "Kroger Original Couscous",
-      "status": "pending - check Kroger Original Couscous shelf price"
+      "status": "done - 2027-01-01 manual $2.99/lb (7 oz), Ralphs"
     },
     {
       "name": "star anise",
@@ -718,7 +718,7 @@
       "scanUnit": "lb",
       "scanSize": "0.5 oz",
       "scanProduct": "Tadin Star Anise",
-      "status": "pending - stored price is for an organic premium product; check Tadin 0.5 oz shelf price"
+      "status": "done - 2027-01-01 manual $0.99/lb (0.5 oz), Ralphs"
     },
     {
       "name": "chili pepper",
@@ -729,7 +729,7 @@
       "scanUnit": "lb",
       "scanSize": "16 oz",
       "scanProduct": "Mezzetta Hot Chili Peppers",
-      "status": "pending - stored 0.89/lb has no product name; decide which fresh chili to price and research it"
+      "status": "done - 2027-01-01 manual $1.49/lb (1 lb), Ralphs"
     },
     {
       "name": "cassava",
@@ -740,7 +740,7 @@
       "scanUnit": "lb",
       "scanSize": "8 ct / 7 oz",
       "scanProduct": "Siete Cassava Flour Tortillas",
-      "status": "pending - research fresh cassava (yuca) per lb"
+      "status": "done - 2027-01-01 manual $3.49/lb (1 lb), Ralphs"
     },
     {
       "name": "frozen berries",
@@ -763,7 +763,7 @@
       "scanSize": "6 oz",
       "scanProduct": "Kroger® Parmesan Shredded Cheese",
       "oldProduct": "Private Selection® Parmesan Wedge Cheese (8 oz)",
-      "status": "pending - confirm candidate is the right product and a standard size; otherwise research a manual price"
+      "status": "done - 2027-01-01 manual $2.5/lb (6 oz), Ralphs"
     },
     {
       "name": "blueberry",
@@ -787,7 +787,7 @@
       "scanSize": "16 oz",
       "scanProduct": "Kroger® Celery Hearts",
       "oldProduct": "Private Selection® Long Celery Sticks (16 oz)",
-      "status": "pending - confirm candidate is the right product and a standard size; otherwise research a manual price"
+      "status": "done - 2027-01-01 manual $3.99/lb (16 oz), Ralphs"
     },
     {
       "name": "coconut milk",
@@ -823,7 +823,7 @@
       "scanSize": "1.25 oz",
       "scanProduct": "Gotham Greens® Fresh Basil",
       "oldProduct": "Simple Truth Organic® Basil (0.5 oz)",
-      "status": "pending - confirm candidate is the right product and a standard size; otherwise research a manual price"
+      "status": "done - 2027-01-01 manual $1.99/each (0.5 oz), Ralphs"
     },
     {
       "name": "coconut oil",
@@ -835,7 +835,7 @@
       "scanSize": "30 fl oz",
       "scanProduct": "Kroger® Pure Refined Coconut Oil",
       "oldProduct": "Simple Truth Organic® Refined Coconut Oil (14 fl oz)",
-      "status": "pending - confirm candidate is the right product and a standard size; otherwise research a manual price"
+      "status": "done - 2027-01-01 manual $10.02/lb (30 fl oz), Ralphs"
     },
     {
       "name": "chicken tenders",
@@ -847,7 +847,7 @@
       "scanSize": "3 lb",
       "scanProduct": "Kroger® Breaded Chicken Tenders",
       "oldProduct": "Foster Farms Free Range Boneless Skinless Chicken Breast Tenders (1 lb)",
-      "status": "pending - confirm candidate is the right product and a standard size; otherwise research a manual price"
+      "status": "done - 2027-01-01 manual $3.99/lb (1 lb), Ralphs"
     },
     {
       "name": "cherry tomatoes",
@@ -859,7 +859,7 @@
       "scanSize": "15 oz.",
       "scanProduct": "NatureSweet Constellation Medley Cherry and Grape Tomatoes, 15 oz",
       "oldProduct": "Private Selection® Petite Cherry Snacking Tomatoes (10 oz)",
-      "status": "pending - confirm candidate is the right product and a standard size; otherwise research a manual price"
+      "status": "done - 2027-01-01 manual $4.99/lb (15 oz), Ralphs"
     },
     {
       "name": "chives",
@@ -871,7 +871,7 @@
       "scanSize": "8 oz",
       "scanProduct": "Kroger® Chive and Onion Cream Cheese Spread",
       "oldProduct": "Simple Truth Organic® Chives (0.5 oz)",
-      "status": "pending - confirm candidate is the right product and a standard size; otherwise research a manual price"
+      "status": "done - 2027-01-01 manual $1.99/each (0.5 oz), Ralphs"
     },
     {
       "name": "sage",
@@ -883,7 +883,7 @@
       "scanSize": "0.75 oz",
       "scanProduct": "Kroger® Ground Sage Shaker",
       "oldProduct": "Simple Truth Organic® Sage (0.5 oz)",
-      "status": "pending - confirm candidate is the right product and a standard size; otherwise research a manual price"
+      "status": "done - 2027-01-01 manual $1.99/each (0.5 oz), Ralphs"
     },
     {
       "name": "lemongrass",
@@ -895,7 +895,7 @@
       "scanSize": "3 oz",
       "scanProduct": "Coro Salami Lemongrass Uncured Slided",
       "oldProduct": "Gourmet Garden Lemongrass Stir-In Paste (4 oz)",
-      "status": "pending - confirm candidate is the right product and a standard size; otherwise research a manual price"
+      "status": "pending - wrong product kept for now; H Mart search target added, check the Jan 8 H Mart scan"
     },
     {
       "name": "dates",
@@ -907,7 +907,7 @@
       "scanSize": "32 oz",
       "scanProduct": "Mariani® Value Size Pitted Dates",
       "oldProduct": "Oasis Dates Organic Medjool Dates Pitted (12 oz)",
-      "status": "pending - confirm candidate is the right product and a standard size; otherwise research a manual price"
+      "status": "done - 2027-01-01 manual $13.5/lb (32 oz), Ralphs"
     },
     {
       "name": "almond butter",
@@ -991,7 +991,7 @@
       "scanSize": "12 oz",
       "scanProduct": "Kroger® Crispy Rice Cereal",
       "oldProduct": "General Mills Cinnamon Toast Crunch™ Cereal (12 oz)",
-      "status": "pending - confirm candidate is the right product and a standard size; otherwise research a manual price"
+      "status": "done - 2027-01-01 manual $2.99/each (12 oz), Ralphs"
     },
     {
       "name": "rice cake",
@@ -1003,7 +1003,7 @@
       "scanSize": "5.5 oz",
       "scanProduct": "Quaker White Cheddar Rice Cakes",
       "oldProduct": "Quaker® Caramel Chocolate Chip Rice Cakes (7.4 oz)",
-      "status": "pending - confirm candidate is the right product and a standard size; otherwise research a manual price"
+      "status": "pending - wrong product kept for now; H Mart search target added, check the Jan 8 H Mart scan"
     },
     {
       "name": "thai chili",
@@ -1015,7 +1015,7 @@
       "scanSize": "12 fl oz",
       "scanProduct": "Melinda's® Thai Sweet Chili Sauce",
       "oldProduct": "Simple Truth Organic® Sweet Thai Style Chili Sauce (14 oz)",
-      "status": "pending - confirm candidate is the right product and a standard size; otherwise research a manual price"
+      "status": "done - 2027-01-01 manual $7.99/lb (1 lb), Ralphs"
     },
     {
       "name": "red curry paste",
@@ -1039,7 +1039,7 @@
       "scanSize": "16 oz",
       "scanProduct": "House Foods Extra Firm Tofu",
       "oldProduct": "Simple Truth Organic® Firm Tofu (14 oz)",
-      "status": "pending - confirm candidate is the right product and a standard size; otherwise research a manual price"
+      "status": "done - 2027-01-01 manual $3.39/each (16 oz), Ralphs"
     },
     {
       "name": "gruyere",
@@ -1051,7 +1051,7 @@
       "scanSize": "8 oz",
       "scanProduct": "Boar’s Head Blanc Grue Gruyere Cheese",
       "oldProduct": "Private Selection® Cheddar Gruyere Block Cheese (6 oz)",
-      "status": "pending - confirm candidate is the right product and a standard size; otherwise research a manual price"
+      "status": "done - 2027-01-01 manual $9.49/lb (8 oz), Ralphs"
     },
     {
       "name": "coconut sugar",
@@ -1075,7 +1075,7 @@
       "scanSize": "4 oz",
       "scanProduct": "Boar's Head Uncured Pancetta",
       "oldProduct": "Private Selection® Uncured Pancetta (4 oz)",
-      "status": "pending - confirm candidate is the right product and a standard size; otherwise research a manual price"
+      "status": "done - 2027-01-01 manual $5.99/lb (4 oz), Ralphs"
     },
     {
       "name": "bison",
@@ -1109,7 +1109,7 @@
       "scanUnit": "each",
       "scanSize": "8.8 oz",
       "scanProduct": "Murray's Membrillo Quince Paste Cheese Condiment",
-      "status": "pending - confirm the product is right before adding"
+      "status": "done - 2027-01-01 manual $6.99/each (8.8 oz), Ralphs"
     },
     {
       "name": "kinder bueno",
@@ -1119,7 +1119,7 @@
       "scanUnit": "each",
       "scanSize": "14 fluid ounces",
       "scanProduct": "Kinder Bueno Frozen Dairy Dessert, 14 fl oz",
-      "status": "pending - confirm the product is right before adding"
+      "status": "pending - no recipe uses it; recommend dropping"
     },
     {
       "name": "pierogies",
@@ -1129,7 +1129,7 @@
       "scanUnit": "each",
       "scanSize": "24 ct / 32 oz",
       "scanProduct": "Mrs. T's® Classic Cheddar Pierogies",
-      "status": "pending - confirm the product is right before adding"
+      "status": "done - 2027-01-01 manual $8.49/each (24 ct / 32 oz), Ralphs"
     }
   ]
 }

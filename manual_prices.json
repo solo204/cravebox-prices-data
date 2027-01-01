@@ -4809,6 +4809,224 @@
       "store": "H Mart",
       "date": "2026-12-28",
       "note": "Proxy for generic beef/soup bones: H Mart Frozen Beef Cut Knuckle Bone, about 1.75 lb each, $3.59/lb (price from user, in store). Replaces the Kroger scan match, which was Ralphs bone-in short ribs ($9.99/lb)."
+    },
+    {
+      "name": "celery",
+      "priceUnit": "lb",
+      "priceUsd": 3.99,
+      "sizeText": "16 oz",
+      "store": "Ralphs",
+      "date": "2027-01-01",
+      "note": "Kroger API scan result, Ralphs Fresh Fare 9th Flower (90012), Jan 1 2027. Kroger Celery Hearts 16 oz, $3.99. Replaces Private Selection Long Celery Sticks ($3.00, premium line)."
+    },
+    {
+      "name": "coconut oil",
+      "priceUnit": "lb",
+      "priceUsd": 10.02,
+      "sizeText": "30 fl oz",
+      "store": "Ralphs",
+      "date": "2027-01-01",
+      "note": "Kroger API scan result, Ralphs Fresh Fare 9th Flower (90012), Jan 1 2027. Kroger Pure Refined Coconut Oil 30 fl oz, unit price $5.11/lb; package price back-calculated from that (about $10). Replaces Simple Truth Organic Refined 14 fl oz ($6.56)."
+    },
+    {
+      "name": "firm tofu",
+      "priceUnit": "each",
+      "priceUsd": 3.39,
+      "sizeText": "16 oz",
+      "store": "Ralphs",
+      "date": "2027-01-01",
+      "note": "Kroger API scan result, Ralphs Fresh Fare 9th Flower (90012), Jan 1 2027. House Foods Extra Firm Tofu 16 oz, $3.39 (extra firm used for firm). Replaces Simple Truth Organic Firm 14 oz ($2.19)."
+    },
+    {
+      "name": "gruyere",
+      "priceUnit": "lb",
+      "priceUsd": 9.49,
+      "sizeText": "8 oz",
+      "store": "Ralphs",
+      "date": "2027-01-01",
+      "note": "Kroger API scan result, Ralphs Fresh Fare 9th Flower (90012), Jan 1 2027. Boar's Head Blanc Grue Gruyere 8 oz, $18.98/lb. Replaces Private Selection Cheddar Gruyere blend, which was the wrong product."
+    },
+    {
+      "name": "pancetta",
+      "priceUnit": "lb",
+      "priceUsd": 5.99,
+      "sizeText": "4 oz",
+      "store": "Ralphs",
+      "date": "2027-01-01",
+      "note": "Kroger API scan result, Ralphs Fresh Fare 9th Flower (90012), Jan 1 2027. Boar's Head Uncured Pancetta 4 oz, $23.96/lb. Replaces Private Selection Uncured Pancetta 4 oz ($25.96/lb)."
+    },
+    {
+      "name": "cereal",
+      "priceUnit": "each",
+      "priceUsd": 2.99,
+      "sizeText": "12 oz",
+      "store": "Ralphs",
+      "date": "2027-01-01",
+      "note": "Kroger API scan result, Ralphs Fresh Fare 9th Flower (90012), Jan 1 2027. Kroger Crispy Rice Cereal 12 oz, $2.99. Plain store-brand cereal replaces Cinnamon Toast Crunch ($4.49)."
+    },
+    {
+      "name": "cherry tomatoes",
+      "priceUnit": "lb",
+      "priceUsd": 4.99,
+      "sizeText": "15 oz",
+      "store": "Ralphs",
+      "date": "2027-01-01",
+      "note": "Kroger API scan result, Ralphs Fresh Fare 9th Flower (90012), Jan 1 2027. NatureSweet Constellation Medley Cherry and Grape Tomatoes 15 oz, unit price $5.32/lb. Replaces Private Selection Petite Cherry Snacking Tomatoes 10 oz ($6.06, premium line)."
+    },
+    {
+      "name": "dates",
+      "priceUnit": "lb",
+      "priceUsd": 13.5,
+      "sizeText": "32 oz",
+      "store": "Ralphs",
+      "date": "2027-01-01",
+      "note": "Kroger API scan result, Ralphs Fresh Fare 9th Flower (90012), Jan 1 2027. Mariani Value Size Pitted Dates 32 oz, $6.75/lb (only non-organic pitted dates found, large size). Replaces Oasis Organic Medjool Pitted 12 oz ($11.99)."
+    },
+    {
+      "name": "membrillo",
+      "category": "pantry",
+      "priceUnit": "each",
+      "priceUsd": 6.99,
+      "sizeText": "8.8 oz",
+      "store": "Ralphs",
+      "date": "2027-01-01",
+      "note": "Kroger API scan result, Ralphs Fresh Fare 9th Flower (90012), Jan 1 2027. Murray's Membrillo Quince Paste 8.8 oz, $6.99. New ingredient."
+    },
+    {
+      "name": "pierogies",
+      "category": "frozen",
+      "priceUnit": "each",
+      "priceUsd": 8.49,
+      "sizeText": "24 ct / 32 oz",
+      "store": "Ralphs",
+      "date": "2027-01-01",
+      "note": "Kroger API scan result, Ralphs Fresh Fare 9th Flower (90012), Jan 1 2027. Mrs. T's Classic Cheddar Pierogies 24 ct / 32 oz, $8.49. New ingredient."
+    },
+    {
+      "name": "salt",
+      "priceUnit": "lb",
+      "priceUsd": 1.25,
+      "sizeText": "26 oz",
+      "store": "Ralphs",
+      "date": "2027-01-01",
+      "note": "Kroger API scan result, Ralphs Fresh Fare 9th Flower (90012), Jan 1 2027. Kroger Salt 26 oz, unit price $0.77/lb; package price back-calculated (about $1.25). Replaces the BLS baseline of $0.10/lb, which is below every real product."
+    },
+    {
+      "name": "couscous",
+      "priceUnit": "lb",
+      "priceUsd": 2.99,
+      "sizeText": "7 oz",
+      "store": "Ralphs",
+      "date": "2027-01-01",
+      "note": "Kroger API scan result, Ralphs Fresh Fare 9th Flower (90012), Jan 1 2027. Kroger Original Couscous 7 oz, unit price $6.83/lb. Replaces the BLS baseline of $1.50/lb, which is below every real product."
+    },
+    {
+      "name": "active dry yeast",
+      "priceUnit": "lb",
+      "priceUsd": 2.49,
+      "sizeText": "0.75 oz",
+      "store": "Ralphs",
+      "date": "2027-01-01",
+      "note": "Kroger API scan result, Ralphs Fresh Fare 9th Flower (90012), Jan 1 2027. Fleischmann's Original Active Dry Yeast, 3 packets of 0.25 oz (0.75 oz total), $53.12/lb. Replaces the BLS baseline of $8/lb."
+    },
+    {
+      "name": "star anise",
+      "priceUnit": "lb",
+      "priceUsd": 0.99,
+      "sizeText": "0.5 oz",
+      "store": "Ralphs",
+      "date": "2027-01-01",
+      "note": "Kroger API scan result, Ralphs Fresh Fare 9th Flower (90012), Jan 1 2027. Tadin Star Anise 0.5 oz, $31.68/lb. Replaces Spicely Organics Organic Star Anise 0.5 oz ($287.68/lb)."
+    },
+    {
+      "name": "parmesan",
+      "priceUnit": "lb",
+      "priceUsd": 2.5,
+      "sizeText": "6 oz",
+      "store": "Ralphs",
+      "date": "2027-01-01",
+      "note": "Kroger API scan result, Ralphs Fresh Fare 9th Flower (90012), Jan 1 2027. Kroger Parmesan Shredded Cheese 6 oz, unit price $6.67/lb; package price back-calculated (about $2.50). Shredded, not a wedge. Replaces Private Selection Parmesan Wedge 8 oz ($11.98). Check this one in the store."
+    },
+    {
+      "name": "cassava",
+      "priceUnit": "lb",
+      "priceUsd": 3.49,
+      "sizeText": "1 lb",
+      "store": "Ralphs",
+      "date": "2027-01-01",
+      "note": "ralphs.com listing seen in web search, undated snapshot, checked Jan 1 2027. Yuca Root $3.49/lb (everyday low price). Replaces Siete Cassava Flour Tortillas, which was the wrong product."
+    },
+    {
+      "name": "eggs",
+      "priceUnit": "dozen",
+      "priceUsd": 2.99,
+      "sizeText": "12 ct",
+      "store": "Ralphs",
+      "date": "2027-01-01",
+      "note": "ralphs.com listing seen in web search, undated snapshot, checked Jan 1 2027. Kroger Cage Free Grade AA Large White Eggs 12 ct: product page $2.99; other pages showed $2.49 to $2.79. Previous stored price $2.49."
+    },
+    {
+      "name": "mussels",
+      "priceUnit": "lb",
+      "priceUsd": 7.99,
+      "sizeText": "1 lb",
+      "store": "Ralphs",
+      "date": "2027-01-01",
+      "note": "ralphs.com listing seen in web search, undated snapshot, checked Jan 1 2027. Fresh Wild Mussels (never frozen) 1 lb: category pages $7.99 (sale $6.99); product page regular $8.99 (sale $7.99). Snapshots disagree, so verify in the store. Replaces Private Selection Mussels in white wine sauce, which was a ready-made product."
+    },
+    {
+      "name": "fresh basil",
+      "priceUnit": "each",
+      "priceUsd": 1.99,
+      "sizeText": "0.5 oz",
+      "store": "Ralphs",
+      "date": "2027-01-01",
+      "note": "ralphs.com listing seen in web search, undated snapshot, checked Jan 1 2027. Simple Truth Organic Basil 0.5 oz, $1.99. Price matches the stored value; it is the only fresh 0.5 oz basil seen at Ralphs."
+    },
+    {
+      "name": "sage",
+      "priceUnit": "each",
+      "priceUsd": 1.99,
+      "sizeText": "0.5 oz",
+      "store": "Ralphs",
+      "date": "2027-01-01",
+      "note": "ralphs.com listing seen in web search, undated snapshot, checked Jan 1 2027. Simple Truth Organic Sage 0.5 oz, $1.99. Price matches the stored value."
+    },
+    {
+      "name": "chives",
+      "priceUnit": "each",
+      "priceUsd": 1.99,
+      "sizeText": "0.5 oz",
+      "store": "Ralphs",
+      "date": "2027-01-01",
+      "note": "ralphs.com listing seen in web search, undated snapshot, checked Jan 1 2027. Simple Truth Organic Chives 0.5 oz, $1.99 (listing shows a 'discounted from' label, so the regular price may be higher). Price matches the stored value."
+    },
+    {
+      "name": "chicken tenders",
+      "priceUnit": "lb",
+      "priceUsd": 3.99,
+      "sizeText": "1 lb",
+      "store": "Ralphs",
+      "date": "2027-01-01",
+      "note": "Kroger Natural Boneless Skinless Fresh Chicken Tenderloins, ralphs.com listing $3.99/lb (web search snapshot, undated). Cross-check: Amazon Grocery Chicken Breast Tenderloins, fresh, $4.12/lb. Replaces Foster Farms Free Range tenders ($10.99/lb; ralphs.com now lists those at $8.99)."
+    },
+    {
+      "name": "thai chili",
+      "priceUnit": "lb",
+      "priceUsd": 7.99,
+      "sizeText": "1 lb",
+      "store": "Ralphs",
+      "date": "2027-01-01",
+      "note": "Fresh Thai chilies, same price as the existing 'thai chile' manual entry ($7.99/lb). Replaces Simple Truth Organic Sweet Thai Style Chili Sauce, the wrong product (sauce recipe lines already price from 'sweet chili sauce')."
+    },
+    {
+      "name": "chili pepper",
+      "priceUnit": "lb",
+      "priceUsd": 1.49,
+      "sizeText": "1 lb",
+      "store": "Ralphs",
+      "date": "2027-01-01",
+      "note": "Generic fresh chili pepper priced as Ralphs Fresh Jalapeno Peppers 1 lb ($1.49, same as the 'jalapeno pepper' entry). Replaces a $0.89/lb entry with no product or source."
     }
   ]
 }
