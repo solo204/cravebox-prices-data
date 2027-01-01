@@ -696,7 +696,7 @@
       "scanUnit": "each",
       "scanSize": "1 ct",
       "scanProduct": "Swiss Chard Green Bunch",
-      "status": "pending - find price per bunch or per lb for conventional chard"
+      "status": "verified - Ralphs page $2.49 matches 2027-01-01"
     },
     {
       "name": "couscous",
@@ -751,7 +751,7 @@
       "scanUnit": "each",
       "scanSize": "3 lb",
       "scanProduct": "Wyman's Triple Berry Blend Frozen Bag",
-      "status": "pending - find a standard 12 to 16 oz store-brand mixed berry bag"
+      "status": "verified - Ralphs search about $5.29 for the 16 oz medley; stored $5.49 is close 2027-01-01"
     },
     {
       "name": "parmesan",
@@ -775,7 +775,7 @@
       "scanSize": "5.3 oz",
       "scanProduct": "Chobani® Blueberry on the Bottom Nonfat Greek Yogurt Cup",
       "oldProduct": "Simple Truth Organic® Blueberries (6 oz)",
-      "status": "pending - confirm candidate is the right product and a standard size; otherwise research a manual price"
+      "status": "verified - Food 4 Less $4.99 for Simple Truth Organic 6 oz; Ralphs shows no price 2027-01-01"
     },
     {
       "name": "celery",
@@ -799,7 +799,7 @@
       "scanSize": "13.5 fl oz",
       "scanProduct": "Goya® Light Reduced Fat Coconut Milk",
       "oldProduct": "Kroger® Premium Coconut Milk (13.5 fl oz)",
-      "status": "pending - confirm candidate is the right product and a standard size; otherwise research a manual price"
+      "status": "done - 2027-01-01 manual $1.99 each (13.5 fl oz), Ralphs page"
     },
     {
       "name": "lamb",
@@ -811,7 +811,7 @@
       "scanSize": "1 lb",
       "scanProduct": "Bone In French Lamb Chop",
       "oldProduct": "Simple Truth® Natural Ground Lamb (1 lb)",
-      "status": "pending - confirm candidate is the right product and a standard size; otherwise research a manual price"
+      "status": "done - 2027-01-01 manual $10.99/lb (1 lb), Ralphs page"
     },
     {
       "name": "fresh basil",
@@ -895,7 +895,7 @@
       "scanSize": "3 oz",
       "scanProduct": "Coro Salami Lemongrass Uncured Slided",
       "oldProduct": "Gourmet Garden Lemongrass Stir-In Paste (4 oz)",
-      "status": "pending - wrong product kept for now; H Mart search target added, check the Jan 8 H Mart scan"
+      "status": "pending - H Mart delivery lists fresh $4.79/lb, but the estimator has no stalk weight (about 14 g is unverified); not changed; H Mart scan target added"
     },
     {
       "name": "dates",
@@ -919,7 +919,7 @@
       "scanSize": "11 oz",
       "scanProduct": "KIND Healthy Grains Almond Butter Protein Granola Clusters",
       "oldProduct": "Simple Truth® No Stir Creamy Almond Butter (16 oz)",
-      "status": "pending - confirm candidate is the right product and a standard size; otherwise research a manual price"
+      "status": "verified - Ralphs page $7.99 matches 2027-01-01"
     },
     {
       "name": "cardamom",
@@ -931,7 +931,7 @@
       "scanSize": "4.6 oz",
       "scanProduct": "Ski Queen Slices with Cardamom - Base",
       "oldProduct": "Private Selection® Ground Cardamom Shaker (2.01 oz)",
-      "status": "pending - confirm candidate is the right product and a standard size; otherwise research a manual price"
+      "status": "done - 2027-01-01 manual $8.29 (2.01 oz), Ralphs page"
     },
     {
       "name": "garam masala",
@@ -943,7 +943,7 @@
       "scanSize": "2.9 oz",
       "scanProduct": "Nomad Blends Garam Masala Seasoning",
       "oldProduct": "Private Selection® Garam Masala Blend Shaker (1.94 oz)",
-      "status": "pending - confirm candidate is the right product and a standard size; otherwise research a manual price"
+      "status": "verified - Ralphs page $6.99 matches 2027-01-01"
     },
     {
       "name": "herbes de provence",
@@ -955,7 +955,7 @@
       "scanSize": "0.6 oz",
       "scanProduct": "Spice Islands Herbes De Provence, Kosher",
       "oldProduct": "Private Selection® Herbes De Provence Shaker (0.78 oz)",
-      "status": "pending - confirm candidate is the right product and a standard size; otherwise research a manual price"
+      "status": "verified - Ralphs page $8.96/oz (0.78 oz = $6.99) matches 2027-01-01"
     },
     {
       "name": "macadamia nuts",
@@ -967,7 +967,7 @@
       "scanSize": "net wt 5 oz (142g)",
       "scanProduct": "PLANTERS Trail Mix White Choc Macadamia Nut 5oz",
       "oldProduct": "Simple Truth® Sea Salt Dry Roasted Macadamia Nuts (12 oz)",
-      "status": "pending - confirm candidate is the right product and a standard size; otherwise research a manual price"
+      "status": "verified - Ralphs page $8.49 (12 oz) matches 2027-01-01"
     },
     {
       "name": "lamb chop",
@@ -979,7 +979,7 @@
       "scanSize": "1 lb",
       "scanProduct": "Bone In French Lamb Chop",
       "oldProduct": "Simple Truth® Natural Lamb Loin Chops (1 lb)",
-      "status": "pending - confirm candidate is the right product and a standard size; otherwise research a manual price"
+      "status": "verified - Ralphs sirloin chops $16.79/lb via Shipt; stored $16.99 is close 2027-01-01"
     },
     {
       "name": "cereal",
@@ -1003,7 +1003,7 @@
       "scanSize": "5.5 oz",
       "scanProduct": "Quaker White Cheddar Rice Cakes",
       "oldProduct": "Quaker® Caramel Chocolate Chip Rice Cakes (7.4 oz)",
-      "status": "pending - wrong product kept for now; H Mart search target added, check the Jan 8 H Mart scan"
+      "status": "done - 2027-01-01 manual $4.99 (2.2 lb), H Mart online; check the Jan 8 H Mart scan"
     },
     {
       "name": "thai chili",
@@ -1027,7 +1027,7 @@
       "scanSize": "4 oz",
       "scanProduct": "Red Curry Paste",
       "oldProduct": "Private Selection® Thai Style Red Curry Paste (4.5 oz)",
-      "status": "pending - confirm candidate is the right product and a standard size; otherwise research a manual price"
+      "status": "verified - Ralphs search $4.49 (Shipt $5.39); stored $4.69 is in range 2027-01-01"
     },
     {
       "name": "firm tofu",
@@ -1063,7 +1063,7 @@
       "scanSize": "10 fl oz",
       "scanProduct": "Chobani Zero Added Sugar Toasted Coconut Flavored Greek Yogurt Drink",
       "oldProduct": "Simple Truth Organic® Coconut Sugar (16 oz)",
-      "status": "pending - confirm candidate is the right product and a standard size; otherwise research a manual price"
+      "status": "pending - no Ralphs page; Kroger family $4.99-6.99, stored $5.79 is in range; check the shelf"
     },
     {
       "name": "pancetta",
@@ -1087,7 +1087,7 @@
       "scanSize": "24 oz",
       "scanProduct": "Mama DePandi Bolognese Tomato Sauce with Bison Meat",
       "oldProduct": "Simple Truth® 90/10 Natural Ground Bison Pack 1 LB (1 lb)",
-      "status": "pending - confirm candidate is the right product and a standard size; otherwise research a manual price"
+      "status": "verified - Ralphs page $11.99 matches 2027-01-01"
     },
     {
       "name": "cookie dough",
@@ -1099,7 +1099,7 @@
       "scanSize": "20 ct / 0.46 oz",
       "scanProduct": "Pillsbury™ Shape™ Ready to Bake! Christmas Tree Sugar Cookie Dough",
       "oldProduct": "Nestle Toll House Ready to Bake Chocolate Chip Cookie Dough (16.5 oz)",
-      "status": "pending - confirm candidate is the right product and a standard size; otherwise research a manual price"
+      "status": "verified - Ralphs page regular $5.79 (sale $4.99, out of stock) 2027-01-01"
     },
     {
       "name": "membrillo",
@@ -1119,7 +1119,7 @@
       "scanUnit": "each",
       "scanSize": "14 fluid ounces",
       "scanProduct": "Kinder Bueno Frozen Dairy Dessert, 14 fl oz",
-      "status": "pending - no recipe uses it; recommend dropping"
+      "status": "done - 2027-01-01 manual $1.89 (1.5 oz, 2 bars), Target; not seen at a Mexican market or Aldi; recipes say 'bars' and only the cup line prices"
     },
     {
       "name": "pierogies",

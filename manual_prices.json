@@ -5027,6 +5027,52 @@
       "store": "Ralphs",
       "date": "2027-01-01",
       "note": "Generic fresh chili pepper priced as Ralphs Fresh Jalapeno Peppers 1 lb ($1.49, same as the 'jalapeno pepper' entry). Replaces a $0.89/lb entry with no product or source."
+    },
+    {
+      "name": "rice cake",
+      "priceUnit": "lb",
+      "priceUsd": 4.99,
+      "sizeText": "2.2 lb",
+      "store": "H Mart (online)",
+      "date": "2027-01-01",
+      "note": "H Mart Tteokbokki Rice Cakes 2.2 lb (1 kg), refrigerated, regular price $4.99 (sale $3.99), hmart.com Jan 1 2027. Korean tteok; replaces Quaker puffed Caramel Chocolate Chip Rice Cakes."
+    },
+    {
+      "name": "kinder bueno",
+      "category": "pantry",
+      "priceUnit": "each",
+      "priceUsd": 1.89,
+      "sizeText": "1.5 oz",
+      "store": "Target",
+      "date": "2027-01-01",
+      "note": "Target Kinder Bueno 1.5 oz pack (2 bars of 21 g), $1.89; H-E-B $1.28-1.42. Not priced at a Mexican market or Aldi (no listing found). Recipes say 'bars'; the estimator has no bar unit, only the cup line prices."
+    },
+    {
+      "name": "coconut milk",
+      "priceUnit": "each",
+      "priceUsd": 1.99,
+      "sizeText": "13.5 fl oz",
+      "store": "Ralphs",
+      "date": "2027-01-01",
+      "note": "Kroger Premium Coconut Milk 13.5 fl oz, ralphs.com product page $1.99 (stored $2.29 from the scan). Verified Jan 1 2027."
+    },
+    {
+      "name": "lamb",
+      "priceUnit": "lb",
+      "priceUsd": 10.99,
+      "sizeText": "1 lb",
+      "store": "Ralphs",
+      "date": "2027-01-01",
+      "note": "Simple Truth Natural Ground Lamb 1 lb, ralphs.com regular $10.99 ($10.49 on sale; page shows out of stock). Stored $11.99. Verified Jan 1 2027."
+    },
+    {
+      "name": "cardamom",
+      "priceUnit": "lb",
+      "priceUsd": 8.29,
+      "sizeText": "2.01 oz",
+      "store": "Ralphs",
+      "date": "2027-01-01",
+      "note": "Private Selection Ground Cardamom 2.01 oz, ralphs.com product page $8.29 (stored $6.99). Verified Jan 1 2027."
     }
   ]
 }
