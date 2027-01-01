@@ -180,7 +180,7 @@ def main():
     token = get_token()
     store_id, store_name = get_store(token)
 
-    counts = {"accepted": 0, "rejected": 0, "no_match": 0, "error": 0, "kept_manual": 0, "kept_stale": 0, "needs_review": 0}
+    counts = {"accepted": 0, "rejected": 0, "no_match": 0, "error": 0, "kept_manual": 0, "kept_hmart": 0, "kept_stale": 0, "needs_review": 0}
     rejected, no_match, restored, unit_mismatch = [], [], [], []
     switched, stale, review = [], [], []
 
@@ -200,6 +200,15 @@ def main():
         if not is_new and guardrails.manual_is_fresh(ingredient, int(time.time() * 1000)):
             print("kept (fresh manual price)")
             counts["kept_manual"] += 1
+            continue
+
+        # H Mart entries are written only by hmart_merge.py. They have no Kroger productId, so this
+        # scan could never find the saved product and would replace it after MISS_LIMIT scans.
+        if not is_new and ingredient.get("source") == "hmart":
+            print("kept (H Mart price)")
+            counts["kept_hmart"] += 1
+            if "missCount" in ingredient:
+                ingredient["missCount"] = 0
             continue
 
         unit = ingredient["priceUnit"]
@@ -300,6 +309,7 @@ def main():
 
     print(f"\nDone: {counts['accepted']} accepted, {counts['rejected']} rejected, "
           f"{counts['no_match']} no match, {counts['error']} errors, {len(restored)} restored from baseline, "
+          f"{counts['kept_hmart']} kept (H Mart), "
           f"{counts['kept_stale']} kept (saved product missing), {counts['needs_review']} need a manual price, "
           f"{len(switched)} product/size changes")
 

@@ -98,6 +98,28 @@ class FetchFlowTest(unittest.TestCase):
         self.assertEqual((out["worcestershire sauce"]["priceUsd"], out["worcestershire sauce"]["productId"]), (2.29, "K1"))
         self.assertNotIn("missCount", out["worcestershire sauce"])
 
+    def test_hmart_entry_is_not_replaced_by_the_kroger_scan(self):
+        # H Mart entries have no Kroger productId, so the scan could never find the saved product
+        # and would replace it with a Kroger pick after MISS_LIMIT scans. The scan must skip them.
+        ings = [entry("pork belly", 7.0, "lb", "Sliced Single Pork Belly, Frozen 1.75-2lb(907g)",
+                      size="1.75 lb", source="hmart", store="H Mart (default store)", missCount=2)]
+        res = {"pork belly": [prod("K1", "Kroger® Pork Belly", "Kroger", 4.49, "1 lb")]}
+        out, rep = self.run_main(ings, res)
+        e = out["pork belly"]
+        self.assertEqual((e["priceUsd"], e["source"], e["productName"], e["store"]),
+                         (7.0, "hmart", "Sliced Single Pork Belly, Frozen 1.75-2lb(907g)", "H Mart (default store)"))
+        self.assertEqual(e["missCount"], 0)
+        self.assertEqual(rep["totals"]["kept_hmart"], 1)
+        self.assertEqual(rep["productChanges"], [])
+
+    def test_hmart_entry_without_miss_count_stays_without_one(self):
+        ings = [entry("kombu", 9.99, "each", "Kombu 3oz", size="3 oz", source="hmart")]
+        res = {"kombu": []}
+        out, rep = self.run_main(ings, res)
+        self.assertNotIn("missCount", out["kombu"])
+        self.assertEqual(rep["totals"]["kept_hmart"], 1)
+        self.assertEqual(rep["totals"]["no_match"], 0)
+
 
 if __name__ == "__main__":
     unittest.main()
