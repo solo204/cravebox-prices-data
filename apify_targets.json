@@ -792,6 +792,18 @@
       "priceUnit": "each",
       "existing": true,
       "searchTerm": "baby bok choy"
+    },
+    {
+      "name": "rice cake",
+      "searchTerm": "tteok korean rice cake",
+      "priceUnit": "each",
+      "category": "pantry"
+    },
+    {
+      "name": "lemongrass",
+      "searchTerm": "lemongrass",
+      "priceUnit": "each",
+      "category": "produce"
     }
   ]
 }

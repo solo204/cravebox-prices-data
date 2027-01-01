@@ -653,6 +653,18 @@
       "searchTerm": "guanciale",
       "priceUnit": "lb",
       "category": "meat"
+    },
+    {
+      "name": "rice cake",
+      "searchTerm": "tteok korean rice cake",
+      "priceUnit": "each",
+      "category": "pantry"
+    },
+    {
+      "name": "lemongrass",
+      "searchTerm": "lemongrass",
+      "priceUnit": "each",
+      "category": "produce"
     }
   ],
   "delayMs": 4000,
