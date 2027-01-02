@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 33,
+ "version": 34,
  "min_app_version": "0",
  "synonyms": {
   "asafetida": "asafoetida",
@@ -663,6 +663,7 @@
   "tapioca flour": "tapioca starch",
   "simple syrup": "sugar",
   "sugar syrup": "sugar",
+  "pineapple in syrup": "canned pineapple",
   "wholewheat flour": "whole wheat flour",
   "baker's flour": "all-purpose flour",
   "wondra flour": "all-purpose flour",

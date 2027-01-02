@@ -5161,6 +5161,26 @@
       "store": "Total Wine",
       "date": "2027-01-01",
       "note": "Ouzo 12, 750 ml, Total Wine and Walmart $21.99 (Kroger $19.99), Jan 1 2027. Low-priority placeholder: no World Recipes line uses it. Raki is not the same drink; no synonym added."
+    },
+    {
+      "name": "maple syrup",
+      "category": "pantry",
+      "priceUnit": "lb",
+      "priceUsd": 9.65,
+      "sizeText": "503 g",
+      "store": "National avg of 5 retailers",
+      "date": "2027-01-02",
+      "note": "Replaces Ralphs Spring Tree 32 oz ($25.97 package). Standard 12.5 fl oz bottle, regular non-organic prices: Spring Tree H-E-B $8.48, ShopRite $8.99, Fresh Grocer $9.19; Maple Grove Farms Walmart $8.58, Ralphs regular $12.99 (sale 9.49). Mean 9.65. 12.5 fl oz = 1.56 cup x 322 g/cup = 503 g (fl oz would be read as water, ~370 g)."
+    },
+    {
+      "name": "chocolate syrup",
+      "category": "pantry",
+      "priceUnit": "lb",
+      "priceUsd": 4.8,
+      "sizeText": "24 oz",
+      "store": "National avg of 4 retailers",
+      "date": "2027-01-02",
+      "note": "Hershey's Chocolate Syrup 24 oz, regular prices: Kroger 3.99 (sale 3.51), City Market 5.49, Walmart 4.86, H-E-B 4.86; mean 4.80. Density 312 g/cup (label: 2 tbsp = 39 g) set in prices_us.json so the 'chocolate' keyword density (170) does not apply. Fixes 'chocolate syrup' lines that fell back to maple syrup."
     }
   ]
 }
