@@ -5181,6 +5181,26 @@
       "store": "National avg of 4 retailers",
       "date": "2027-01-02",
       "note": "Hershey's Chocolate Syrup 24 oz, regular prices: Kroger 3.99 (sale 3.51), City Market 5.49, Walmart 4.86, H-E-B 4.86; mean 4.80. Density 312 g/cup (label: 2 tbsp = 39 g) set in prices_us.json so the 'chocolate' keyword density (170) does not apply. Fixes 'chocolate syrup' lines that fell back to maple syrup."
+    },
+    {
+      "name": "almonds",
+      "category": "pantry",
+      "priceUnit": "lb",
+      "priceUsd": 9.08,
+      "sizeText": "16 oz",
+      "store": "National avg of 3 retailers",
+      "date": "2027-01-02",
+      "note": "Whole plain almonds 16 oz, regular: Kroger Whole Almonds 11.49, Walmart Great Value 9.48, H-E-B Whole Raw 6.28; mean 9.08. Replaces Ralphs Kroger Roasted Sea Salted Almonds 32 oz (BUY was 14.00). Simple Truth raw 7.99 excluded (premium line). Existing density 143 g/cup kept."
+    },
+    {
+      "name": "cashews",
+      "category": "pantry",
+      "priceUnit": "lb",
+      "priceUsd": 4.35,
+      "sizeText": "8 oz",
+      "store": "National avg of 2 retailers",
+      "date": "2027-01-02",
+      "note": "Plain cashews 8 oz: Walmart Great Value unsalted whole 16 oz 7.44 (0.465/oz), H-E-B unsalted roasted halves and pieces 8 oz 4.98 (0.62/oz); mean 0.544/oz = 4.35 per 8 oz. Replaces Ralphs Kroger Salted Halves and Pieces 32 oz (BUY was 14.00). Kroger only had salted. Existing density 130 g/cup kept."
     }
   ]
 }

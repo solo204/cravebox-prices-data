@@ -1,6 +1,6 @@
 {
  "schema": 1,
- "version": 34,
+ "version": 35,
  "min_app_version": "0",
  "synonyms": {
   "asafetida": "asafoetida",
@@ -3312,6 +3312,24 @@
    "price_unit": "each",
    "action": {
     "fixed_fraction": 0.01
+   }
+  },
+  {
+   "id": "scoop_ice_cream",
+   "match": {
+    "start": [
+     "scoop ",
+     "scoops "
+    ],
+    "and_contains": [
+     "ice cream"
+    ]
+   },
+   "action": {
+    "as_unit": {
+     "unit": "tbsp",
+     "mult": 4
+    }
    }
   },
   {
